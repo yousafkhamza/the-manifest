@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T23:07:36.881Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T16:54:08.292Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -181,7 +181,7 @@
       {
         "title": "November 27, 2026",
         "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
-        "summary": "Managed Service for Apache Spark\nFeature\nPrivate Preview: Managed Service for Apache Spark on GKE v2\nRun fully managed Apache Spark workloads natively on your Standard GKE clusters with the next-generation Managed Service for Apache Spark on GKE.\nTo enroll in the preview and get projects allowlisted, reach out to dataproc-previews@google.com.",
+        "summary": "Google Cloud Contact Center as a Service\nAnnouncement\nGoogle Cloud CCaaS 6.38\nWe've released version 6.38 of Google Cloud CCaaS.\nThe timing of the update to your instance depends on the deployment schedule\nthat you have chosen. For more information, see Deployment\nschedules.\nFixed\nThis release addresses the following issues:\nFixed an issue where agents became stuck in an assigned chat state without\nthe ability to send or receive messages following a rapid reactivation of an\ninactivity-dismissed session.\n\n\nFixed an issue where high call volumes in queues with no available agents\ncaused system instability and dropped calls.\n\n\nFixed an issue where high volumes of instance-wide queue updates caused\nexcessive network traffic and connection saturation in the agent desktop.\n\n\nFixed an issue where long-duration voice calls stopped transcribing for\nsilent participants after 60 minutes due to connection timeouts.\n\n\nFixed an issue where transferring a call to a queue with automatic\nredirection to a virtual agent-only target incorrectly routed the caller to\na human-agent queue.\n\n\nFixed an issue where agents incorrectly received calls from team-based\nqueues if they possessed skills previously associated with those queues.\n\n\nFixed an issue where skills-based cascade queues failed with an error when\none level of the cascade had no active skill requirement while another level\ndid.\n\n\nFixed an issue where inbound IVR callers couldn't hear or speak with\nexternal parties after being deflected…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-11-27T08:00:00.000Z",
