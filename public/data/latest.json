@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T07:42:51.760Z",
+  "generatedAt": "2026-12-01T23:51:35.909Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -30,6 +30,24 @@
   ],
   "topics": {
     "aws": [
+      {
+        "title": "AWS builds for more ambitious agents",
+        "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+        "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
+        "image": null,
+        "source": "AWS News Blog",
+        "published": "2026-12-01T17:52:24.000Z",
+        "isNew": false
+      },
+      {
+        "title": "AWS is making a higher standard of security possible",
+        "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+        "summary": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.",
+        "image": null,
+        "source": "AWS News Blog",
+        "published": "2026-12-01T16:32:44.000Z",
+        "isNew": false
+      },
       {
         "title": "AWS builds new paths from idea to app for developers",
         "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
@@ -82,24 +100,6 @@
         "image": null,
         "source": "AWS News Blog",
         "published": "2026-11-11T19:00:44.000Z",
-        "isNew": false
-      },
-      {
-        "title": "AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)",
-        "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/",
-        "summary": "Most of the cost of adopting something new isn’t the new thing, it’s the move. Moving a Hive table to Apache Iceberg has typically meant weeks of engineering work. Last week, Amazon S3 Tables turned that into three steps: start, sync as often as you need, complete. The source stays writable except for a few […]",
-        "image": null,
-        "source": "AWS News Blog",
-        "published": "2026-11-09T17:55:26.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Amazon S3 Tables now offer managed migration of Apache Hive tables to Apache Iceberg",
-        "link": "https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-offer-managed-migration-of-apache-hive-tables-to-apache-iceberg/",
-        "summary": "You can now migrate existing Apache Hive datasets in Amazon S3 to fully managed Apache Iceberg tables in Amazon S3 Tables, with no pipelines to build or compute to provision, while production workloads keep running.",
-        "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/09/20/2026-s3-tables-hive-to-iceberg-1.jpg",
-        "source": "AWS News Blog",
-        "published": "2026-11-04T23:34:52.000Z",
         "isNew": false
       }
     ],
@@ -179,21 +179,21 @@
     ],
     "gcp": [
       {
-        "title": "November 30, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
-        "summary": "Agent Platform Workbench\nFeature\nAntigravity CLI in Agent Platform Workbench instances is generally available\nThe Antigravity CLI is now generally available\n(GA) in Agent\nPlatform Workbench instances that use a Debian 12 (workbench-instances-2603)\nor later image. New instances have it turned on by default. In a JupyterLab\nterminal, you can use it to create, explain, edit, check, and run notebooks.\nYou can also create Jupyter kernels and run shell or Google Cloud commands.\nTo turn it off for an instance, set the enable-antigravity metadata key to\nfalse. For more information, see Use the Antigravity\nCLI.\nAlloyDB for PostgreSQL\nFeature\nAlloyDB for PostgreSQL parameterized secure views are now generally available (GA).\nParameterized secure views provide application data security and fine-grained row access control in database views.\nApigee hybrid\nAnnouncement\nv1.14.11\nOn November 30, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.14.11.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.14.11.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nFixed\nFixed in this release\nBug…",
+        "title": "December 01, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_01_2026",
+        "summary": "Virtual Private Cloud\nFeature\nGeneral Availability: Service producers can reserve static internal IPv4 or\nIPv6 addresses from a network attachment's\nsubnet\nfor Private Service Connect interfaces. Reserved addresses persist when\nproducers delete or replace a VM or interface, keeping the IP address available\nfor reuse.",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-30T08:00:00.000Z",
+        "published": "2026-12-01T08:00:00.000Z",
         "isNew": false
       },
       {
-        "title": "November 29, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_29_2026",
-        "summary": "Cortex Framework\nDeprecated\nVersion 7.1 deprecates the following command and legacy configuration options:\nRenamed Knowledge Catalog synchronization command:\nThe uv run cortex-kc-sync command is deprecated. Update deployment scripts\nand automation pipelines to use the\nuv run cortex-create-kc-data-products command.\nLegacy configuration fields, flags, and builder aliases:\nLegacy configuration fields, command-line flags, builder aliases, and\npartitioning values are deprecated in favor of standardized\ndeployment configuration\nand extensibility patterns. For the\ncomplete list of replacements and migration guidance, see\nCortex Framework deprecations.",
+        "title": "November 30, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
+        "summary": "Agent Platform Workbench\nDeprecated\nEnd of support for Python 3.10 (legacy) Agent Platform Workbench images\nPython 3.10 (legacy) Agent Platform Workbench images will reach end of support on\nDecember 15, 2026. After this date, the following image families stop receiving\nnew versions, security updates (CVEs), and bug fixes:\nworkbench-instances (Debian 11, Python 3.10) VM image\nworkbench-container (Python 3.10) custom container base image\nworkbench-container-slim (Python 3.10) custom container base image\nExisting instances continue to run, and you can still create an instance from a\nspecific image name in these families, but this isn't recommended. To continue\nreceiving security and bug fixes, upgrade to an actively supported image family,\nsuch as workbench-instances-2603 (Debian 12, Python 3.12) for VM images or\nworkbench-container-2606 (Python 3.12) for custom containers. For more\ninformation, see Image versioning and\nlifecycle\nand Manage image\nversions.\nFeature\nAntigravity CLI in Agent Platform Workbench instances is generally available\nThe Antigravity CLI is now generally available\n(GA) in Agent\nPlatform Workbench instances that use a Debian 12 (workbench-instances-2603)\nor later image. New instances have it turned on by default. In a JupyterLab\nterminal, you can use it to create, explain, edit, check, and run notebooks.\nYou can also create Jupyter kernels and run shell or Google Cloud commands.\nTo turn it off for an instance, set the enable-antigravity metadata key to…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-29T08:00:00.000Z",
+        "published": "2026-11-30T08:00:00.000Z",
         "isNew": false
       },
       {
@@ -401,6 +401,24 @@
     ],
     "python": [
       {
+        "title": "PSF Grants Program Funding Round: May 1 - September 30, 2027",
+        "link": "https://pyfound.blogspot.com/2026/12/psf-grants-program-funding-round-2027-1.html",
+        "summary": "As we announced in our last post about grants, the Python Software Foundation (PSF) is reopening the PSF Grants Program with a restructured schedule of two funding rounds per year. This post outlines eligibility, grant types, caps, schedule and more details for the upcoming funding round that covers Python conferences and workshops taking place between May 1 and September 30, 2027. \nOne big change we’d like to highlight is that we have brought on a new piece of software to manage our grant-making process: Good Grants. This new platform is integrated with psfmember.org and will significantly reduce workload for our program administrators and Grants Work Group (GWG). It should also provide a more modern and automated process for the program’s applicants. More information below!\n\nThe upcoming funding round\nEligibility Timeframe & Exceptions\nThe upcoming Grants Program Funding Round will be scoped to Conferences and Workshops of all types that are scheduled between May 1 and September 30, 2027. \nBased on feedback from the community and the first grants funding round we are also introducing an exception to this time frame. Events that take place before May 1st, 2027, but no earlier than March 1st, may also apply. The PSF understands that each funding round cycle is quite long (~8 months from applications opening to the end of the eligibility period) and that many community events are organized on a shorter cycle. This exception hopes to address this gap and provide more…",
+        "image": null,
+        "source": "Python Software Foundation News",
+        "published": "2026-12-01T13:57:25.971Z",
+        "isNew": false
+      },
+      {
+        "title": "Python is for Everyone: Grab PyCharm Pro for 30% off!",
+        "link": "https://pyfound.blogspot.com/2026/12/python-is-for-everyone-grab-pycharm-pro.html",
+        "summary": "Today, the Python Software Foundation (PSF) is excited to share another way for you to participate in our 2026 end-of-year fundraiser AND get awesome benefits from JetBrains! We have the opportunity to once again partner with JetBrains to deliver a special promotion: 30% off PyCharm Pro with ALL proceeds going to the PSF. Read on to learn more about the PyCharm promotion, how to grab it while it lasts, and other ways you can contribute to the PSF’s 2026 end-of-year fundraiser. Sending a big thank you to JetBrains for stepping up to provide this awesome deal 🐍⚡️\n\nLIMITED TIME! Grab PyCharm Pro at 30% off with a free tier of AI Assistant:\n\nGrab a discounted Python IDE! JetBrains is once again supporting the PSF by providing a 30% discount on PyCharm Pro and ALL proceeds will go to the PSF! You can take advantage of this discount by clicking the \"Get a new subscription\" button on the JetBrains promotion page, and the discount will be automatically applied when you check out. The promotion will only be available through December 25th, so go grab the deal today! \n\n>>> Get PyCharm Pro! <<<\n\nAlready have PyCharm? Get a 30% discount on your current subscription for your upcoming year of service. Go to the JetBrains promotion page, click the \"Existing\" tab and then click \"Renew your subscription.\" \n\nBonus: PyCharm now ships with JetBrains Air, built-in support for working with AI agents. Pick Junie Lite, JetBrains' own model, right in the IDE and start building.\n \nThere are two ways…",
+        "image": null,
+        "source": "Python Software Foundation News",
+        "published": "2026-12-01T11:44:02.159Z",
+        "isNew": false
+      },
+      {
         "title": "Announcing the PSF Security Roadmap for Python and PyPI",
         "link": "https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html",
         "summary": "The PSF Strategic Plan was announced in September this year, and among the top program goals for the next five years are “Securing Python's Software Supply Chain and Distribution Infrastructure” and to “Responsibly Grow and Advance Critical Python Infrastructure”. This Security Roadmap puts the plan into motion; below are the PSF’s areas of focus on security for the upcoming year:\n\n\n\nSustainability of PyPI Malware Remediation\nEstablish “Compromise Resilience” for PyPI and Python.org\nVulnerability Remediation and Advisory Capacity\nPost-Quantum Cryptography Readiness\nPython Security Response Team, operating a CVE Numbering Authority,removing malware from PyPI, and continuing to expand access to security features everywhere that Python projects are developed.\n\n\nEach section contains information about how to contribute to each area if you are interested. If you or your organization would like to support security work in the Python ecosystem more broadly through staffing please contact sponsor@python.org to support the PSF Developers-in-Residence program. Thanks to Alpha-Omega and Anthropic for sponsoring security-focused staff at the Python Software Foundation.\n\nSustainability of PyPI Malware Remediation\nwe announced a new program for reporting malware to PyPI admins using an API for a tighter integration between security researchers scanning for malware and the admins triaging these reports. This program has been a quiet success so far, and we plan to expand the program in 2027…",
@@ -452,24 +470,6 @@
         "image": null,
         "source": "Python Insider",
         "published": "2026-11-10T00:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "How the Python ecosystem responded to the eMudhra intermediate compromise",
-        "link": "https://pyfound.blogspot.com/2026/11/how-python-ecosystem-responded-to.html",
-        "summary": "The news of the eMudhra Intermediate CA compromise was published on October 20th, 2026. Responding to an incident like a Certificate Authority (CA) compromise at an ecosystem-scale is far from “routine”; the assumption that HTTPS is secure is baked into many aspects of Python applications and packaging. This meant it was critical to mount a response that was both comprehensive and customized to each affected project and service, ranging from the Python language, pip, and the Python Package Index (PyPI).\n\n\nThis is where security staffing at the Python Software Foundation made a difference for Python. Staffing meant that Seth Larson, the Security Developer-in-Residence, was on standby able to respond and begin work on the issue immediately. Pre-existing relationships with affected project maintainers afforded plenty of trust, and the work was completed in a way that respected the time of volunteer maintainers for affected packages by reaching out proactively with clear next steps. Thanks to Alpha-Omega for funding the Security Developer-in-Residence position at the Python Software Foundation.\n\n\nThe incident was mitigated across multiple components within two days. Thanks to the work of their respective maintainers: fixes were made available for certifi, Python, pip, uv, sigstore, virtualenv, conda, pixi, manylinux, gh-action-pypi-publish, and many other projects. Vulnerable versions of certifi, pip, and sigstore were patched across all projects and services that the Python…",
-        "image": null,
-        "source": "Python Software Foundation News",
-        "published": "2026-11-05T14:05:46.437Z",
-        "isNew": false
-      },
-      {
-        "title": "Joshua Mcshannon Joins the PSF as Infrastructure Engineer",
-        "link": "https://pyfound.blogspot.com/2026/11/joshua-mcshannon-joins-psf-as.html",
-        "summary": "The Python Software Foundation (PSF) is excited to announce our newest staff\n  member and Infrastructure Engineer,\n  Joshua Mcshannon, reporting to\n  Director of Engineering Jacob Coffee. Joshua brings over 16 years of technical\n  expertise from various backgrounds including bootstrapped startups and big\n  tech. Most recently he built an AI-integrated learning platform for\n  cybersecurity students and taught secure web application development along\n  with DevOps/platform engineering.\n\n\n\n  \n    \n  \n\n\n\n  Joshua will focus on reducing operational complexity and toil of the PSF\n  infrastructure, optimizing to better serve the community at large and internal\n  PSF platforms that CPython core developers and staff members rely on daily;\n  this includes services like python.org, PyPI,\n  and infrastructure behind\n  PyCon US.\n  With Joshua on the team, the PSF will gain much needed redundancy for on-call\n  rotations as well as capacity for new infrastructure projects.\n\n\n“We put people on the moon with a Ti-82, I’m sure we can figure something out.” \ndiscuss.python.org!\n\n\nAbout the Python Software Foundation\nsponsorship program,\n  donate directly here,\n  or contact our team!",
-        "image": "https://lh3.googleusercontent.com/-dlftuaxO6vA/auj6HezTZ1I/AAAAAAAAA2g/z7Omo6TJqSsmhWqL3Y7pruSitgM24TpnQCK4BGAsYHQ/s72-c/image1.jpg",
-        "source": "Python Software Foundation News",
-        "published": "2026-11-04T13:59:48.025Z",
         "isNew": false
       }
     ],
