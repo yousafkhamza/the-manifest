@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T00:07:11.650Z",
+  "generatedAt": "2026-12-01T07:42:51.760Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -30,6 +30,15 @@
   ],
   "topics": {
     "aws": [
+      {
+        "title": "AWS builds new paths from idea to app for developers",
+        "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+        "summary": "AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.",
+        "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/11/27/475e19e44c86837883217c4cd9bc1da1c741ea9131632c4ebd62ae3799280463.png",
+        "source": "AWS News Blog",
+        "published": "2026-12-01T03:30:48.000Z",
+        "isNew": false
+      },
       {
         "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
         "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/",
@@ -91,15 +100,6 @@
         "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/09/20/2026-s3-tables-hive-to-iceberg-1.jpg",
         "source": "AWS News Blog",
         "published": "2026-11-04T23:34:52.000Z",
-        "isNew": false
-      },
-      {
-        "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
-        "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/",
-        "summary": "The agentic launches that stayed with me last week had nothing to do with how capable a model is. They were about reach. AWS Step Functions, which already orchestrates over 220 AWS services, can now be handed to an agent as a tool, so workflows teams already trust became callable without a rewrite. In the […]",
-        "image": null,
-        "source": "AWS News Blog",
-        "published": "2026-11-02T16:45:48.000Z",
         "isNew": false
       }
     ],
@@ -179,6 +179,24 @@
     ],
     "gcp": [
       {
+        "title": "November 30, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
+        "summary": "Agent Platform Workbench\nFeature\nAntigravity CLI in Agent Platform Workbench instances is generally available\nThe Antigravity CLI is now generally available\n(GA) in Agent\nPlatform Workbench instances that use a Debian 12 (workbench-instances-2603)\nor later image. New instances have it turned on by default. In a JupyterLab\nterminal, you can use it to create, explain, edit, check, and run notebooks.\nYou can also create Jupyter kernels and run shell or Google Cloud commands.\nTo turn it off for an instance, set the enable-antigravity metadata key to\nfalse. For more information, see Use the Antigravity\nCLI.\nAlloyDB for PostgreSQL\nFeature\nAlloyDB for PostgreSQL parameterized secure views are now generally available (GA).\nParameterized secure views provide application data security and fine-grained row access control in database views.\nApigee hybrid\nAnnouncement\nv1.14.11\nOn November 30, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.14.11.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.14.11.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nFixed\nFixed in this release\nBug…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-11-30T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "November 29, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#November_29_2026",
+        "summary": "Cortex Framework\nDeprecated\nVersion 7.1 deprecates the following command and legacy configuration options:\nRenamed Knowledge Catalog synchronization command:\nThe uv run cortex-kc-sync command is deprecated. Update deployment scripts\nand automation pipelines to use the\nuv run cortex-create-kc-data-products command.\nLegacy configuration fields, flags, and builder aliases:\nLegacy configuration fields, command-line flags, builder aliases, and\npartitioning values are deprecated in favor of standardized\ndeployment configuration\nand extensibility patterns. For the\ncomplete list of replacements and migration guidance, see\nCortex Framework deprecations.",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-11-29T08:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "November 27, 2026",
         "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
         "summary": "Google Cloud Contact Center as a Service\nAnnouncement\nGoogle Cloud CCaaS 6.38\nWe've released version 6.38 of Google Cloud CCaaS.\nThe timing of the update to your instance depends on the deployment schedule\nthat you have chosen. For more information, see Deployment\nschedules.\nFixed\nThis release addresses the following issues:\nFixed an issue where agents became stuck in an assigned chat state without\nthe ability to send or receive messages following a rapid reactivation of an\ninactivity-dismissed session.\n\n\nFixed an issue where high call volumes in queues with no available agents\ncaused system instability and dropped calls.\n\n\nFixed an issue where high volumes of instance-wide queue updates caused\nexcessive network traffic and connection saturation in the agent desktop.\n\n\nFixed an issue where long-duration voice calls stopped transcribing for\nsilent participants after 60 minutes due to connection timeouts.\n\n\nFixed an issue where transferring a call to a queue with automatic\nredirection to a virtual agent-only target incorrectly routed the caller to\na human-agent queue.\n\n\nFixed an issue where agents incorrectly received calls from team-based\nqueues if they possessed skills previously associated with those queues.\n\n\nFixed an issue where skills-based cascade queues failed with an error when\none level of the cascade had no active skill requirement while another level\ndid.\n\n\nFixed an issue where inbound IVR callers couldn't hear or speak with\nexternal parties after being deflected…",
@@ -230,24 +248,6 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-11-21T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "November 20, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_20_2026",
-        "summary": "Apigee hybrid\nAnnouncement\nv1.17.5\nOn November 20, 2026 we released an updated version of the Apigee hybrid\nsoftware, v1.17.5.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.17.5.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nSecurity\nBug ID\nDescription\n\n\n\n\nN/A\nSecurity fixes for apigee-hybrid-cassandra.\n\n\n\nApp Engine flexible environment Java\nSecurity\nThe following runtime language contains important security updates:\nJava 17 and later: 17.0.21.1+2, 21.0.13.1+2, 25.0.5.1+2\nTake immediate action by rebuilding and redeploying your applications to pick up\nthe patched Java runtime, and then remove any temporary JDK_JAVA_OPTIONS\nmitigation flags.\nFor more information, see security bulletin\nGCP-2026-082.\nApp Engine standard environment Java\nSecurity\nThe following runtime language contains important security updates:\nJava 17 and later: 17.0.21.1+2, 21.0.13.1+2, 25.0.5.1+2\nApplications receive the patched runtime automatically with no action required.\nTo refresh warm instances immediately, redeploy your application.\nIf you added a temporary JDK_JAVA_OPTIONS mitigation flag in app.yaml or…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-20T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "November 19, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_19_2026",
-        "summary": "Agent Registry\nFeature\nAgent Registry supports Model Context Protocol (MCP) tool protocol-level\nmetadata, including Identity-Aware Proxy (IAP) policy hints for tool enablement\nand human-in-the-loop (HITL) controls, as well as provider metadata attributes\n(Preview).\nFor more information, see\nMCP server specifications and\nResource attributes.\nBigQuery\nFeature\nYou can now enable agent observability with the Data Engineering Agent\nto monitor the agent's token consumption, request volume, and model latency in\nCloud Monitoring and inspect execution traces and tool calls in Cloud Trace.\nThis feature is\ngenerally available\n(GA).\nFeature\nYou can now create AI indexes using the\nCREATE AI INDEX statement\nto perform natural language searches across table columns with the\nAI.SEARCH function\nwithout manually generating embeddings or managing models. To learn how to\ncreate, monitor, and delete AI indexes, see\nUse AI indexes. This feature is in\nPreview.\nFeature\nYou can use the\nvalidation service in the\nBigQuery Migration Service to verify that tables migrated from your source data\nwarehouse match your target tables in BigQuery across schemas, aggregate\nmetrics, and row-level data. This feature is available in\nPreview.\nSecurity\nA path traversal vulnerability in workspace directory handling and Git\nintegration was discovered in Dataform, BigQuery Studio, and Colab Enterprise.\nFor more information, see the\nGCP-2026-084\nsecurity bulletin.\nCloud Asset Inventory\nFeature\nThe following resource…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-19T08:00:00.000Z",
         "isNew": false
       }
     ],
@@ -407,7 +407,7 @@
         "image": null,
         "source": "Python Software Foundation News",
         "published": "2026-11-30T20:03:07.029Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Reopening the PSF Grants Program with Twice-Yearly Funding Rounds",
@@ -629,7 +629,7 @@
         "image": null,
         "source": "Node.js Blog",
         "published": "2026-11-30T23:08:34.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Node.js 26.14.0 (LTS)",
@@ -638,7 +638,7 @@
         "image": null,
         "source": "Node.js Blog",
         "published": "2026-11-30T23:08:18.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Node.js 27.0.0-alpha.0.2.0 (Alpha)",
