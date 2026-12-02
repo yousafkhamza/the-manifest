@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T09:04:07.341Z",
+  "generatedAt": "2026-12-02T14:26:16.228Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "label": "Terraform",
-      "version": "v1.17.2"
+      "version": "v1.17.3"
     },
     {
       "label": "Python",
@@ -179,9 +179,18 @@
     ],
     "gcp": [
       {
+        "title": "December 02, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_02_2026",
+        "summary": "API Gateway\nFeature\nAPI Gateway agent skills\nAPI Gateway agent skills are available in the public\ngoogle/skills repository:\napi-gateway-openapi-spec-authoring,\napi-gateway-backend-security-and-rate-limiting, api-gateway-mcp-server, and\napi-gateway-troubleshooting. AI coding agents that use these skills can help\nyou write OpenAPI documents for API Gateway, require API keys or JSON Web Tokens\n(JWTs), set quotas, expose your REST APIs as Model Context Protocol (MCP) tools\n(Preview), and troubleshoot failed requests. For more information, see\nAPI Gateway agent skills.\nCloud CDN\nFeature\nCloud CDN image optimization offloads compute-intensive image\ntransformations, such as resizing, cropping, and format conversion to reduce\norigin server load and egress costs. Cloud CDN image optimization now\nalso supports the Coalition for Content Provenance and Authenticity (C2PA)\ncontent credentials. This feature is Generally Available.\nFor more information, see Image optimization overview.\nFor information on pricing, see Cloud CDN pricing.\nCompute Engine\nFeature\nPreview: To protect a stateful workload that runs on a single VM against\nzonal disruptions, you can create a high availability controller. When a\ndisruption occurs or when you trigger a failover, the controller moves your VM\nto a secondary zone. The controller force-attaches your regional disks in the\nsecondary zone, starts the VM with the same configuration, and redirects network\ntraffic to it. For more information, see\nAbout high…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-02T08:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "December 01, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_01_2026",
-        "summary": "Virtual Private Cloud\nFeature\nGeneral Availability: Service producers can reserve static internal IPv4 or\nIPv6 addresses from a network attachment's\nsubnet\nfor Private Service Connect interfaces. Reserved addresses persist when\nproducers delete or replace a VM or interface, keeping the IP address available\nfor reuse.",
+        "summary": "BigQuery\nFeature\nYou can now use Google Drive objects with\nObjectRef values\nand the\nOBJ.LIST,\nOBJ.MAKE_REF,\nand\nOBJ.FETCH_METADATA\nfunctions to discover and analyze unstructured data that's stored in Google Drive.\nYou can pass Google Drive ObjectRef values directly into BigQuery\ngenerative AI functions\nfor multimodal analysis using your Google Account user credentials.\nThis feature is in\nPreview and requires\nallowlisting. To request access for your project, send an email to\nbq-objectref-feedback@google.com\nwith your project ID.\nGemini Enterprise\nFeature\nGemini Enterprise: Datadog data store\nThe Datadog data store is\ngenerally available (GA) in Gemini Enterprise. You can use natural language to\nsearch Datadog monitors, logs, metrics, traces, and incidents, and read or edit\ndashboards and notebooks. For more information, see\nConnect a third-party data source.\nVirtual Private Cloud\nFeature\nGeneral Availability: Service producers can reserve static internal IPv4 or\nIPv6 addresses from a network attachment's\nsubnet\nfor Private Service Connect interfaces. Reserved addresses persist when\nproducers delete or replace a VM or interface, keeping the IP address available\nfor reuse.",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-01T08:00:00.000Z",
@@ -240,15 +249,6 @@
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-11-23T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "November 21, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_21_2026",
-        "summary": "App Engine flexible environment PHP\nSecurity\nThe following runtime language contains important security updates:\nPHP 8.2 and later: 8.2.36, 8.3.37, 8.4.28, 8.5.13\nTake immediate action by rebuilding and redeploying your applications to pick up\nthe patched PHP runtime, and then remove any temporary\nsession.upload_progress.enabled = 0 mitigation settings from the php.ini\nfile.\nFor more information, see security bulletin\nGCP-2026-090.\nApp Engine standard environment PHP\nSecurity\nThe following runtime language contains important security updates:\nPHP 8.2 and later: 8.2.36, 8.3.37, 8.4.28, 8.5.13\nApplications receive the patched runtime automatically with no action required.\nTo refresh warm instances immediately, redeploy your application.\nIf you added a temporary session.upload_progress.enabled = 0 mitigation\nsetting in the php.ini file, remove it and redeploy.\nFor more information, see security bulletin\nGCP-2026-090.\nBuildpacks\nSecurity\nThe following runtime language contains important security updates:\nPHP 8.2 and later: 8.2.36, 8.3.37, 8.4.28, 8.5.13\nTake immediate action by rebuilding and redeploying your applications to pick up\nthe patched PHP runtime, and then remove any temporary\nsession.upload_progress.enabled = 0 mitigation settings from the php.ini\nfile.\nFor more information, see security bulletin\nGCP-2026-090.\nCloud Run\nSecurity\nThe following runtime language contains important security updates:\nPHP 8.2 and later: 8.2.36, 8.3.37, 8.4.28, 8.5.13\nWorkloads with…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-21T08:00:00.000Z",
-        "isNew": false
       }
     ],
     "kubernetes": [
@@ -259,7 +259,7 @@
         "image": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/psi-utilization-vs-pressure.svg",
         "source": "Kubernetes Blog",
         "published": "2026-12-01T18:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Kubernetes v1.38 Sneak Peek",
@@ -327,6 +327,15 @@
     ],
     "terraform": [
       {
+        "title": "v1.17.3",
+        "link": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
+        "summary": "1.17.3 (December 2, 2026)",
+        "image": "https://avatars.githubusercontent.com/u/82989873?s=60&v=4",
+        "source": "Release notes from terraform",
+        "published": "2026-12-02T13:43:10.000Z",
+        "isNew": false
+      },
+      {
         "title": "v1.17.2",
         "link": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2",
         "summary": "1.17.2 (November 11, 2026)\nENHANCEMENTS:\nquery: Improve performance and reduce allocations when generating configuration from large HCP Terraform queries. (#39470)\nBUG FIXES:\nProviders referencing a managed resource with detroy=false can cause a cycle (#39507)\ninit: Fix repeated unavailable-provider schema warnings in log output (#39517)",
@@ -387,15 +396,6 @@
         "image": "https://avatars.githubusercontent.com/u/82989873?s=60&v=4",
         "source": "Release notes from terraform",
         "published": "2026-10-07T19:46:06.000Z",
-        "isNew": false
-      },
-      {
-        "title": "v1.16.5",
-        "link": "https://github.com/hashicorp/terraform/releases/tag/v1.16.5",
-        "summary": "1.16.5 (September 30, 2026)\nBUG FIXES:\nFixed a crash that happens when a tainted instance state is seen without a valid status (#39287)\nresource-identity: fixed an issue where resource identity could be nil during delete (#39285)",
-        "image": "https://avatars.githubusercontent.com/u/82989873?s=60&v=4",
-        "source": "Release notes from terraform",
-        "published": "2026-10-02T13:04:00.000Z",
         "isNew": false
       }
     ],
@@ -623,6 +623,15 @@
     ],
     "javascript": [
       {
+        "title": "Wednesday, December 9, 2026 Security Releases",
+        "link": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-02T12:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "Node.js 24.23.0 (LTS)",
         "link": "https://nodejs.org/en/blog/release/v24.23.0",
         "summary": "",
@@ -683,15 +692,6 @@
         "image": null,
         "source": "Node.js Blog",
         "published": "2026-11-11T16:45:11.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 22.23.5 (LTS)",
-        "link": "https://nodejs.org/en/blog/release/v22.23.5",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-11T16:44:58.000Z",
         "isNew": false
       }
     ]
