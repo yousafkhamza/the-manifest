@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T14:26:16.228Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T05:00:00.422Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -30,6 +30,15 @@
   ],
   "topics": {
     "aws": [
+      {
+        "title": "AWS helps agents do more with your data",
+        "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+        "summary": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.",
+        "image": null,
+        "source": "AWS News Blog",
+        "published": "2026-12-02T16:31:02.000Z",
+        "isNew": true
+      },
       {
         "title": "AWS builds for more ambitious agents",
         "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
@@ -92,18 +101,18 @@
         "source": "AWS News Blog",
         "published": "2026-11-16T17:55:46.000Z",
         "isNew": false
-      },
-      {
-        "title": "Test your applications against AWS locally with AWS Emulator",
-        "link": "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/",
-        "summary": "AWS Emulator is a free, open-source local emulator in Rust that lets developers test applications against nearly every AWS service on their own machine using the same CLI and SDK commands, with fidelity measured against real AWS behavior.",
-        "image": null,
-        "source": "AWS News Blog",
-        "published": "2026-11-11T19:00:44.000Z",
-        "isNew": false
       }
     ],
     "azure": [
+      {
+        "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+        "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+        "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.\nThe post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-02T17:00:00.000Z",
+        "isNew": true
+      },
       {
         "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
         "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work/",
@@ -166,22 +175,13 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-06T19:08:44.000Z",
         "isNew": false
-      },
-      {
-        "title": "Stop treating agents as one-off projects and start running them as a continuous discipline",
-        "link": "https://azure.microsoft.com/en-us/blog/stop-treating-agents-as-one-off-projects-and-start-running-them-as-a-continuous-discipline/",
-        "summary": "AI must be selected, architected, and managed as a continuous business discipline, not a series of isolated projects.\nThe post Stop treating agents as one-off projects and start running them as a continuous discipline appeared first on Microsoft Azure Blog.",
-        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/10/CLO20b_Jean_Alain_casual_office_003.jpg",
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-05T17:00:00.000Z",
-        "isNew": false
       }
     ],
     "gcp": [
       {
         "title": "December 02, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_02_2026",
-        "summary": "API Gateway\nFeature\nAPI Gateway agent skills\nAPI Gateway agent skills are available in the public\ngoogle/skills repository:\napi-gateway-openapi-spec-authoring,\napi-gateway-backend-security-and-rate-limiting, api-gateway-mcp-server, and\napi-gateway-troubleshooting. AI coding agents that use these skills can help\nyou write OpenAPI documents for API Gateway, require API keys or JSON Web Tokens\n(JWTs), set quotas, expose your REST APIs as Model Context Protocol (MCP) tools\n(Preview), and troubleshoot failed requests. For more information, see\nAPI Gateway agent skills.\nCloud CDN\nFeature\nCloud CDN image optimization offloads compute-intensive image\ntransformations, such as resizing, cropping, and format conversion to reduce\norigin server load and egress costs. Cloud CDN image optimization now\nalso supports the Coalition for Content Provenance and Authenticity (C2PA)\ncontent credentials. This feature is Generally Available.\nFor more information, see Image optimization overview.\nFor information on pricing, see Cloud CDN pricing.\nCompute Engine\nFeature\nPreview: To protect a stateful workload that runs on a single VM against\nzonal disruptions, you can create a high availability controller. When a\ndisruption occurs or when you trigger a failover, the controller moves your VM\nto a secondary zone. The controller force-attaches your regional disks in the\nsecondary zone, starts the VM with the same configuration, and redirects network\ntraffic to it. For more information, see\nAbout high…",
+        "summary": "API Gateway\nFeature\nAPI Gateway agent skills\nAPI Gateway agent skills are available in the public\ngoogle/skills repository:\napi-gateway-openapi-spec-authoring,\napi-gateway-backend-security-and-rate-limiting, api-gateway-mcp-server, and\napi-gateway-troubleshooting. AI coding agents that use these skills can help\nyou write OpenAPI documents for API Gateway, require API keys or JSON Web Tokens\n(JWTs), set quotas, expose your REST APIs as Model Context Protocol (MCP) tools\n(Preview), and troubleshoot failed requests. For more information, see\nAPI Gateway agent skills.\nApigee hybrid\nAnnouncement\nv1.17.6\nOn December 2, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.17.6.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.17.6.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nFixed\nFixed in this release\nBug ID\nDescription\n\n\n\n\n591152099\nFixed an issue where the apigee-valkey-envoy-readiness init container of the runtime pod ignored the hub and runtime.image.url properties and used a default image.\n\n\n586590981\nFixed an issue where apigee-watcher status reports for instances…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-02T08:00:00.000Z",
@@ -190,7 +190,7 @@
       {
         "title": "December 01, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_01_2026",
-        "summary": "BigQuery\nFeature\nYou can now use Google Drive objects with\nObjectRef values\nand the\nOBJ.LIST,\nOBJ.MAKE_REF,\nand\nOBJ.FETCH_METADATA\nfunctions to discover and analyze unstructured data that's stored in Google Drive.\nYou can pass Google Drive ObjectRef values directly into BigQuery\ngenerative AI functions\nfor multimodal analysis using your Google Account user credentials.\nThis feature is in\nPreview and requires\nallowlisting. To request access for your project, send an email to\nbq-objectref-feedback@google.com\nwith your project ID.\nGemini Enterprise\nFeature\nGemini Enterprise: Datadog data store\nThe Datadog data store is\ngenerally available (GA) in Gemini Enterprise. You can use natural language to\nsearch Datadog monitors, logs, metrics, traces, and incidents, and read or edit\ndashboards and notebooks. For more information, see\nConnect a third-party data source.\nVirtual Private Cloud\nFeature\nGeneral Availability: Service producers can reserve static internal IPv4 or\nIPv6 addresses from a network attachment's\nsubnet\nfor Private Service Connect interfaces. Reserved addresses persist when\nproducers delete or replace a VM or interface, keeping the IP address available\nfor reuse.",
+        "summary": "BigQuery\nFeature\nYou can now use Google Drive objects with\nObjectRef values\nand the\nOBJ.LIST,\nOBJ.MAKE_REF,\nand\nOBJ.FETCH_METADATA\nfunctions to discover and analyze unstructured data that's stored in Google Drive.\nYou can pass Google Drive ObjectRef values directly into BigQuery\ngenerative AI functions\nfor multimodal analysis using your Google Account user credentials.\nThis feature is in\nPreview and requires\nallowlisting. To request access for your project, send an email to\nbq-objectref-feedback@google.com\nwith your project ID.\nCloud SQL for MySQL\nChange\nCloud SQL for MySQL 9.7.2 is upgraded to MySQL 9.7.4. For more information, see\nthe MySQL 9.7.4 Release Notes\nand Cloud SQL database versions.\nChange\nCloud SQL for MySQL 8.4.11 is upgraded to MySQL 8.4.13. For more information,\nsee the MySQL 8.4.13 Release Notes\nand Cloud SQL database versions.\nGemini Enterprise\nFeature\nGemini Enterprise: Datadog data store\nThe Datadog data store is\ngenerally available (GA) in Gemini Enterprise. You can use natural language to\nsearch Datadog monitors, logs, metrics, traces, and incidents, and read or edit\ndashboards and notebooks. For more information, see\nConnect a third-party data source.\nVirtual Private Cloud\nFeature\nGeneral Availability: Service producers can reserve static internal IPv4 or\nIPv6 addresses from a network attachment's\nsubnet\nfor Private Service Connect interfaces. Reserved addresses persist when\nproducers delete or replace a VM or interface, keeping the IP address…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-01T08:00:00.000Z",
@@ -217,7 +217,7 @@
       {
         "title": "November 26, 2026",
         "link": "https://docs.cloud.google.com/release-notes#November_26_2026",
-        "summary": "Managed Service for Apache Airflow\nFeature\nAgentic upgrade check\nis available in Managed Airflow.\nBefore upgrading your environment, you can run an upgrade check in the Google\nCloud console to ask Managed Airflow Agent what changes your DAGs require to\nwork with a selected Airflow build or image version.\nIssue\nAirflow tasks that use Apache Beam Java operators (BeamRunJavaPipelineOperator\nand DataflowCreateJavaJobOperator) can stop responding or deadlock when the\nJAVA_TOOL_OPTIONS environment variable is set on Airflow workers as part of\nthe CVE-2026-114938\nmitigation.\nStarting November 25, 2026, Managed Airflow no longer automatically sets\nJAVA_TOOL_OPTIONS in builds that already include a patched OpenJDK 21 version:\nManaged Airflow (Gen 3): composer-3-airflow-3.3.1-build.10,\ncomposer-3-airflow-3.2.2-build.14, composer-3-airflow-2.11.1-build.27,\nand later builds.\nManaged Airflow (Gen 2): composer-2.18.2-airflow-2.11.1 and later versions.\nTo resolve this issue, upgrade your environment to one of these patched versions\nand remove any manual JAVA_TOOL_OPTIONS environment variable, or install the\nbeam_pipe_deadlock_fix.py\nworkaround plugin from GitHub in the plugins/ folder of your environment's\nbucket. For affected versions and step-by-step instructions, see the known issue\nfor\nManaged Airflow (Gen 3)\nor\nManaged Airflow (Gen 2).",
+        "summary": "Gemini\nOther\nBug fixes in VS Code\nVarious bug fixes and minor product enhancements.\nManaged Service for Apache Airflow\nFeature\nAgentic upgrade check\nis available in Managed Airflow.\nBefore upgrading your environment, you can run an upgrade check in the Google\nCloud console to ask Managed Airflow Agent what changes your DAGs require to\nwork with a selected Airflow build or image version.\nIssue\nAirflow tasks that use Apache Beam Java operators (BeamRunJavaPipelineOperator\nand DataflowCreateJavaJobOperator) can stop responding or deadlock when the\nJAVA_TOOL_OPTIONS environment variable is set on Airflow workers as part of\nthe CVE-2026-114938\nmitigation.\nStarting November 25, 2026, Managed Airflow no longer automatically sets\nJAVA_TOOL_OPTIONS in builds that already include a patched OpenJDK 21 version:\nManaged Airflow (Gen 3): composer-3-airflow-3.3.1-build.10,\ncomposer-3-airflow-3.2.2-build.14, composer-3-airflow-2.11.1-build.27,\nand later builds.\nManaged Airflow (Gen 2): composer-2.18.2-airflow-2.11.1 and later versions.\nTo resolve this issue, upgrade your environment to one of these patched versions\nand remove any manual JAVA_TOOL_OPTIONS environment variable, or install the\nbeam_pipe_deadlock_fix.py\nworkaround plugin from GitHub in the plugins/ folder of your environment's\nbucket. For affected versions and step-by-step instructions, see the known issue\nfor\nManaged Airflow (Gen 3)\nor\nManaged Airflow (Gen 2).",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-11-26T08:00:00.000Z",
