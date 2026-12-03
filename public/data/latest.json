@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T05:00:00.422Z",
+  "generatedAt": "2026-12-03T13:31:03.549Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -37,7 +37,7 @@
         "image": null,
         "source": "AWS News Blog",
         "published": "2026-12-02T16:31:02.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "AWS builds for more ambitious agents",
@@ -111,7 +111,7 @@
         "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg",
         "source": "Microsoft Azure Blog",
         "published": "2026-12-02T17:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
