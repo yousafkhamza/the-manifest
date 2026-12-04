@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T19:44:24.233Z",
+  "generatedAt": "2026-12-04T23:55:28.047Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -181,7 +181,7 @@
       {
         "title": "December 04, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_04_2026",
-        "summary": "Dataform\nFeature\nYou can attach custom BigQuery job labels to queries run by Dataform in \nDataform core versions 3.1.3 or later.\nFor more information, see\nLabel BigQuery jobs.\nThis feature is\ngenerally available\n(GA).\nManaged Service for Apache Airflow\nChange\nNew Managed Airflow (Gen 2) environments can no longer be created in\nDelhi (asia-south2), Dammam (me-central2), Tel Aviv (me-west1),\nToronto (northamerica-northeast2), and Santiago (southamerica-west1).\nWe are switching these regions to support only Managed Airflow (Gen 3)\nenvironments. Existing Managed Airflow (Gen 2) environments in these regions\naren't affected by this change.",
+        "summary": "Apigee hybrid\nAnnouncement\nv1.15.12\nOn December 4, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.15.12.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.15.12.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nChange\nThe runtime continues to use ApigeeValkey (ApigeeRedis remains installed)\nApigee hybrid v1.15.12 makes no further change to the\nValkey migration\nintroduced in v1.15.11. As in v1.15.11, the runtime uses the ApigeeValkey\nresource as its key-value store with\nao.args.valkeyBackend\nset to true by default, and the ApigeeRedis resource and apigee-redis\nchart remain installed and are not removed in v1.15.12. Keep the apigee-redis\nchart installed and continue to upgrade it with the other charts, because a\nrollback needs it.\nIf you upgrade directly from v1.15.10 to v1.15.12, follow the Valkey cutover\nsteps described for v1.15.11 in\nPrepare to move the runtime to Valkey:\nMake sure that your cluster runs v1.15.10 or a later 1.15 version. If you\nupgrade from v1.14, upgrade to v1.15.10 first. Otherwise, the\napigee-operator chart stops the upgrade with an error.\nIn…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-04T08:00:00.000Z",
