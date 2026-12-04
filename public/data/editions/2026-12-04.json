@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T05:56:37.279Z",
+  "generatedAt": "2026-12-04T19:44:24.233Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -179,13 +179,22 @@
     ],
     "gcp": [
       {
+        "title": "December 04, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_04_2026",
+        "summary": "Dataform\nFeature\nYou can attach custom BigQuery job labels to queries run by Dataform in \nDataform core versions 3.1.3 or later.\nFor more information, see\nLabel BigQuery jobs.\nThis feature is\ngenerally available\n(GA).\nManaged Service for Apache Airflow\nChange\nNew Managed Airflow (Gen 2) environments can no longer be created in\nDelhi (asia-south2), Dammam (me-central2), Tel Aviv (me-west1),\nToronto (northamerica-northeast2), and Santiago (southamerica-west1).\nWe are switching these regions to support only Managed Airflow (Gen 3)\nenvironments. Existing Managed Airflow (Gen 2) environments in these regions\naren't affected by this change.",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-04T08:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "December 03, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_03_2026",
         "summary": "Agent Platform Workbench\nDeprecated\nGemini CLI removed from Agent Platform Workbench images\nThe legacy Gemini CLI and its JupyterLab launcher extension have been removed\nfrom new Agent Platform Workbench VM and custom container images. Use the\nAntigravity CLI instead on Debian 12 (workbench-instances-2603) or later\nimages. For more information, see Use the Antigravity\nCLI.\nApigee X\nAnnouncement\nOn December 3, 2026, we released an updated version of Apigee (1-18-0-apigee-11).\nNote: Rollouts of this release began today and can take four or more business\ndays to complete across all Google Cloud zones. Your instances might not have\nthe features and fixes available until the rollout is complete.\nSecurity\nBug ID\nDescription\n\n\n\n\n586999708\nSecurity fix for Apigee. Mitigates CVE-2026-114938 in the Semantic Governance runtime by disabling the HotSpot Base64 intrinsic.\n\n\n579642568\nSecurity fix for Apigee. Hardened <JythonURL> Python policy deployment and child classloader confinement with bytecode verification and restricted python:* grants. Java callouts that run work on shared JDK pools (for example, CompletableFuture.supplyAsync or parallelStream) are evaluated against the global security policy, and creating platform threads directly or from shared-pool workers is blocked.\n\n\n579641399\nSecurity fix for Apigee. TLS certificate and hostname verification is now enforced in the internal HTTP client when trustAllTLS is false, and JWKS HTTPS fetches fail closed on TLS errors by default.…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-03T08:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "December 02, 2026",
@@ -239,15 +248,6 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-11-25T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "November 24, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_24_2026",
-        "summary": "Apigee hybrid\nAnnouncement\nv1.15.11\nOn November 24, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.15.11.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.15.11.\nFor information about new installations, see\nThe big picture.\nNote: Before upgrading to v1.15.11, you must upgrade to v1.15.10 first. As part\nof the phased migration from ApigeeRedis to ApigeeValkey, v1.15.11 changes\nthe default value of\nao.args.valkeyBackend\nto true. During the apigee-operator upgrade, v1.15.11 verifies that\nApigeeRedis was upgraded through v1.15.10. For more information, see\nUpgrading Apigee hybrid.Note: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nFixed\nFixed in this release\nBug ID\nDescription\n\n\n\n\n583672651\nFixed a connection count leak in the apigee-runtime HTTP server on management ports (for example, 8843) that could inflate the Horizontal Pod Autoscaler (HPA) AverageValue metric and pin runtime replicas at maxReplicas.\n\n\n582790971\nFixed an issue where debug sessions could show unmasked payloads, query parameters, headers, or flow variables when another session or a masking error intervened.\n\n\n582790249\nFixed an issue where debug traces dropped the…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-24T08:00:00.000Z",
         "isNew": false
       }
     ],
