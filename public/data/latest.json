@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T23:21:06.246Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T16:58:38.761Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -179,6 +179,15 @@
     ],
     "gcp": [
       {
+        "title": "December 07, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
+        "summary": "Application Integration\nAnnouncement\nTemplate share, unshare, and use permissions require an editor role\nStarting December 7, 2026, the following roles no longer include the\nintegrations.templates.share, integrations.templates.unshare, and\nintegrations.templates.use permissions:\nViewer (roles/viewer)\nReader (roles/reader)\nIntegrations Viewer (roles/integrations.viewer)\nSupport User (roles/iam.supportUser)\nPrincipals with only these roles receive a PERMISSION_DENIED error when\nperforming these actions.\nTo share or unshare a template, create an integration from a template, or\nimport a template into an existing integration, you need a role that includes\nthese permissions, such as Application Integration Editor\n(roles/integrations.integrationEditor), Application Integration Admin\n(roles/integrations.integrationAdmin), Integrations Admin\n(roles/integrations.admin), Editor (roles/editor), or Owner\n(roles/owner).\nFor more information, see\nShare templates,\nCreate an integration from a template,\nand\nprojects.locations.templates.import.\nDialogflow\nSecurity\nThe Dialogflow ES WeChat integration enforces SHA-1 signature verification on\nincoming POST webhook requests using the signature, timestamp, and nonce\nquery parameters. Requests with missing parameters, timestamps outside a\n5-minute window, or invalid signatures fail with an HTTP 400 Bad Request\nerror. Make sure any proxy forwards these query parameters unmodified.\nBreaking\nIn Dialogflow CX,\nFlows.ImportFlow\nruns full\nwebhook…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-07T08:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "December 06, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
         "summary": "Google SecOps\nFeature\nLog Types and Parsers in Content Hub\nYou can now browse, search, and inspect supported log types and parsers\n(default, custom, and parser extensions) from the Log Types and Parsers page\nin Content Hub. Filter log types by parser availability and ingestion\nstatus, inspect parsing logic (Grok, JSON, or regular expressions), create\ncustom parsers, or open parser management directly from the catalog.\nFor more information, see\nWhat can I do on the Log Types and Parsers page?\nFixed\nDefault Access Settings \"Select All\" environment selection\nPreviously, selecting Select All for Environments in Default Access\nSettings (Settings > Access Management > Group Mapping) saved a\nplaceholder instead of expanding to the tenant's current environments. Selecting\nSelect All now expands to the administrator's current allowed environments\nwhen saved.\nAdministrators who previously saved Default Access Settings with Select All\n(Current Environments) should open Default Access Settings and click Save\nagain after this release for the fix to take effect. Saving captures a snapshot\nof the administrator's current allowed environments.\nFor more information about configuring Default Access Settings, see\nMap users with third-party identity\nand Map users with Cloud Identity.\nThis fix rolls out in two stages: first-stage regions\nreceive the update on Sunday, December 6, 2026, and second-stage regions receive the update on Sunday, \nDecember 13, 2026.\nFeature\nGranular Cloud IAM permissions…",
@@ -239,15 +248,6 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-11-27T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "November 26, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_26_2026",
-        "summary": "Gemini\nOther\nBug fixes in VS Code\nVarious bug fixes and minor product enhancements.\nManaged Service for Apache Airflow\nFeature\nAgentic upgrade check\nis available in Managed Airflow.\nBefore upgrading your environment, you can run an upgrade check in the Google\nCloud console to ask Managed Airflow Agent what changes your DAGs require to\nwork with a selected Airflow build or image version.\nIssue\nAirflow tasks that use Apache Beam Java operators (BeamRunJavaPipelineOperator\nand DataflowCreateJavaJobOperator) can stop responding or deadlock when the\nJAVA_TOOL_OPTIONS environment variable is set on Airflow workers as part of\nthe CVE-2026-114938\nmitigation.\nStarting November 25, 2026, Managed Airflow no longer automatically sets\nJAVA_TOOL_OPTIONS in builds that already include a patched OpenJDK 21 version:\nManaged Airflow (Gen 3): composer-3-airflow-3.3.1-build.10,\ncomposer-3-airflow-3.2.2-build.14, composer-3-airflow-2.11.1-build.27,\nand later builds.\nManaged Airflow (Gen 2): composer-2.18.2-airflow-2.11.1 and later versions.\nTo resolve this issue, upgrade your environment to one of these patched versions\nand remove any manual JAVA_TOOL_OPTIONS environment variable, or install the\nbeam_pipe_deadlock_fix.py\nworkaround plugin from GitHub in the plugins/ folder of your environment's\nbucket. For affected versions and step-by-step instructions, see the known issue\nfor\nManaged Airflow (Gen 3)\nor\nManaged Airflow (Gen 2).",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-26T08:00:00.000Z",
         "isNew": false
       }
     ],
@@ -329,10 +329,10 @@
       {
         "title": "v1.17.3",
         "link": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
-        "summary": "1.17.3 (December 2, 2026)",
+        "summary": "1.17.3 (December 2, 2026)\nNOTES:\nThis patch release contains dependency bumps (#39564) and upgrades the version of Go used to build the Terraform binary to Go 1.26.11 (#39540).",
         "image": "https://avatars.githubusercontent.com/u/82989873?s=60&v=4",
         "source": "Release notes from terraform",
-        "published": "2026-12-02T13:43:10.000Z",
+        "published": "2026-12-07T14:06:57.000Z",
         "isNew": false
       },
       {
