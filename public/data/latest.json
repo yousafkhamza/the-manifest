@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T16:58:38.761Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T00:33:00.551Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -181,11 +181,11 @@
       {
         "title": "December 07, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
-        "summary": "Application Integration\nAnnouncement\nTemplate share, unshare, and use permissions require an editor role\nStarting December 7, 2026, the following roles no longer include the\nintegrations.templates.share, integrations.templates.unshare, and\nintegrations.templates.use permissions:\nViewer (roles/viewer)\nReader (roles/reader)\nIntegrations Viewer (roles/integrations.viewer)\nSupport User (roles/iam.supportUser)\nPrincipals with only these roles receive a PERMISSION_DENIED error when\nperforming these actions.\nTo share or unshare a template, create an integration from a template, or\nimport a template into an existing integration, you need a role that includes\nthese permissions, such as Application Integration Editor\n(roles/integrations.integrationEditor), Application Integration Admin\n(roles/integrations.integrationAdmin), Integrations Admin\n(roles/integrations.admin), Editor (roles/editor), or Owner\n(roles/owner).\nFor more information, see\nShare templates,\nCreate an integration from a template,\nand\nprojects.locations.templates.import.\nDialogflow\nSecurity\nThe Dialogflow ES WeChat integration enforces SHA-1 signature verification on\nincoming POST webhook requests using the signature, timestamp, and nonce\nquery parameters. Requests with missing parameters, timestamps outside a\n5-minute window, or invalid signatures fail with an HTTP 400 Bad Request\nerror. Make sure any proxy forwards these query parameters unmodified.\nBreaking\nIn Dialogflow CX,\nFlows.ImportFlow\nruns full\nwebhook…",
+        "summary": "Agent Registry\nFeature\nCustomer-managed encryption keys (CMEK) for standalone skills in Agent Registry\nare\ngenerally available (GA).\nYou can protect skill payloads at rest in the us and eu locations with a\nCloud KMS key that you manage, and enforce CMEK protection by using\nOrganization Policy constraints.\nFor more information, see\nConfigure CMEK for skills and\nCustomer-managed encryption keys (CMEK).\nAnthos Config Management\nFeature\nThe nomos status command now supports a --poll-until flag. This flag polls until RootSync and RepoSync objects reach a target state. Set --poll-until=synced to wait until they report SYNCED with no errors, or --poll-until=current to also wait until all reported managed resources reach Current status. For more information, see Check Config Sync status.\nChange\nUpgraded bundled Kustomize version from v5.4.2 to v5.8.2 to pick up vulnerability fixes. To understand the changes in each release, review the changelogs.\nChange\nAddressed multiple Common Vulnerabilities and Exposures (CVEs) by updating dependencies.\nApigee X\nFeature\nExpanded Model Context Protocol (MCP) tool capacity\nThis change applies to Apigee X in all supported regions (not Apigee\nhybrid).\nMCP tool capacity per organization in Apigee X is now bounded by size\nrather than the previous fixed 1,000-tool limit. Three size limits bound this\ncapacity: OpenAPI specification file size, MCP proxy bundle size, and\ntools/list response size per hostname. Actual capacity varies with\nOpenAPI…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-07T08:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "December 06, 2026",
