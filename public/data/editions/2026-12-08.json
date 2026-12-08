@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T16:42:18.357Z",
+  "generatedAt": "2026-12-08T22:26:10.583Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "label": "Go",
-      "version": "go1.27.4"
+      "version": "go1.27.5"
     },
     {
       "label": "Rust",
@@ -179,6 +179,15 @@
     ],
     "gcp": [
       {
+        "title": "December 08, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_08_2026",
+        "summary": "AlloyDB for PostgreSQL\nFeature\nPrivate Service Connect is\nnow the default private IP connectivity option when you create an\nAlloyDB for PostgreSQL cluster in the Google Cloud console in a new Google Cloud project.\nPrivate Service Connect lets you connect to your instance from multiple\nVirtual Private Cloud (VPC) networks across different groups, projects, or\norganizations, and it supports automatic endpoint and DNS record provisioning.\nFor more information, see Private IP overview and\nConnect to an instance using Private Service Connect.\nApigee X\nAnnouncement\nApigee Emulator\nApigee Emulator v2.0.4\nOn December 8, 2026, we released Apigee Emulator version 2.0.4.\nThis release upgrades the embedded Apache Cassandra from 4.0.19 to 5.0.7\nand addresses 31 container security vulnerabilities across the embedded Go\nstandard library, Jackson, SnakeYAML, Logback, and Google Guava.\nThe emulator image is available at\nArtifact Registry.\nTo upgrade, update the emulator version in your Cloud Code for VS Code settings\nto 2.0.4. See\nManage the Apigee Emulator\nfor details.\nNote: Emulator versions 2.0.3 and earlier can't read emulator data written by\nversion 2.0.4, and they fail to start on a volume that version 2.0.4 used. To go\nback to an earlier version, first remove the emulator's Cassandra data volume\n(mounted at /opt/apigee/apigee-cassandra), or start the earlier version on a\nfresh volume.\nFeature\nApigee Emulator\nChanged in this release\nUpgraded the embedded Apache Cassandra to 5.0.7 (from…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-08T08:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "December 07, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
         "summary": "Agent Registry\nFeature\nCustomer-managed encryption keys (CMEK) for standalone skills in Agent Registry\nare\ngenerally available (GA).\nYou can protect skill payloads at rest in the us and eu locations with a\nCloud KMS key that you manage, and enforce CMEK protection by using\nOrganization Policy constraints.\nFor more information, see\nConfigure CMEK for skills and\nCustomer-managed encryption keys (CMEK).\nAnthos Config Management\nFeature\nThe nomos status command now supports a --poll-until flag. This flag polls until RootSync and RepoSync objects reach a target state. Set --poll-until=synced to wait until they report SYNCED with no errors, or --poll-until=current to also wait until all reported managed resources reach Current status. For more information, see Check Config Sync status.\nChange\nUpgraded bundled Kustomize version from v5.4.2 to v5.8.2 to pick up vulnerability fixes. To understand the changes in each release, review the changelogs.\nChange\nAddressed multiple Common Vulnerabilities and Exposures (CVEs) by updating dependencies.\nApigee X\nFeature\nExpanded Model Context Protocol (MCP) tool capacity\nThis change applies to Apigee X in all supported regions (not Apigee\nhybrid).\nMCP tool capacity per organization in Apigee X is now bounded by size\nrather than the previous fixed 1,000-tool limit. Three size limits bound this\ncapacity: OpenAPI specification file size, MCP proxy bundle size, and\ntools/list response size per hostname. Actual capacity varies with\nOpenAPI…",
@@ -208,7 +217,7 @@
       {
         "title": "December 03, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_03_2026",
-        "summary": "Agent Platform Workbench\nDeprecated\nGemini CLI removed from Agent Platform Workbench images\nThe legacy Gemini CLI and its JupyterLab launcher extension have been removed\nfrom new Agent Platform Workbench VM and custom container images. Use the\nAntigravity CLI instead on Debian 12 (workbench-instances-2603) or later\nimages. For more information, see Use the Antigravity\nCLI.\nApigee X\nAnnouncement\nOn December 3, 2026, we released an updated version of Apigee (1-18-0-apigee-11).\nNote: Rollouts of this release began today and can take four or more business\ndays to complete across all Google Cloud zones. Your instances might not have\nthe features and fixes available until the rollout is complete.\nSecurity\nBug ID\nDescription\n\n\n\n\n586999708\nSecurity fix for Apigee. Mitigates CVE-2026-114938 in the Semantic Governance runtime by disabling the HotSpot Base64 intrinsic.\n\n\n579642568\nSecurity fix for Apigee. Hardened <JythonURL> Python policy deployment and child classloader confinement with bytecode verification and restricted python:* grants. Java callouts that run work on shared JDK pools (for example, CompletableFuture.supplyAsync or parallelStream) are evaluated against the global security policy, and creating platform threads directly or from shared-pool workers is blocked.\n\n\n579641399\nSecurity fix for Apigee. TLS certificate and hostname verification is now enforced in the internal HTTP client when trustAllTLS is false, and JWKS HTTPS fetches fail closed on TLS errors by default.…",
+        "summary": "Agent Platform Workbench\nDeprecated\nGemini CLI removed from Agent Platform Workbench images\nThe legacy Gemini CLI and its JupyterLab launcher extension have been removed\nfrom new Agent Platform Workbench VM and custom container images. Use the\nAntigravity CLI instead on Debian 12 (workbench-instances-2603) or later\nimages. For more information, see Use the Antigravity\nCLI.\nApigee X\nAnnouncement\nOn December 3, 2026, we released an updated version of Apigee (1-18-0-apigee-11).\nNote: Rollouts of this release began today and can take four or more business\ndays to complete across all Google Cloud zones. Your instances might not have\nthe features and fixes available until the rollout is complete.\nFeature\nLLM API proxies\nAvailable in Apigee 1-18-0-apigee-11 and later, Apigee provides native support\nfor API proxies that front a large language model (LLM). You can apply Apigee AI\ngateway, security, quota, and analytics controls to agent-to-model traffic. This\nrelease adds the following capabilities:\nProxy operation mode. Set <ProxyOperationMode>LLM</ProxyOperationMode> on\nthe proxy bundle's <APIProxy> root element to identify a proxy as an LLM proxy\nand enable LLM-specific behavior. Use the optional defaultFormat attribute to\nformat request-path faults or to set the response envelope for dynamic or custom\ntarget URLs. For more information, see\nThe ProxyOperationMode element\nand the\nAPI proxy configuration reference.\nProvider-native response formatting. Apigee automatically formats…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-03T08:00:00.000Z",
@@ -239,15 +248,6 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-11-30T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "November 27, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
-        "summary": "Google Cloud Contact Center as a Service\nAnnouncement\nGoogle Cloud CCaaS 6.38\nWe've released version 6.38 of Google Cloud CCaaS.\nThe timing of the update to your instance depends on the deployment schedule\nthat you have chosen. For more information, see Deployment\nschedules.\nFixed\nThis release addresses the following issues:\nFixed an issue where agents became stuck in an assigned chat state without\nthe ability to send or receive messages following a rapid reactivation of an\ninactivity-dismissed session.\n\n\nFixed an issue where high call volumes in queues with no available agents\ncaused system instability and dropped calls.\n\n\nFixed an issue where high volumes of instance-wide queue updates caused\nexcessive network traffic and connection saturation in the agent desktop.\n\n\nFixed an issue where long-duration voice calls stopped transcribing for\nsilent participants after 60 minutes due to connection timeouts.\n\n\nFixed an issue where transferring a call to a queue with automatic\nredirection to a virtual agent-only target incorrectly routed the caller to\na human-agent queue.\n\n\nFixed an issue where agents incorrectly received calls from team-based\nqueues if they possessed skills previously associated with those queues.\n\n\nFixed an issue where skills-based cascade queues failed with an error when\none level of the cascade had no active skill requirement while another level\ndid.\n\n\nFixed an issue where inbound IVR callers couldn't hear or speak with\nexternal parties after being deflected…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-27T08:00:00.000Z",
         "isNew": false
       }
     ],
