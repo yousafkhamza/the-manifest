@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T05:40:52.170Z",
+  "generatedAt": "2026-12-08T16:42:18.357Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "label": "Python",
-      "version": "v3.15.2"
+      "version": "v3.15.3"
     },
     {
       "label": "Go",
@@ -401,6 +401,15 @@
     ],
     "python": [
       {
+        "title": "Python 3.15.3 and 3.14.11 are out",
+        "link": "https://blog.python.org/2026/12/python-3153-31411/",
+        "summary": "Get yer bug fixes",
+        "image": null,
+        "source": "Python Insider",
+        "published": "2026-12-08T00:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "PSF Grants Program Funding Round: May 1 - September 30, 2027",
         "link": "https://pyfound.blogspot.com/2026/12/psf-grants-program-funding-round-2027-1.html",
         "summary": "As we announced in our last post about grants, the Python Software Foundation (PSF) is reopening the PSF Grants Program with a restructured schedule of two funding rounds per year. This post outlines eligibility, grant types, caps, schedule and more details for the upcoming funding round that covers Python conferences and workshops taking place between May 1 and September 30, 2027. \nOne big change we’d like to highlight is that we have brought on a new piece of software to manage our grant-making process: Good Grants. This new platform is integrated with psfmember.org and will significantly reduce workload for our program administrators and Grants Work Group (GWG). It should also provide a more modern and automated process for the program’s applicants. More information below!\n\nThe upcoming funding round\nEligibility Timeframe & Exceptions\nThe upcoming Grants Program Funding Round will be scoped to Conferences and Workshops of all types that are scheduled between May 1 and September 30, 2027. \nBased on feedback from the community and the first grants funding round we are also introducing an exception to this time frame. Events that take place before May 1st, 2027, but no earlier than March 1st, may also apply. The PSF understands that each funding round cycle is quite long (~8 months from applications opening to the end of the eligibility period) and that many community events are organized on a shorter cycle. This exception hopes to address this gap and provide more…",
@@ -461,15 +470,6 @@
         "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTwkJBGMg9hiANPZ2cf1-foNAeGN51kLhbW7ijJs2cM-ccjoeKo5Y0wz370qJZMYHh-arU0f-qmO-4IJCkIcao9aiDROyrNYbiTC3T0WKNqCFLgBAWdOKhe-k4L6fK5xo85uojI5rF3g72QKBRNfVQwS-PFaZTxHkeX9UbJar8Nl4St5W5cQ/s72-w400-h225-c/PSF%20EOY%20fundraising%20campaign(1).png",
         "source": "Python Software Foundation News",
         "published": "2026-11-13T13:40:42.303Z",
-        "isNew": false
-      },
-      {
-        "title": "Python 3.16.0 alpha 2 is now available",
-        "link": "https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/",
-        "summary": "The second developer preview of Python 3.16 is ready for testing.",
-        "image": null,
-        "source": "Python Insider",
-        "published": "2026-11-10T00:00:00.000Z",
         "isNew": false
       }
     ],
