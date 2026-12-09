@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T22:26:10.583Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T02:36:59.895Z",
   "totalArticles": 72,
   "ticker": [
     {
       "label": "Kubernetes",
-      "version": "v1.37.3"
+      "version": "v1.37.4"
     },
     {
       "label": "Terraform",
@@ -253,6 +253,15 @@
     ],
     "kubernetes": [
       {
+        "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+        "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+        "summary": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand.\nKueue decides when those workloads can start,\nand an autoscaler such as Karpenter adds the nodes they need.\nUntil now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask Karpenter for capacity and wait until it was ready.\nKueue v0.21 adds a CapacityBuffer admission check, an alpha feature that closes this gap.\nKueue now asks the autoscaler for capacity through the\nCapacityBuffer API,\nwhich Karpenter supports, and admits a workload only after Karpenter reports that it has room for it.\nQuota is not capacity\nKueue admits a workload when its ClusterQueue has enough quota for it.\nQuota is a budget: it says how much CPU, GPUs, or other resources a team may use, not how many nodes exist right now.\nOn a cluster that scales with demand, the nodes for that quota may not exist yet.\nFor example, a team can have quota for 16 GPUs while the cluster has no GPU nodes at all, because they are only added when needed.\nWhen Kueue admits such a workload, the job starts and creates its Pods, but there is nowhere to run them yet.\nThe Pods stay Pending until the new nodes are ready, and while they wait, the workload holds quota that other workloads in the queue could have used.\nFor a distributed training job, whose workers only make progress together, it is worse: the workers that start first sit idle on expensive accelerators until the nodes for the other workers are…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-08T18:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
         "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
         "summary": "I work on latency-sensitive AI inference services, where understanding why\nrequests slow down matters. CPU utilization is one of the first things I check\nwhen investigating performance issues. But it doesn't tell me whether workloads\nare waiting for CPU time.\nThat distinction made me interested in Linux Pressure Stall Information (PSI).\nA node can be fully utilized with two tasks running on two CPUs, or with six\ntasks competing for those same CPUs. CPU utilization looks similar in both\ncases, but the amount of waiting can be very different.\nPSI measures that waiting. Kubernetes exposes PSI through the kubelet, and the\nmetrics are\nstable from Kubernetes v1.36.\nI wanted to see the difference for myself, so I ran the same workload in two\nconfigurations on a Kubernetes node restricted to two CPUs. In both runs,\nkubectl top showed the node using 2001m of CPU, meaning both CPUs were fully\nbusy. But CPU pressure was 0.33% in the first run and 99.63% in the second.\nWhat CPU pressure means\nCPU PSI measures how much of the time at least one task was ready to run but\nwaiting for CPU. This is reported as some. An avg10 of 25% means that, over\nroughly the last 10 seconds, at least one task was waiting about a quarter of\nthe time.\nThe kernel reports some as averages over the last 10, 60, and 300 seconds\n(avg10, avg60, avg300). I use avg10, because it reacts quickly when the\nworkload changes. PSI also reports full, the share of time when all tasks\nwere waiting at once; I don't use it here.…",
@@ -313,15 +322,6 @@
         "image": null,
         "source": "Kubernetes Blog",
         "published": "2026-10-06T18:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Scaling Kubernetes Workloads with Node Swap",
-        "link": "https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/",
-        "summary": "Memory is often the first hard limit a Kubernetes cluster hits.\nNodes run out of RAM long before they run out of CPU, and the new wave of agentic AI workloads makes this worse.\nThese workloads demand large memory footprints to start up and run untrusted code, then sit idle waiting for the next prompt.\nThat idle but resident memory is expensive, and it caps how many pods a node can hold. This is where swap helps. Kubernetes support for running nodes with swap enabled reached General Availability in v1.34, and by backing that swap with fast NVMe solid state drives (SSDs), a node can page out dormant memory and pack in far more pods.\nThis post explains how we benchmarked that approach across three workloads, including CI/CD kernel builds, sandboxed headless browsers, and isolated Python runtimes; we found density gains of up to 3×, often with little or no latency cost.\nThe node density problem\nThe Kubernetes ecosystem has reached a fundamental physical resource constraint: the strict limits of hardware memory versus the growing demand for dynamic, bursty workloads in the new agentic era.\nHistorically, administrators provisioning memory-intensive workloads encountered a persistent dilemma: set memory limits too high and you waste expensive infrastructure on idle RAM; set them too low and you risk Out-Of-Memory (OOM) kills.\nThis conflict is amplified when deploying autonomous AI agents using secure execution environments like the agent-sandbox framework. These agentic pods…",
-        "image": "https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/node-swap-chart.svg",
-        "source": "Kubernetes Blog",
-        "published": "2026-10-05T18:00:00.000Z",
         "isNew": false
       }
     ],
