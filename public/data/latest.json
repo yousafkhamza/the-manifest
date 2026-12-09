@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T02:36:59.895Z",
+  "generatedAt": "2026-12-09T18:57:11.777Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "label": "Node.js",
-      "version": "v26.14.0"
+      "version": "v26.15.0"
     }
   ],
   "topics": {
@@ -179,6 +179,15 @@
     ],
     "gcp": [
       {
+        "title": "December 09, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
+        "summary": "BigQuery\nFeature\nYou can pass BYTES values to the\nBIT_AND,\nBIT_OR, and\nBIT_XOR\nbitwise aggregate functions. This feature is\ngenerally available\n(GA).\nGemini Enterprise\nFeature\nGemini: Gemini Team Standard and Premium plans\nThe Gemini Team Standard and Premium plans are generally available for small\nbusinesses, startups, and teams of 1-200 users. Gemini is an AI agent that\nplans and completes multistep work across your files and connectors.\nTo get started,\nsign up online or\nbuy the Standard plan through Google sales or a partner.\nStandard includes a 30-day free trial for up to five users, and Premium is\navailable only through online sign-up as a paid subscription. For eligibility\nand steps, see\nSign up for Gemini Team.\nSupported surfaces\nGemini Team is available on the following surfaces:\nGemini on web: Access tasks,\nscheduled tasks, skills, plugins, connectors, projects, memory, and Gemini\nNotebook for business.\nGemini on mobile: Run and\nschedule tasks, use skills, plugins, and connectors, receive task\nnotifications, and use voice input and text-to-speech.\nFor more information, see\nFeature availability by surface\nFor users\nThe following features are available to users. Feature links open the Gemini on\nweb documentation:\nTasks: Run multistep\ntasks and\npreview and download outputs.\nScheduled tasks:\nAutomate recurring work from hourly to yearly.\nSkills: Save reusable\ninstructions so Gemini follows your team's steps and formats.\nPlugins: Install bundled\nskills and connectors for…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-09T08:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "December 08, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_08_2026",
         "summary": "AlloyDB for PostgreSQL\nFeature\nPrivate Service Connect is\nnow the default private IP connectivity option when you create an\nAlloyDB for PostgreSQL cluster in the Google Cloud console in a new Google Cloud project.\nPrivate Service Connect lets you connect to your instance from multiple\nVirtual Private Cloud (VPC) networks across different groups, projects, or\norganizations, and it supports automatic endpoint and DNS record provisioning.\nFor more information, see Private IP overview and\nConnect to an instance using Private Service Connect.\nApigee X\nAnnouncement\nApigee Emulator\nApigee Emulator v2.0.4\nOn December 8, 2026, we released Apigee Emulator version 2.0.4.\nThis release upgrades the embedded Apache Cassandra from 4.0.19 to 5.0.7\nand addresses 31 container security vulnerabilities across the embedded Go\nstandard library, Jackson, SnakeYAML, Logback, and Google Guava.\nThe emulator image is available at\nArtifact Registry.\nTo upgrade, update the emulator version in your Cloud Code for VS Code settings\nto 2.0.4. See\nManage the Apigee Emulator\nfor details.\nNote: Emulator versions 2.0.3 and earlier can't read emulator data written by\nversion 2.0.4, and they fail to start on a volume that version 2.0.4 used. To go\nback to an earlier version, first remove the emulator's Cassandra data volume\n(mounted at /opt/apigee/apigee-cassandra), or start the earlier version on a\nfresh volume.\nFeature\nApigee Emulator\nChanged in this release\nUpgraded the embedded Apache Cassandra to 5.0.7 (from…",
@@ -199,10 +208,19 @@
       {
         "title": "December 06, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
-        "summary": "Google SecOps\nFeature\nLog Types and Parsers in Content Hub\nYou can now browse, search, and inspect supported log types and parsers\n(default, custom, and parser extensions) from the Log Types and Parsers page\nin Content Hub. Filter log types by parser availability and ingestion\nstatus, inspect parsing logic (Grok, JSON, or regular expressions), create\ncustom parsers, or open parser management directly from the catalog.\nFor more information, see\nWhat can I do on the Log Types and Parsers page?\nFixed\nDefault Access Settings \"Select All\" environment selection\nPreviously, selecting Select All for Environments in Default Access\nSettings (Settings > Access Management > Group Mapping) saved a\nplaceholder instead of expanding to the tenant's current environments. Selecting\nSelect All now expands to the administrator's current allowed environments\nwhen saved.\nAdministrators who previously saved Default Access Settings with Select All\n(Current Environments) should open Default Access Settings and click Save\nagain after this release for the fix to take effect. Saving captures a snapshot\nof the administrator's current allowed environments.\nFor more information about configuring Default Access Settings, see\nMap users with third-party identity\nand Map users with Cloud Identity.\nThis fix rolls out in two stages: first-stage regions\nreceive the update on Sunday, December 6, 2026, and second-stage regions receive the update on Sunday, \nDecember 13, 2026.\nFeature\nGranular Cloud IAM permissions…",
+        "summary": "Google SecOps\nFeature\nLog Types and Parsers in Content Hub\nThis feature is in public preview. You can now browse, search, and inspect supported log types and parsers\n(default, custom, and parser extensions) from the Log Types and Parsers page\nin Content Hub. Filter log types by parser availability and ingestion\nstatus, inspect parsing logic (Grok, JSON, or regular expressions), create\ncustom parsers, or open parser management directly from the catalog.\nFor more information, see\nWhat can I do on the Log Types and Parsers page?\nFixed\nDefault Access Settings \"Select All\" environment selection\nPreviously, selecting Select All for Environments in Default Access\nSettings (Settings > Access Management > Group Mapping) saved a\nplaceholder instead of expanding to the tenant's current environments. Selecting\nSelect All now expands to the administrator's current allowed environments\nwhen saved.\nAdministrators who previously saved Default Access Settings with Select All\n(Current Environments) should open Default Access Settings and click Save\nagain after this release for the fix to take effect. Saving captures a snapshot\nof the administrator's current allowed environments.\nFor more information about configuring Default Access Settings, see\nMap users with third-party identity\nand Map users with Cloud Identity.\nThis fix rolls out in two stages: first-stage regions\nreceive the update on Sunday, December 6, 2026, and second-stage regions receive the update on Sunday, \nDecember 13, 2026.…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-06T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 05, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_05_2026",
+        "summary": "Gemini Enterprise\nFeature\nGemini Enterprise: Oracle NetSuite data store\nThe Oracle NetSuite data\nstore is generally available (GA) in Gemini Enterprise. You can connect Oracle\nNetSuite to search and read your NetSuite records, reports, saved searches, and\nFile Cabinet files, and, after an administrator enables them, to perform actions\nsuch as creating and updating records and uploading files.\nFor more information, see Set up an Oracle NetSuite data\nstore.",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-05T08:00:00.000Z",
         "isNew": false
       },
       {
@@ -231,24 +249,6 @@
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-02T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "December 01, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_01_2026",
-        "summary": "Agent Platform Workbench\nChange\n20261201-2230-rc0 Release\nChange\n20261201-2230-rc0 Release\nChange\nInstalled latest packages from upstream dependencies.\nChange\nInstalled latest packages from upstream dependencies.\nChange\nUpdated the Vertex AI Workbench JupyterLab extension.\nDeprecated\nRemoved the legacy Gemini CLI and its JupyterLab launcher extension.\nSecurity\nRemoved the HAProxy binary bundled by the ray-haproxy wheel from the base environment to clear HAProxy CVE findings. Ray Serve's default Python proxy is unaffected; the opt-in HAProxy proxy (RAY_SERVE_ENABLE_HA_PROXY=1) now needs a user-provided haproxy binary on PATH or via RAY_SERVE_HAPROXY_BINARY_PATH.\nSecurity\nAddressed reported security vulnerabilities in bundled packages.\nChange\nThe Dataproc JupyterLab plugin is now turned off on instances whose workbench-jurisdiction metadata is set to a value other than global, regardless of the disable-mixer metadata value.\nDeprecated\nRemoved the legacy Gemini CLI and its JupyterLab launcher extension.\nSecurity\nAddressed reported security vulnerabilities in bundled packages. The slim images no longer install the mupdf-tools package (mutool).\nChange\nM158 Release\nChange\nInstalled latest packages from upstream dependencies.\nChange\nUpdated the Agent Platform Workbench JupyterLab extension.\nChange\nThe Dataproc JupyterLab plugin is now turned off on instances whose workbench-jurisdiction metadata is set to a value other than global, regardless of the disable-mixer metadata value.…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-01T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "November 30, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
-        "summary": "Agent Platform Workbench\nChange\n20261130-2130-rc0 Release\nChange\nInstalled latest packages from upstream dependencies.\nChange\nThe Dataproc JupyterLab plugin is now turned off on instances whose workbench-jurisdiction metadata is set to a value other than global, regardless of the disable-mixer metadata value.\nChange\nUpdated the Antigravity CLI to version 1.5.14 (and Antigravity Hub on Debian 12 VMs).\nFixed\nIdle shutdown no longer stops an instance while an Antigravity Hub agent task runs, for up to 24 hours.\nSecurity\nRemoved the HAProxy binary bundled by the ray-haproxy wheel from the base environment to clear HAProxy CVE findings. Ray Serve's default Python proxy is unaffected; the opt-in HAProxy proxy (RAY_SERVE_ENABLE_HA_PROXY=1) now needs a user-provided haproxy binary on PATH or via RAY_SERVE_HAPROXY_BINARY_PATH.\nDeprecated\nRemoved OpenCode from Workbench instances. After an upgrade, instances remove the OpenCode launcher tiles at the next start. Your OpenCode data in your home directory is not deleted.\nDeprecated\nRemoved the legacy Gemini CLI and its JupyterLab launcher extension.\nFixed\nRemoved an unused uv.lock file from the\nGemini CLI Vertex AI extension.\nChange\nUpdated the Agent Platform Workbench JupyterLab extension.\nDeprecated\nEnd of support for Python 3.10 (legacy) Agent Platform Workbench images\nPython 3.10 (legacy) Agent Platform Workbench images will reach end of support on\nDecember 15, 2026. After this date, the following image families stop receiving\nnew…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-30T08:00:00.000Z",
-        "isNew": false
       }
     ],
     "kubernetes": [
@@ -259,7 +259,7 @@
         "image": null,
         "source": "Kubernetes Blog",
         "published": "2026-12-08T18:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
@@ -623,12 +623,39 @@
     ],
     "javascript": [
       {
+        "title": "Node.js 26.15.0 (LTS)",
+        "link": "https://nodejs.org/en/blog/release/v26.15.0",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-09T08:57:36.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Node.js 24.24.0 (LTS)",
+        "link": "https://nodejs.org/en/blog/release/v24.24.0",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-09T08:57:26.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Node.js 22.24.0 (LTS)",
+        "link": "https://nodejs.org/en/blog/release/v22.24.0",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-09T08:57:22.000Z",
+        "isNew": false
+      },
+      {
         "title": "Wednesday, December 9, 2026 Security Releases",
         "link": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
         "summary": "",
         "image": null,
         "source": "Node.js Blog",
-        "published": "2026-12-02T12:00:00.000Z",
+        "published": "2026-12-09T00:00:00.000Z",
         "isNew": false
       },
       {
@@ -665,33 +692,6 @@
         "image": null,
         "source": "Node.js Blog",
         "published": "2026-11-17T08:41:07.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 27.0.0-alpha.0.1.0 (Alpha)",
-        "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.0",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-12T13:36:10.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 26.13.1 (LTS)",
-        "link": "https://nodejs.org/en/blog/release/v26.13.1",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-11T16:45:20.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 24.22.3 (LTS)",
-        "link": "https://nodejs.org/en/blog/release/v24.22.3",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-11T16:45:11.000Z",
         "isNew": false
       }
     ]
