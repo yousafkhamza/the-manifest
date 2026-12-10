@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T06:52:20.890Z",
+  "generatedAt": "2026-12-10T20:52:13.572Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -179,6 +179,15 @@
     ],
     "gcp": [
       {
+        "title": "December 10, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
+        "summary": "Apigee Edge for Public Cloud\nAnnouncement\nOn December 10, 2026, Apigee began releasing Edge UI updates for Apigee Edge for\nPublic Cloud.\nFixed\nBug ID\nComponent\nDescription\n\n\n\n\n514281276\nEdge UI\nFixed an issue in Analytics Custom Reports where pagination controls remained pinned while scrolling and overlapped the toolbar in Table view. Pagination controls scroll with page content in Chart, Table, and Analyze views.\n\n\n514281639\nEdge UI\nFixed an issue in Analytics Custom Reports where clicking the delete icon removed a report immediately without prompting. Deleting a custom report displays a Delete Report confirmation dialog with Cancel and Delete buttons.\n\n\n534657840\nEdge UI\nFixed an issue on the Apps page where the + App button remained disabled with an incorrect permissions tooltip when an organization had no developers or companies. When you have permission to create apps, the + App button remains enabled even if no developers or companies exist.\n\n\n591841522\nEdge UI\nFixed an issue on the API product details page where API products linked to more than 100 developer apps displayed incomplete results when developer lookups exceeded the 100-ID system limit. The Edge UI deduplicates and batches developer lookups and retries failed batches when you revisit the page.\n\n\n\nAnnouncement\nReleased the Edge Microgateway 3.3.13-sec.1 Docker container image update.\nThis update rebuilds only the Docker image\n(gcr.io/apigee-microgateway/edgemicro:3.3.13-sec.1 and latest) using the\nunchanged…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-10T08:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "December 09, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
         "summary": "Apigee hybrid\nAnnouncement\nv1.16.16\nOn December 9, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.16.16.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.16.16.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nChange\nThe runtime continues to use ApigeeValkey (ApigeeRedis remains installed)\nApigee hybrid v1.16.16 makes no further change to the\nValkey migration\nintroduced in v1.16.14. As in v1.16.14, the runtime uses the ApigeeValkey\nresource as its key-value store with\nao.args.valkeyBackend\nset to true by default, and the ApigeeRedis resource and apigee-redis\nchart remain installed and aren't removed in v1.16.16. Keep the apigee-redis\nchart installed and continue to upgrade it with the other charts, because a\nrollback needs it.\nIf you upgrade directly from v1.16.13 (or v1.15.10 or a later 1.15 version) to\nv1.16.16, follow the Valkey cutover steps described for v1.16.14 in\nPrepare to move the runtime to Valkey:\nMake sure that your cluster runs v1.16.13 or a later 1.16 version, or\nv1.15.10 or a later 1.15 version. If it doesn't, the apigee-operator chart\nstops the…",
@@ -239,15 +248,6 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-03T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 02, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_02_2026",
-        "summary": "API Gateway\nFeature\nAPI Gateway agent skills\nAPI Gateway agent skills are available in the public\ngoogle/skills repository:\napi-gateway-openapi-spec-authoring,\napi-gateway-backend-security-and-rate-limiting, api-gateway-mcp-server, and\napi-gateway-troubleshooting. AI coding agents that use these skills can help\nyou write OpenAPI documents for API Gateway, require API keys or JSON Web Tokens\n(JWTs), set quotas, expose your REST APIs as Model Context Protocol (MCP) tools\n(Preview), and troubleshoot failed requests. For more information, see\nAPI Gateway agent skills.\nAgent Platform Workbench\nChange\n20261130.00_p0 Release\nChange\nInstalled latest packages from upstream dependencies.\nDeprecated\nRemoved the legacy Gemini CLI and its JupyterLab launcher extension.\nSecurity\nAddressed reported security vulnerabilities in bundled packages. The slim images no longer install the mupdf-tools package (mutool).\nChange\n20261201.00_p0 Release\nChange\nInstalled latest packages from upstream dependencies.\nChange\nUpdated the Antigravity CLI to version 1.5.14 (and Antigravity Hub on Debian 12 VMs).\nFeature\nUpdated the pre-installed Antigravity CLI to v1.5.21.\nBreaking\nTo address reported security vulnerabilities, the image no longer includes Emacs, the operating system's pip, wheel, and setuptools packages for Python, or Ray's Java and cross-language worker support. pip in the preinstalled environments is unchanged. virtualenv no longer creates environments for Python 3.9 unless --no-seed is…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-02T08:00:00.000Z",
         "isNew": false
       }
     ],
