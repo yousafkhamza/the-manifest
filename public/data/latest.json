@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T18:57:11.777Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T01:32:10.045Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -105,6 +105,15 @@
     ],
     "azure": [
       {
+        "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+        "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+        "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.\nThe post Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-09T18:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
         "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
         "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.\nThe post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
@@ -166,22 +175,13 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:05:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
-        "link": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
-        "summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications.\nThe post Building the next generation of multimodal AI experiences with fal in Microsoft Foundry appeared first on Microsoft Azure Blog.",
-        "image": null,
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-06T19:08:44.000Z",
-        "isNew": false
       }
     ],
     "gcp": [
       {
         "title": "December 09, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
-        "summary": "BigQuery\nFeature\nYou can pass BYTES values to the\nBIT_AND,\nBIT_OR, and\nBIT_XOR\nbitwise aggregate functions. This feature is\ngenerally available\n(GA).\nGemini Enterprise\nFeature\nGemini: Gemini Team Standard and Premium plans\nThe Gemini Team Standard and Premium plans are generally available for small\nbusinesses, startups, and teams of 1-200 users. Gemini is an AI agent that\nplans and completes multistep work across your files and connectors.\nTo get started,\nsign up online or\nbuy the Standard plan through Google sales or a partner.\nStandard includes a 30-day free trial for up to five users, and Premium is\navailable only through online sign-up as a paid subscription. For eligibility\nand steps, see\nSign up for Gemini Team.\nSupported surfaces\nGemini Team is available on the following surfaces:\nGemini on web: Access tasks,\nscheduled tasks, skills, plugins, connectors, projects, memory, and Gemini\nNotebook for business.\nGemini on mobile: Run and\nschedule tasks, use skills, plugins, and connectors, receive task\nnotifications, and use voice input and text-to-speech.\nFor more information, see\nFeature availability by surface\nFor users\nThe following features are available to users. Feature links open the Gemini on\nweb documentation:\nTasks: Run multistep\ntasks and\npreview and download outputs.\nScheduled tasks:\nAutomate recurring work from hourly to yearly.\nSkills: Save reusable\ninstructions so Gemini follows your team's steps and formats.\nPlugins: Install bundled\nskills and connectors for…",
+        "summary": "Apigee hybrid\nAnnouncement\nv1.16.16\nOn December 9, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.16.16.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.16.16.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nChange\nThe runtime continues to use ApigeeValkey (ApigeeRedis remains installed)\nApigee hybrid v1.16.16 makes no further change to the\nValkey migration\nintroduced in v1.16.14. As in v1.16.14, the runtime uses the ApigeeValkey\nresource as its key-value store with\nao.args.valkeyBackend\nset to true by default, and the ApigeeRedis resource and apigee-redis\nchart remain installed and aren't removed in v1.16.16. Keep the apigee-redis\nchart installed and continue to upgrade it with the other charts, because a\nrollback needs it.\nIf you upgrade directly from v1.16.13 (or v1.15.10 or a later 1.15 version) to\nv1.16.16, follow the Valkey cutover steps described for v1.16.14 in\nPrepare to move the runtime to Valkey:\nMake sure that your cluster runs v1.16.13 or a later 1.16 version, or\nv1.15.10 or a later 1.15 version. If it doesn't, the apigee-operator chart\nstops the…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-09T08:00:00.000Z",
@@ -226,7 +226,7 @@
       {
         "title": "December 04, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_04_2026",
-        "summary": "Apigee hybrid\nAnnouncement\nv1.15.12\nOn December 4, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.15.12.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.15.12.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nChange\nThe runtime continues to use ApigeeValkey (ApigeeRedis remains installed)\nApigee hybrid v1.15.12 makes no further change to the\nValkey migration\nintroduced in v1.15.11. As in v1.15.11, the runtime uses the ApigeeValkey\nresource as its key-value store with\nao.args.valkeyBackend\nset to true by default, and the ApigeeRedis resource and apigee-redis\nchart remain installed and are not removed in v1.15.12. Keep the apigee-redis\nchart installed and continue to upgrade it with the other charts, because a\nrollback needs it.\nIf you upgrade directly from v1.15.10 to v1.15.12, follow the Valkey cutover\nsteps described for v1.15.11 in\nPrepare to move the runtime to Valkey:\nMake sure that your cluster runs v1.15.10 or a later 1.15 version. If you\nupgrade from v1.14, upgrade to v1.15.10 first. Otherwise, the\napigee-operator chart stops the upgrade with an error.\nIn…",
+        "summary": "Apigee hybrid\nAnnouncement\nv1.15.12\nOn December 4, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.15.12.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.15.12.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nBreaking\nJWKS endpoints must present a trusted TLS certificate\nIn Apigee hybrid v1.15.12, the security fix for issue 579641399 enforces TLS\ncertificate and hostname verification when the VerifyJWT, VerifyJWS, and\nGenerateJWT policies fetch a JWKS from the uri or uriRef attribute of the\n<JWKS>\nelement. In earlier releases, the runtime accepted the JWKS even when the\nendpoint's certificate failed verification, which allowed an on-path attacker\nto serve a forged JWKS and sign tokens that passed verification. The same change\nis included in Apigee hybrid v1.17.6, v1.16.15, and v1.14.11.\nIf the JWKS endpoint presents a self-signed certificate, a certificate issued by\na private certificate authority (CA), or a certificate that isn't valid for the\nhostname in the URI, the runtime no longer loads the JWKS and the policy fails. For example, VerifyJWT fails with the…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-04T08:00:00.000Z",
@@ -623,6 +623,15 @@
     ],
     "javascript": [
       {
+        "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
+        "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-09T23:46:58.000Z",
+        "isNew": true
+      },
+      {
         "title": "Node.js 26.15.0 (LTS)",
         "link": "https://nodejs.org/en/blog/release/v26.15.0",
         "summary": "",
@@ -683,15 +692,6 @@
         "image": null,
         "source": "Node.js Blog",
         "published": "2026-11-26T10:30:16.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 27.0.0-alpha.0.1.1 (Alpha)",
-        "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.1",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-17T08:41:07.000Z",
         "isNew": false
       }
     ]
