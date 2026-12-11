@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T23:55:28.047Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T04:26:44.321Z",
   "totalArticles": 72,
   "ticker": [
     {
       "label": "Kubernetes",
-      "version": "v1.37.3"
+      "version": "v1.37.4"
     },
     {
       "label": "Terraform",
@@ -13,11 +13,11 @@
     },
     {
       "label": "Python",
-      "version": "v3.15.2"
+      "version": "v3.15.3"
     },
     {
       "label": "Go",
-      "version": "go1.27.4"
+      "version": "go1.27.5"
     },
     {
       "label": "Rust",
@@ -25,7 +25,7 @@
     },
     {
       "label": "Node.js",
-      "version": "v26.14.0"
+      "version": "v26.15.0"
     }
   ],
   "topics": {
@@ -105,6 +105,15 @@
     ],
     "azure": [
       {
+        "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+        "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+        "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.\nThe post Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-09T18:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
         "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
         "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.\nThe post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
@@ -166,22 +175,67 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:05:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
-        "link": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
-        "summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications.\nThe post Building the next generation of multimodal AI experiences with fal in Microsoft Foundry appeared first on Microsoft Azure Blog.",
-        "image": null,
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-06T19:08:44.000Z",
-        "isNew": false
       }
     ],
     "gcp": [
       {
+        "title": "December 10, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
+        "summary": "AlloyDB for PostgreSQL\nFeature\nYou can estimate the peak memory required to build a Scalable Nearest Neighbors\n(ScaNN) index in AlloyDB for PostgreSQL by running the\ngoogle_vector.estimate_scann_min_build_mem() user-defined function (UDF). The\nUDF returns a suggested minimum setting in kilobytes (kB) for the\nmaintenance_work_mem parameter to help prevent out-of-memory (OOM) errors and\nindex build failures caused by insufficient memory. This feature is available\nfor PostgreSQL 17 and later with the google_vector and alloydb_scann\nextensions installed in your database.\nFor more information, see\nEstimate ScaNN index build memory.\nFeature\nDeferred ScaNN vector index creation on empty tables or tables with\ninsufficient rows is\ngenerally available (GA)\nand enabled by default. The scann.enable_index_with_insufficient_data flag\ndefaults to on.\nFor more information, see\nCreate a deferred index.\nFeature\nStable recall in AlloyDB is available in\nPreview for\nPostgreSQL 17 and later. The feature supports Scalable Nearest Neighbors\n(ScaNN) AUTO mode vector indexes and MANUAL mode indexes that use the SQ8\nor FLAT quantizer. Stable recall uses embedded machine learning models to stop\nscans early at the target recall threshold without manual tuning.\nFor more information, see\nMaintain stable vector search\nrecall.\nApigee Edge for Public Cloud\nAnnouncement\nOn December 10, 2026, Apigee began releasing Edge UI updates for Apigee Edge for\nPublic Cloud.\nFixed\nBug ID\nComponent\nDescription…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-10T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 09, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
+        "summary": "Apigee hybrid\nAnnouncement\nv1.16.16\nOn December 9, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.16.16.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.16.16.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nChange\nThe runtime continues to use ApigeeValkey (ApigeeRedis remains installed)\nApigee hybrid v1.16.16 makes no further change to the\nValkey migration\nintroduced in v1.16.14. As in v1.16.14, the runtime uses the ApigeeValkey\nresource as its key-value store with\nao.args.valkeyBackend\nset to true by default, and the ApigeeRedis resource and apigee-redis\nchart remain installed and aren't removed in v1.16.16. Keep the apigee-redis\nchart installed and continue to upgrade it with the other charts, because a\nrollback needs it.\nIf you upgrade directly from v1.16.13 (or v1.15.10 or a later 1.15 version) to\nv1.16.16, follow the Valkey cutover steps described for v1.16.14 in\nPrepare to move the runtime to Valkey:\nMake sure that your cluster runs v1.16.13 or a later 1.16 version, or\nv1.15.10 or a later 1.15 version. If it doesn't, the apigee-operator chart\nstops the…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-09T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 08, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_08_2026",
+        "summary": "AlloyDB for PostgreSQL\nFeature\nPrivate Service Connect is\nnow the default private IP connectivity option when you create an\nAlloyDB for PostgreSQL cluster in the Google Cloud console in a new Google Cloud project.\nPrivate Service Connect lets you connect to your instance from multiple\nVirtual Private Cloud (VPC) networks across different groups, projects, or\norganizations, and it supports automatic endpoint and DNS record provisioning.\nFor more information, see Private IP overview and\nConnect to an instance using Private Service Connect.\nApigee X\nAnnouncement\nApigee Emulator\nApigee Emulator v2.0.4\nOn December 8, 2026, we released Apigee Emulator version 2.0.4.\nThis release upgrades the embedded Apache Cassandra from 4.0.19 to 5.0.7\nand addresses 31 container security vulnerabilities across the embedded Go\nstandard library, Jackson, SnakeYAML, Logback, and Google Guava.\nThe emulator image is available at\nArtifact Registry.\nTo upgrade, update the emulator version in your Cloud Code for VS Code settings\nto 2.0.4. See\nManage the Apigee Emulator\nfor details.\nNote: Emulator versions 2.0.3 and earlier can't read emulator data written by\nversion 2.0.4, and they fail to start on a volume that version 2.0.4 used. To go\nback to an earlier version, first remove the emulator's Cassandra data volume\n(mounted at /opt/apigee/apigee-cassandra), or start the earlier version on a\nfresh volume.\nFeature\nApigee Emulator\nChanged in this release\nUpgraded the embedded Apache Cassandra to 5.0.7 (from…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-08T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 07, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
+        "summary": "Agent Registry\nFeature\nCustomer-managed encryption keys (CMEK) for standalone skills in Agent Registry\nare\ngenerally available (GA).\nYou can protect skill payloads at rest in the us and eu locations with a\nCloud KMS key that you manage, and enforce CMEK protection by using\nOrganization Policy constraints.\nFor more information, see\nConfigure CMEK for skills and\nCustomer-managed encryption keys (CMEK).\nAnthos Config Management\nFeature\nThe nomos status command now supports a --poll-until flag. This flag polls until RootSync and RepoSync objects reach a target state. Set --poll-until=synced to wait until they report SYNCED with no errors, or --poll-until=current to also wait until all reported managed resources reach Current status. For more information, see Check Config Sync status.\nChange\nUpgraded bundled Kustomize version from v5.4.2 to v5.8.2 to pick up vulnerability fixes. To understand the changes in each release, review the changelogs.\nChange\nAddressed multiple Common Vulnerabilities and Exposures (CVEs) by updating dependencies.\nApigee X\nFeature\nExpanded Model Context Protocol (MCP) tool capacity\nThis change applies to Apigee X in all supported regions (not Apigee\nhybrid).\nMCP tool capacity per organization in Apigee X is now bounded by size\nrather than the previous fixed 1,000-tool limit. Three size limits bound this\ncapacity: OpenAPI specification file size, MCP proxy bundle size, and\ntools/list response size per hostname. Actual capacity varies with\nOpenAPI…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-07T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 06, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
+        "summary": "Google SecOps\nFeature\nLog Types and Parsers in Content Hub\nThis feature is in public preview. You can now browse, search, and inspect supported log types and parsers\n(default, custom, and parser extensions) from the Log Types and Parsers page\nin Content Hub. Filter log types by parser availability and ingestion\nstatus, inspect parsing logic (Grok, JSON, or regular expressions), create\ncustom parsers, or open parser management directly from the catalog.\nFor more information, see\nWhat can I do on the Log Types and Parsers page?\nFixed\nDefault Access Settings \"Select All\" environment selection\nPreviously, selecting Select All for Environments in Default Access\nSettings (Settings > Access Management > Group Mapping) saved a\nplaceholder instead of expanding to the tenant's current environments. Selecting\nSelect All now expands to the administrator's current allowed environments\nwhen saved.\nAdministrators who previously saved Default Access Settings with Select All\n(Current Environments) should open Default Access Settings and click Save\nagain after this release for the fix to take effect. Saving captures a snapshot\nof the administrator's current allowed environments.\nFor more information about configuring Default Access Settings, see\nMap users with third-party identity\nand Map users with Cloud Identity.\nThis fix rolls out in two stages: first-stage regions\nreceive the update on Sunday, December 6, 2026, and second-stage regions receive the update on Sunday, \nDecember 13, 2026.…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-06T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 05, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_05_2026",
+        "summary": "Gemini Enterprise\nFeature\nGemini Enterprise: Oracle NetSuite data store\nThe Oracle NetSuite data\nstore is generally available (GA) in Gemini Enterprise. You can connect Oracle\nNetSuite to search and read your NetSuite records, reports, saved searches, and\nFile Cabinet files, and, after an administrator enables them, to perform actions\nsuch as creating and updating records and uploading files.\nFor more information, see Set up an Oracle NetSuite data\nstore.",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-05T08:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "December 04, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_04_2026",
-        "summary": "Apigee hybrid\nAnnouncement\nv1.15.12\nOn December 4, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.15.12.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.15.12.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nChange\nThe runtime continues to use ApigeeValkey (ApigeeRedis remains installed)\nApigee hybrid v1.15.12 makes no further change to the\nValkey migration\nintroduced in v1.15.11. As in v1.15.11, the runtime uses the ApigeeValkey\nresource as its key-value store with\nao.args.valkeyBackend\nset to true by default, and the ApigeeRedis resource and apigee-redis\nchart remain installed and are not removed in v1.15.12. Keep the apigee-redis\nchart installed and continue to upgrade it with the other charts, because a\nrollback needs it.\nIf you upgrade directly from v1.15.10 to v1.15.12, follow the Valkey cutover\nsteps described for v1.15.11 in\nPrepare to move the runtime to Valkey:\nMake sure that your cluster runs v1.15.10 or a later 1.15 version. If you\nupgrade from v1.14, upgrade to v1.15.10 first. Otherwise, the\napigee-operator chart stops the upgrade with an error.\nIn…",
+        "summary": "Apigee hybrid\nAnnouncement\nv1.15.12\nOn December 4, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.15.12.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.15.12.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nBreaking\nJWKS endpoints must present a trusted TLS certificate\nIn Apigee hybrid v1.15.12, the security fix for issue 579641399 enforces TLS\ncertificate and hostname verification when the VerifyJWT, VerifyJWS, and\nGenerateJWT policies fetch a JWKS from the uri or uriRef attribute of the\n<JWKS>\nelement. In earlier releases, the runtime accepted the JWKS even when the\nendpoint's certificate failed verification, which allowed an on-path attacker\nto serve a forged JWKS and sign tokens that passed verification. The same change\nis included in Apigee hybrid v1.17.6, v1.16.15, and v1.14.11.\nIf the JWKS endpoint presents a self-signed certificate, a certificate issued by\na private certificate authority (CA), or a certificate that isn't valid for the\nhostname in the URI, the runtime no longer loads the JWKS and the policy fails. For example, VerifyJWT fails with the…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-04T08:00:00.000Z",
@@ -190,68 +244,23 @@
       {
         "title": "December 03, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_03_2026",
-        "summary": "Agent Platform Workbench\nDeprecated\nGemini CLI removed from Agent Platform Workbench images\nThe legacy Gemini CLI and its JupyterLab launcher extension have been removed\nfrom new Agent Platform Workbench VM and custom container images. Use the\nAntigravity CLI instead on Debian 12 (workbench-instances-2603) or later\nimages. For more information, see Use the Antigravity\nCLI.\nApigee X\nAnnouncement\nOn December 3, 2026, we released an updated version of Apigee (1-18-0-apigee-11).\nNote: Rollouts of this release began today and can take four or more business\ndays to complete across all Google Cloud zones. Your instances might not have\nthe features and fixes available until the rollout is complete.\nSecurity\nBug ID\nDescription\n\n\n\n\n586999708\nSecurity fix for Apigee. Mitigates CVE-2026-114938 in the Semantic Governance runtime by disabling the HotSpot Base64 intrinsic.\n\n\n579642568\nSecurity fix for Apigee. Hardened <JythonURL> Python policy deployment and child classloader confinement with bytecode verification and restricted python:* grants. Java callouts that run work on shared JDK pools (for example, CompletableFuture.supplyAsync or parallelStream) are evaluated against the global security policy, and creating platform threads directly or from shared-pool workers is blocked.\n\n\n579641399\nSecurity fix for Apigee. TLS certificate and hostname verification is now enforced in the internal HTTP client when trustAllTLS is false, and JWKS HTTPS fetches fail closed on TLS errors by default.…",
+        "summary": "Agent Platform Workbench\nDeprecated\nGemini CLI removed from Agent Platform Workbench images\nThe legacy Gemini CLI and its JupyterLab launcher extension have been removed\nfrom new Agent Platform Workbench VM and custom container images. Use the\nAntigravity CLI instead on Debian 12 (workbench-instances-2603) or later\nimages. For more information, see Use the Antigravity\nCLI.\nApigee X\nAnnouncement\nOn December 3, 2026, we released an updated version of Apigee (1-18-0-apigee-11).\nNote: Rollouts of this release began today and can take four or more business\ndays to complete across all Google Cloud zones. Your instances might not have\nthe features and fixes available until the rollout is complete.\nFeature\nLLM API proxies\nAvailable in Apigee 1-18-0-apigee-11 and later, Apigee provides native support\nfor API proxies that front a large language model (LLM). You can apply Apigee AI\ngateway, security, quota, and analytics controls to agent-to-model traffic. This\nrelease adds the following capabilities:\nProxy operation mode. Set <ProxyOperationMode>LLM</ProxyOperationMode> on\nthe proxy bundle's <APIProxy> root element to identify a proxy as an LLM proxy\nand enable LLM-specific behavior. Use the optional defaultFormat attribute to\nformat request-path faults or to set the response envelope for dynamic or custom\ntarget URLs. For more information, see\nThe ProxyOperationMode element\nand the\nAPI proxy configuration reference.\nProvider-native response formatting. Apigee automatically formats…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-03T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "December 02, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_02_2026",
-        "summary": "API Gateway\nFeature\nAPI Gateway agent skills\nAPI Gateway agent skills are available in the public\ngoogle/skills repository:\napi-gateway-openapi-spec-authoring,\napi-gateway-backend-security-and-rate-limiting, api-gateway-mcp-server, and\napi-gateway-troubleshooting. AI coding agents that use these skills can help\nyou write OpenAPI documents for API Gateway, require API keys or JSON Web Tokens\n(JWTs), set quotas, expose your REST APIs as Model Context Protocol (MCP) tools\n(Preview), and troubleshoot failed requests. For more information, see\nAPI Gateway agent skills.\nAgent Platform Workbench\nChange\n20261130.00_p0 Release\nChange\nInstalled latest packages from upstream dependencies.\nDeprecated\nRemoved the legacy Gemini CLI and its JupyterLab launcher extension.\nSecurity\nAddressed reported security vulnerabilities in bundled packages. The slim images no longer install the mupdf-tools package (mutool).\nChange\n20261201.00_p0 Release\nChange\nInstalled latest packages from upstream dependencies.\nChange\nUpdated the Antigravity CLI to version 1.5.14 (and Antigravity Hub on Debian 12 VMs).\nFeature\nUpdated the pre-installed Antigravity CLI to v1.5.21.\nBreaking\nTo address reported security vulnerabilities, the image no longer includes Emacs, the operating system's pip, wheel, and setuptools packages for Python, or Ray's Java and cross-language worker support. pip in the preinstalled environments is unchanged. virtualenv no longer creates environments for Python 3.9 unless --no-seed is…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-02T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 01, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_01_2026",
-        "summary": "Agent Platform Workbench\nChange\n20261201-2230-rc0 Release\nChange\n20261201-2230-rc0 Release\nChange\nInstalled latest packages from upstream dependencies.\nChange\nInstalled latest packages from upstream dependencies.\nChange\nUpdated the Vertex AI Workbench JupyterLab extension.\nDeprecated\nRemoved the legacy Gemini CLI and its JupyterLab launcher extension.\nSecurity\nRemoved the HAProxy binary bundled by the ray-haproxy wheel from the base environment to clear HAProxy CVE findings. Ray Serve's default Python proxy is unaffected; the opt-in HAProxy proxy (RAY_SERVE_ENABLE_HA_PROXY=1) now needs a user-provided haproxy binary on PATH or via RAY_SERVE_HAPROXY_BINARY_PATH.\nSecurity\nAddressed reported security vulnerabilities in bundled packages.\nChange\nThe Dataproc JupyterLab plugin is now turned off on instances whose workbench-jurisdiction metadata is set to a value other than global, regardless of the disable-mixer metadata value.\nDeprecated\nRemoved the legacy Gemini CLI and its JupyterLab launcher extension.\nSecurity\nAddressed reported security vulnerabilities in bundled packages. The slim images no longer install the mupdf-tools package (mutool).\nChange\nM158 Release\nChange\nInstalled latest packages from upstream dependencies.\nChange\nUpdated the Agent Platform Workbench JupyterLab extension.\nChange\nThe Dataproc JupyterLab plugin is now turned off on instances whose workbench-jurisdiction metadata is set to a value other than global, regardless of the disable-mixer metadata value.…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-01T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "November 30, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_30_2026",
-        "summary": "Agent Platform Workbench\nChange\n20261130-2130-rc0 Release\nChange\nInstalled latest packages from upstream dependencies.\nChange\nThe Dataproc JupyterLab plugin is now turned off on instances whose workbench-jurisdiction metadata is set to a value other than global, regardless of the disable-mixer metadata value.\nChange\nUpdated the Antigravity CLI to version 1.5.14 (and Antigravity Hub on Debian 12 VMs).\nFixed\nIdle shutdown no longer stops an instance while an Antigravity Hub agent task runs, for up to 24 hours.\nSecurity\nRemoved the HAProxy binary bundled by the ray-haproxy wheel from the base environment to clear HAProxy CVE findings. Ray Serve's default Python proxy is unaffected; the opt-in HAProxy proxy (RAY_SERVE_ENABLE_HA_PROXY=1) now needs a user-provided haproxy binary on PATH or via RAY_SERVE_HAPROXY_BINARY_PATH.\nDeprecated\nRemoved OpenCode from Workbench instances. After an upgrade, instances remove the OpenCode launcher tiles at the next start. Your OpenCode data in your home directory is not deleted.\nDeprecated\nRemoved the legacy Gemini CLI and its JupyterLab launcher extension.\nFixed\nRemoved an unused uv.lock file from the\nGemini CLI Vertex AI extension.\nChange\nUpdated the Agent Platform Workbench JupyterLab extension.\nDeprecated\nEnd of support for Python 3.10 (legacy) Agent Platform Workbench images\nPython 3.10 (legacy) Agent Platform Workbench images will reach end of support on\nDecember 15, 2026. After this date, the following image families stop receiving\nnew…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-30T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "November 27, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_27_2026",
-        "summary": "Google Cloud Contact Center as a Service\nAnnouncement\nGoogle Cloud CCaaS 6.38\nWe've released version 6.38 of Google Cloud CCaaS.\nThe timing of the update to your instance depends on the deployment schedule\nthat you have chosen. For more information, see Deployment\nschedules.\nFixed\nThis release addresses the following issues:\nFixed an issue where agents became stuck in an assigned chat state without\nthe ability to send or receive messages following a rapid reactivation of an\ninactivity-dismissed session.\n\n\nFixed an issue where high call volumes in queues with no available agents\ncaused system instability and dropped calls.\n\n\nFixed an issue where high volumes of instance-wide queue updates caused\nexcessive network traffic and connection saturation in the agent desktop.\n\n\nFixed an issue where long-duration voice calls stopped transcribing for\nsilent participants after 60 minutes due to connection timeouts.\n\n\nFixed an issue where transferring a call to a queue with automatic\nredirection to a virtual agent-only target incorrectly routed the caller to\na human-agent queue.\n\n\nFixed an issue where agents incorrectly received calls from team-based\nqueues if they possessed skills previously associated with those queues.\n\n\nFixed an issue where skills-based cascade queues failed with an error when\none level of the cascade had no active skill requirement while another level\ndid.\n\n\nFixed an issue where inbound IVR callers couldn't hear or speak with\nexternal parties after being deflected…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-27T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "November 26, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_26_2026",
-        "summary": "Gemini\nOther\nBug fixes in VS Code\nVarious bug fixes and minor product enhancements.\nManaged Service for Apache Airflow\nFeature\nAgentic upgrade check\nis available in Managed Airflow.\nBefore upgrading your environment, you can run an upgrade check in the Google\nCloud console to ask Managed Airflow Agent what changes your DAGs require to\nwork with a selected Airflow build or image version.\nIssue\nAirflow tasks that use Apache Beam Java operators (BeamRunJavaPipelineOperator\nand DataflowCreateJavaJobOperator) can stop responding or deadlock when the\nJAVA_TOOL_OPTIONS environment variable is set on Airflow workers as part of\nthe CVE-2026-114938\nmitigation.\nStarting November 25, 2026, Managed Airflow no longer automatically sets\nJAVA_TOOL_OPTIONS in builds that already include a patched OpenJDK 21 version:\nManaged Airflow (Gen 3): composer-3-airflow-3.3.1-build.10,\ncomposer-3-airflow-3.2.2-build.14, composer-3-airflow-2.11.1-build.27,\nand later builds.\nManaged Airflow (Gen 2): composer-2.18.2-airflow-2.11.1 and later versions.\nTo resolve this issue, upgrade your environment to one of these patched versions\nand remove any manual JAVA_TOOL_OPTIONS environment variable, or install the\nbeam_pipe_deadlock_fix.py\nworkaround plugin from GitHub in the plugins/ folder of your environment's\nbucket. For affected versions and step-by-step instructions, see the known issue\nfor\nManaged Airflow (Gen 3)\nor\nManaged Airflow (Gen 2).",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-26T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "November 25, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#November_25_2026",
-        "summary": "BigQuery\nFeature\nYou can use cross-cloud connections to\nquery data in AWS, Azure, and Salesforce Data 360 from all BigQuery regions with\nmore feature availability than standard connections that use BigQuery Omni. This\nfeature is\ngenerally available\n(GA).\nDeprecated\nThe BigQuery Storage API v1beta1 is deprecated and will be shut down on August 31, 2027.\nKey milestone dates:\nNov 20, 2026: Access to the BigQuery Storage API v1beta1 is restricted to projects that recorded active usage between March 1, 2026, and August 31, 2026.\nAugust 31, 2027: The BigQuery Storage API v1beta1 will be fully shut down. After this date, calls to the v1beta1 endpoint will fail with a NOT_FOUND error.\nWhat you need to do:\nTo prevent service disruption, migrate your workloads from v1beta1 to the generally available BigQuery Storage API v1. The v1 API is backward-compatible with v1beta1.\nSDKs and connectors: If you use connectors or client libraries, update them to the latest versions to ensure they default to the v1 API:\n\nSimba ODBC/JDBC for BigQuery\nGoogle BigQuery ODBC / JDBC driver\nTrino BigQuery plugin\nApache Beam BigQuery connector\nSpark BigQuery connector\nScio BigQuery plugin\n\nCustom code: If your applications call the v1beta1 API directly (for example, using gRPC), update your code to target the v1 API endpoint (google.cloud.bigquery.storage.v1).\nFor more information, see the BigQuery Storage API reference.\nIf you are using v1beta1 and have concerns with this deprecation schedule, please…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-11-25T08:00:00.000Z",
-        "isNew": false
       }
     ],
     "kubernetes": [
+      {
+        "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+        "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+        "summary": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand.\nKueue decides when those workloads can start,\nand an autoscaler such as Karpenter adds the nodes they need.\nUntil now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask Karpenter for capacity and wait until it was ready.\nKueue v0.21 adds a CapacityBuffer admission check, an alpha feature that closes this gap.\nKueue now asks the autoscaler for capacity through the\nCapacityBuffer API,\nwhich Karpenter supports, and admits a workload only after Karpenter reports that it has room for it.\nQuota is not capacity\nKueue admits a workload when its ClusterQueue has enough quota for it.\nQuota is a budget: it says how much CPU, GPUs, or other resources a team may use, not how many nodes exist right now.\nOn a cluster that scales with demand, the nodes for that quota may not exist yet.\nFor example, a team can have quota for 16 GPUs while the cluster has no GPU nodes at all, because they are only added when needed.\nWhen Kueue admits such a workload, the job starts and creates its Pods, but there is nowhere to run them yet.\nThe Pods stay Pending until the new nodes are ready, and while they wait, the workload holds quota that other workloads in the queue could have used.\nFor a distributed training job, whose workers only make progress together, it is worse: the workers that start first sit idle on expensive accelerators until the nodes for the other workers are…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-08T18:00:00.000Z",
+        "isNew": false
+      },
       {
         "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
         "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
@@ -314,25 +323,16 @@
         "source": "Kubernetes Blog",
         "published": "2026-10-06T18:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Scaling Kubernetes Workloads with Node Swap",
-        "link": "https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/",
-        "summary": "Memory is often the first hard limit a Kubernetes cluster hits.\nNodes run out of RAM long before they run out of CPU, and the new wave of agentic AI workloads makes this worse.\nThese workloads demand large memory footprints to start up and run untrusted code, then sit idle waiting for the next prompt.\nThat idle but resident memory is expensive, and it caps how many pods a node can hold. This is where swap helps. Kubernetes support for running nodes with swap enabled reached General Availability in v1.34, and by backing that swap with fast NVMe solid state drives (SSDs), a node can page out dormant memory and pack in far more pods.\nThis post explains how we benchmarked that approach across three workloads, including CI/CD kernel builds, sandboxed headless browsers, and isolated Python runtimes; we found density gains of up to 3×, often with little or no latency cost.\nThe node density problem\nThe Kubernetes ecosystem has reached a fundamental physical resource constraint: the strict limits of hardware memory versus the growing demand for dynamic, bursty workloads in the new agentic era.\nHistorically, administrators provisioning memory-intensive workloads encountered a persistent dilemma: set memory limits too high and you waste expensive infrastructure on idle RAM; set them too low and you risk Out-Of-Memory (OOM) kills.\nThis conflict is amplified when deploying autonomous AI agents using secure execution environments like the agent-sandbox framework. These agentic pods…",
-        "image": "https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/node-swap-chart.svg",
-        "source": "Kubernetes Blog",
-        "published": "2026-10-05T18:00:00.000Z",
-        "isNew": false
       }
     ],
     "terraform": [
       {
         "title": "v1.17.3",
         "link": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3",
-        "summary": "1.17.3 (December 2, 2026)",
+        "summary": "1.17.3 (December 2, 2026)\nNOTES:\nThis patch release contains dependency bumps (#39564) and upgrades the version of Go used to build the Terraform binary to Go 1.26.11 (#39540).",
         "image": "https://avatars.githubusercontent.com/u/82989873?s=60&v=4",
         "source": "Release notes from terraform",
-        "published": "2026-12-02T13:43:10.000Z",
+        "published": "2026-12-07T14:06:57.000Z",
         "isNew": false
       },
       {
@@ -401,6 +401,15 @@
     ],
     "python": [
       {
+        "title": "Python 3.15.3 and 3.14.11 are out",
+        "link": "https://blog.python.org/2026/12/python-3153-31411/",
+        "summary": "Get yer bug fixes",
+        "image": null,
+        "source": "Python Insider",
+        "published": "2026-12-08T00:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "PSF Grants Program Funding Round: May 1 - September 30, 2027",
         "link": "https://pyfound.blogspot.com/2026/12/psf-grants-program-funding-round-2027-1.html",
         "summary": "As we announced in our last post about grants, the Python Software Foundation (PSF) is reopening the PSF Grants Program with a restructured schedule of two funding rounds per year. This post outlines eligibility, grant types, caps, schedule and more details for the upcoming funding round that covers Python conferences and workshops taking place between May 1 and September 30, 2027. \nOne big change we’d like to highlight is that we have brought on a new piece of software to manage our grant-making process: Good Grants. This new platform is integrated with psfmember.org and will significantly reduce workload for our program administrators and Grants Work Group (GWG). It should also provide a more modern and automated process for the program’s applicants. More information below!\n\nThe upcoming funding round\nEligibility Timeframe & Exceptions\nThe upcoming Grants Program Funding Round will be scoped to Conferences and Workshops of all types that are scheduled between May 1 and September 30, 2027. \nBased on feedback from the community and the first grants funding round we are also introducing an exception to this time frame. Events that take place before May 1st, 2027, but no earlier than March 1st, may also apply. The PSF understands that each funding round cycle is quite long (~8 months from applications opening to the end of the eligibility period) and that many community events are organized on a shorter cycle. This exception hopes to address this gap and provide more…",
@@ -461,15 +470,6 @@
         "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTwkJBGMg9hiANPZ2cf1-foNAeGN51kLhbW7ijJs2cM-ccjoeKo5Y0wz370qJZMYHh-arU0f-qmO-4IJCkIcao9aiDROyrNYbiTC3T0WKNqCFLgBAWdOKhe-k4L6fK5xo85uojI5rF3g72QKBRNfVQwS-PFaZTxHkeX9UbJar8Nl4St5W5cQ/s72-w400-h225-c/PSF%20EOY%20fundraising%20campaign(1).png",
         "source": "Python Software Foundation News",
         "published": "2026-11-13T13:40:42.303Z",
-        "isNew": false
-      },
-      {
-        "title": "Python 3.16.0 alpha 2 is now available",
-        "link": "https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/",
-        "summary": "The second developer preview of Python 3.16 is ready for testing.",
-        "image": null,
-        "source": "Python Insider",
-        "published": "2026-11-10T00:00:00.000Z",
         "isNew": false
       }
     ],
@@ -623,12 +623,48 @@
     ],
     "javascript": [
       {
+        "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
+        "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-09T23:46:58.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Node.js 26.15.0 (LTS)",
+        "link": "https://nodejs.org/en/blog/release/v26.15.0",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-09T08:57:36.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Node.js 24.24.0 (LTS)",
+        "link": "https://nodejs.org/en/blog/release/v24.24.0",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-09T08:57:26.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Node.js 22.24.0 (LTS)",
+        "link": "https://nodejs.org/en/blog/release/v22.24.0",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-09T08:57:22.000Z",
+        "isNew": false
+      },
+      {
         "title": "Wednesday, December 9, 2026 Security Releases",
         "link": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
         "summary": "",
         "image": null,
         "source": "Node.js Blog",
-        "published": "2026-12-02T12:00:00.000Z",
+        "published": "2026-12-09T00:00:00.000Z",
         "isNew": false
       },
       {
@@ -656,42 +692,6 @@
         "image": null,
         "source": "Node.js Blog",
         "published": "2026-11-26T10:30:16.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 27.0.0-alpha.0.1.1 (Alpha)",
-        "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.1",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-17T08:41:07.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 27.0.0-alpha.0.1.0 (Alpha)",
-        "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.1.0",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-12T13:36:10.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 26.13.1 (LTS)",
-        "link": "https://nodejs.org/en/blog/release/v26.13.1",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-11T16:45:20.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 24.22.3 (LTS)",
-        "link": "https://nodejs.org/en/blog/release/v24.22.3",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-11T16:45:11.000Z",
         "isNew": false
       }
     ]
