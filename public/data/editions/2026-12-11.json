@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T08:31:24.768Z",
+  "generatedAt": "2026-12-11T21:57:26.966Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -105,6 +105,15 @@
     ],
     "azure": [
       {
+        "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+        "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+        "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.\nThe post Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-09T18:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
         "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
         "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.\nThe post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
@@ -166,18 +175,18 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:05:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
-        "link": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
-        "summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications.\nThe post Building the next generation of multimodal AI experiences with fal in Microsoft Foundry appeared first on Microsoft Azure Blog.",
-        "image": null,
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-06T19:08:44.000Z",
-        "isNew": false
       }
     ],
     "gcp": [
+      {
+        "title": "December 11, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
+        "summary": "Apigee Edge for Public Cloud\nAnnouncement\nEmergency maintenance of Management/Control Plane for Apigee Edge for Public\nCloud on December 11, 2026.\nEmergency maintenance of Management/Control Plane for Apigee Edge for Public\nCloud will take place on Friday, December 11, 2026, from 9:00 PM PT to 10:00 PM\nPT (Saturday, December 12, 2026, from 5:00 AM UTC to 6:00 AM UTC).\nDuring the maintenance window, the following services will be temporarily\nunavailable, and attempts to access them will return a 4xx status code:\nManagement Services UI\nManagement Services APIs\nMonetization Management APIs\nNew proxy deployments\nDevPortal Service\nMicrogateway Services\nEdge Query (Analytics Stats APIs)\nRuntime API calls to deployed API proxies are unaffected. Although access to\nanalytics queries might be temporarily unavailable during the maintenance\nwindow, all analytics and metrics data from this period will be available after\nmaintenance ends.\nBigtable\nFeature\nThe Bigtable in-memory tier is generally\navailable (GA). As\npart of the Bigtable hybrid storage architecture, the in-memory tier provides\nsub-millisecond read latency and high throughput for time-sensitive data with\nindependent vertical scaling to handle traffic surges. This feature is available\nonly in the Enterprise Plus edition.\nCloud Build\nSecurity\nThe authorization vulnerability CVE-2026-126056 was fixed.\nGemini Enterprise Agent Platform\nSecurity\nAgent Gateway for cross-cloud 0.1.2-preview (Limited Preview) security updates\nAgent…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-11T08:00:00.000Z",
+        "isNew": false
+      },
       {
         "title": "December 10, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
@@ -239,15 +248,6 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-04T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 03, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_03_2026",
-        "summary": "Agent Platform Workbench\nDeprecated\nGemini CLI removed from Agent Platform Workbench images\nThe legacy Gemini CLI and its JupyterLab launcher extension have been removed\nfrom new Agent Platform Workbench VM and custom container images. Use the\nAntigravity CLI instead on Debian 12 (workbench-instances-2603) or later\nimages. For more information, see Use the Antigravity\nCLI.\nApigee X\nAnnouncement\nOn December 3, 2026, we released an updated version of Apigee (1-18-0-apigee-11).\nNote: Rollouts of this release began today and can take four or more business\ndays to complete across all Google Cloud zones. Your instances might not have\nthe features and fixes available until the rollout is complete.\nFeature\nLLM API proxies\nAvailable in Apigee 1-18-0-apigee-11 and later, Apigee provides native support\nfor API proxies that front a large language model (LLM). You can apply Apigee AI\ngateway, security, quota, and analytics controls to agent-to-model traffic. This\nrelease adds the following capabilities:\nProxy operation mode. Set <ProxyOperationMode>LLM</ProxyOperationMode> on\nthe proxy bundle's <APIProxy> root element to identify a proxy as an LLM proxy\nand enable LLM-specific behavior. Use the optional defaultFormat attribute to\nformat request-path faults or to set the response envelope for dynamic or custom\ntarget URLs. For more information, see\nThe ProxyOperationMode element\nand the\nAPI proxy configuration reference.\nProvider-native response formatting. Apigee automatically formats…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-03T08:00:00.000Z",
         "isNew": false
       }
     ],
