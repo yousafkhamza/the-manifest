@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T08:44:47.797Z",
+  "generatedAt": "2026-12-12T20:43:19.361Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -105,6 +105,15 @@
     ],
     "azure": [
       {
+        "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+        "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+        "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.\nThe post Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-09T18:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
         "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
         "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.\nThe post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
@@ -166,22 +175,13 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:05:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
-        "link": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
-        "summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications.\nThe post Building the next generation of multimodal AI experiences with fal in Microsoft Foundry appeared first on Microsoft Azure Blog.",
-        "image": null,
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-06T19:08:44.000Z",
-        "isNew": false
       }
     ],
     "gcp": [
       {
         "title": "December 11, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
-        "summary": "Apigee Edge for Public Cloud\nAnnouncement\nEmergency maintenance of Management/Control Plane for Apigee Edge for Public\nCloud on December 11, 2026.\nEmergency maintenance of Management/Control Plane for Apigee Edge for Public\nCloud will take place on Friday, December 11, 2026, from 9:00 PM PT to 10:00 PM\nPT (Saturday, December 12, 2026, from 5:00 AM UTC to 6:00 AM UTC).\nDuring the maintenance window, the following services will be temporarily\nunavailable, and attempts to access them will return a 4xx status code:\nManagement Services UI\nManagement Services APIs\nMonetization Management APIs\nNew proxy deployments\nDevPortal Service\nMicrogateway Services\nEdge Query (Analytics Stats APIs)\nRuntime API calls to deployed API proxies are unaffected. Although access to\nanalytics queries might be temporarily unavailable during the maintenance\nwindow, all analytics and metrics data from this period will be available after\nmaintenance ends.\nBigtable\nFeature\nThe Bigtable in-memory tier is generally\navailable (GA). As\npart of the Bigtable hybrid storage architecture, the in-memory tier provides\nsub-millisecond read latency and high throughput for time-sensitive data with\nindependent vertical scaling to handle traffic surges. This feature is available\nonly in the Enterprise Plus edition.\nCloud Build\nSecurity\nThe authorization vulnerability CVE-2026-126056 was fixed.\nGemini Enterprise Agent Platform\nFeature\nGeneral Availability:\nProvisioned Throughput supports context caching for supported…",
+        "summary": "Apigee Edge for Public Cloud\nAnnouncement\nEmergency maintenance of Management/Control Plane for Apigee Edge for Public\nCloud on December 11, 2026.\nEmergency maintenance of Management/Control Plane for Apigee Edge for Public\nCloud will take place on Friday, December 11, 2026, from 9:00 PM PT to 10:00 PM\nPT (Saturday, December 12, 2026, from 5:00 AM UTC to 6:00 AM UTC).\nDuring the maintenance window, the following services will be temporarily\nunavailable, and attempts to access them will return a 4xx status code:\nManagement Services UI\nManagement Services APIs\nMonetization Management APIs\nNew proxy deployments\nDevPortal Service\nMicrogateway Services\nEdge Query (Analytics Stats APIs)\nRuntime API calls to deployed API proxies are unaffected. Although access to\nanalytics queries might be temporarily unavailable during the maintenance\nwindow, all analytics and metrics data from this period will be available after\nmaintenance ends.\nBigtable\nFeature\nThe Bigtable in-memory tier is generally\navailable (GA). As\npart of the Bigtable hybrid storage architecture, the in-memory tier provides\nsub-millisecond read latency and high throughput for time-sensitive data with\nindependent vertical scaling to handle traffic surges. This feature is available\nonly in the Enterprise Plus edition.\nCloud Build\nSecurity\nThe authorization vulnerability CVE-2026-126056 was fixed.\nConfig Controller\nChange\nConfig Controller now uses the following versions of its included products:\nConfig Connector v1.162.0,…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-11T08:00:00.000Z",
