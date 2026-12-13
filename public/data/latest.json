@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T06:50:44.293Z",
+  "generatedAt": "2026-12-13T19:55:10.554Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -105,15 +105,6 @@
     ],
     "azure": [
       {
-        "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-        "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-        "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.\nThe post Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications appeared first on Microsoft Azure Blog.",
-        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp",
-        "source": "Microsoft Azure Blog",
-        "published": "2026-12-09T18:00:00.000Z",
-        "isNew": false
-      },
-      {
         "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
         "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
         "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.\nThe post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
@@ -175,9 +166,27 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:05:00.000Z",
         "isNew": false
+      },
+      {
+        "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
+        "link": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
+        "summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications.\nThe post Building the next generation of multimodal AI experiences with fal in Microsoft Foundry appeared first on Microsoft Azure Blog.",
+        "image": null,
+        "source": "Microsoft Azure Blog",
+        "published": "2026-11-06T19:08:44.000Z",
+        "isNew": false
       }
     ],
     "gcp": [
+      {
+        "title": "December 13, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
+        "summary": "Google SecOps\nFeature\nSelf-service migration of custom SOAR API calls to the Chronicle API\nGoogle SecOps now provides enhanced capabilities to perform self-service migration of custom API calls in SOAR custom integrations. Migrating these calls lets your custom code continue operating securely after the legacy SOAR API is decommissioned on March 31, 2027, with granular IAM control over API access.\nFor more information, see Migrate custom API calls to the Chronicle API.",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-13T08:00:00.000Z",
+        "isNew": false
+      },
       {
         "title": "December 11, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
@@ -239,15 +248,6 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-05T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 04, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_04_2026",
-        "summary": "Apigee hybrid\nAnnouncement\nv1.15.12\nOn December 4, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.15.12.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.15.12.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nBreaking\nJWKS endpoints must present a trusted TLS certificate\nIn Apigee hybrid v1.15.12, the security fix for issue 579641399 enforces TLS\ncertificate and hostname verification when the VerifyJWT, VerifyJWS, and\nGenerateJWT policies fetch a JWKS from the uri or uriRef attribute of the\n<JWKS>\nelement. In earlier releases, the runtime accepted the JWKS even when the\nendpoint's certificate failed verification, which allowed an on-path attacker\nto serve a forged JWKS and sign tokens that passed verification. The same change\nis included in Apigee hybrid v1.17.6, v1.16.15, and v1.14.11.\nIf the JWKS endpoint presents a self-signed certificate, a certificate issued by\na private certificate authority (CA), or a certificate that isn't valid for the\nhostname in the URI, the runtime no longer loads the JWKS and the policy fails. For example, VerifyJWT fails with the…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-04T08:00:00.000Z",
         "isNew": false
       }
     ],
