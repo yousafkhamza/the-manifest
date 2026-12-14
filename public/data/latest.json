@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T02:30:10.121Z",
+  "generatedAt": "2026-12-14T07:02:09.804Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -111,7 +111,7 @@
         "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp",
         "source": "Microsoft Azure Blog",
         "published": "2026-12-09T18:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
