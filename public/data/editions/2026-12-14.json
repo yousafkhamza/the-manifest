@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T07:02:09.804Z",
+  "generatedAt": "2026-12-14T22:36:40.995Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -30,6 +30,15 @@
   ],
   "topics": {
     "aws": [
+      {
+        "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+        "link": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+        "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
+        "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/11/24/edited_s1_ops_finops.png",
+        "source": "AWS News Blog",
+        "published": "2026-12-14T16:30:02.000Z",
+        "isNew": false
+      },
       {
         "title": "AWS helps agents do more with your data",
         "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
@@ -91,15 +100,6 @@
         "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/11/11/Andres-Moreno_175x263.png",
         "source": "AWS News Blog",
         "published": "2026-11-17T17:06:43.000Z",
-        "isNew": false
-      },
-      {
-        "title": "AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)",
-        "link": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026/",
-        "summary": "A second delivery of the same message can reveal more about an application than its happy-path demo. I like tools that make those cases easier to investigate while a change is still small. Last week’s launch of AWS Emulator brings part of that work onto your own machine: developers and coding agents can exercise AWS […]",
-        "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/11/13/aws-emulator-official-diagram_1540.png",
-        "source": "AWS News Blog",
-        "published": "2026-11-16T17:55:46.000Z",
         "isNew": false
       }
     ],
@@ -179,6 +179,15 @@
     ],
     "gcp": [
       {
+        "title": "December 14, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_14_2026",
+        "summary": "BigQuery\nFeature\nThe BigQuery\nPipelines & Connections page\nis generally available\n(GA).\nThis unified page permanently replaces the separate Data transfers,\nScheduling, and Scheduled queries pages in the navigation menu to\nprovide a centralized location for managing and monitoring your data\nintegration assets.\nFeature\nYou can now create pipeline property graphs\nto model relational tables and views as graph nodes and edges.\nThis feature is in Preview.\nFeature\nCustom constraints for BigQuery\nroutines, models, row access policies, and data policies are\ngenerally available.\nData policy custom constraints are supported only in the v1 API.\nBigtable\nFeature\nYou can view query plan graphs and runtime statistics for your GoogleSQL for\nBigtable queries in the Bigtable Studio query editor. Query plans help you\nanalyze how Bigtable processes your SQL queries and identify potential\nperformance issues. For more information, see\nView SQL query plans.\nCloud NAT\nFeature\nPreview: Cloud NAT gateways for Private NAT support\ndestination-based NAT rules\nfor IPv4 addresses.\nCloud Service Mesh\nAnnouncement\n1.32.1-asm.0 is now available for in-cluster Cloud Service Mesh.\nFor details on upgrading Cloud Service Mesh, see\nUpgrade Cloud Service Mesh. Cloud Service\nMesh 1.32.1-asm.0 uses Envoy v1.40.3-dev.\nFixed\nPatch 1.32.1-asm.0 contains fixes for the following platform CVEs:\nCVE\nProxy\nControl Plane\nDistroless\nCNI\nSeverity\n\n\n\n\nCVE-2026-143951\nYes\nYes\nNo\nYes\nHigh (8.8)\n\n\nCVE-2026-120749\nYes\nYes\nNo\nYes…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-14T08:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "December 13, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
         "summary": "Google SecOps\nFeature\nSelf-service migration of custom SOAR API calls to the Chronicle API\nGoogle SecOps now provides enhanced capabilities to perform self-service migration of custom API calls in SOAR custom integrations. Migrating these calls lets your custom code continue operating securely after the legacy SOAR API is decommissioned on March 31, 2027, with granular IAM control over API access.\nFor more information, see Migrate custom API calls to the Chronicle API.",
@@ -190,7 +199,7 @@
       {
         "title": "December 11, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
-        "summary": "Apigee Edge for Public Cloud\nAnnouncement\nEmergency maintenance of Management/Control Plane for Apigee Edge for Public\nCloud on December 11, 2026.\nEmergency maintenance of Management/Control Plane for Apigee Edge for Public\nCloud will take place on Friday, December 11, 2026, from 9:00 PM PT to 10:00 PM\nPT (Saturday, December 12, 2026, from 5:00 AM UTC to 6:00 AM UTC).\nDuring the maintenance window, the following services will be temporarily\nunavailable, and attempts to access them will return a 4xx status code:\nManagement Services UI\nManagement Services APIs\nMonetization Management APIs\nNew proxy deployments\nDevPortal Service\nMicrogateway Services\nEdge Query (Analytics Stats APIs)\nRuntime API calls to deployed API proxies are unaffected. Although access to\nanalytics queries might be temporarily unavailable during the maintenance\nwindow, all analytics and metrics data from this period will be available after\nmaintenance ends.\nBigtable\nFeature\nThe Bigtable in-memory tier is generally\navailable (GA). As\npart of the Bigtable hybrid storage architecture, the in-memory tier provides\nsub-millisecond read latency and high throughput for time-sensitive data with\nindependent vertical scaling to handle traffic surges. This feature is available\nonly in the Enterprise Plus edition.\nCloud Build\nSecurity\nThe authorization vulnerability CVE-2026-126056 was fixed.\nConfig Controller\nChange\nConfig Controller now uses the following versions of its included products:\nConfig Connector v1.162.0,…",
+        "summary": "Apigee API hub\nFeature\nSpecification generation in API hub (Preview)\nAPI hub now supports specification generation under the Specification boost add-on, letting you automatically generate OpenAPI 3.x specifications from live Apigee X runtime traffic with no proxy or backend code changes. It infers paths, methods, parameters, and JSON schemas into daily snapshots (without storing raw payload data) that you can review, diff, and associate with your API hub catalog to close documentation gaps and prepare existing APIs for MCP and agentic integrations.\nThis feature is in Public Preview for Apigee X environments. For more information, see Specification boost add-on and Manage add-ons.\nFeature\nAgent registration with A2A agent cards, and AWS Bedrock AgentCore and Azure AI Foundry agent plugins (Preview)\nAPI hub now catalogs AI agents alongside your APIs and MCP tools. You can register an agent by uploading its A2A agent card, or discover agents automatically from AWS Bedrock AgentCore and Azure AI Foundry. This provides a single catalog of your AI agents across Google Cloud, AWS, and Azure.\nWhat's new\nAgent registration from A2A agent cards: Upload an A2A agent card (A2A protocol v0.3 or v1.0) to a version with the A2A API style, and API hub parses each skill in the card into a searchable skill, with its tags, examples, and input and output modes. You can upload the card from the Google Cloud console, the API hub API, or the API hub MCP server.\nAutomated agent discovery: Two new…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-11T08:00:00.000Z",
@@ -239,15 +248,6 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-06T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 05, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_05_2026",
-        "summary": "Gemini Enterprise\nFeature\nGemini Enterprise: Oracle NetSuite data store\nThe Oracle NetSuite data\nstore is generally available (GA) in Gemini Enterprise. You can connect Oracle\nNetSuite to search and read your NetSuite records, reports, saved searches, and\nFile Cabinet files, and, after an administrator enables them, to perform actions\nsuch as creating and updating records and uploading files.\nFor more information, see Set up an Oracle NetSuite data\nstore.",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-05T08:00:00.000Z",
         "isNew": false
       }
     ],
@@ -401,6 +401,15 @@
     ],
     "python": [
       {
+        "title": "Stable ABI for Free-Threaded Builds",
+        "link": "https://blog.python.org/2026/12/abi3t/",
+        "summary": "",
+        "image": null,
+        "source": "Python Insider",
+        "published": "2026-12-14T00:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "Python 3.15.3 and 3.14.11 are out",
         "link": "https://blog.python.org/2026/12/python-3153-31411/",
         "summary": "Get yer bug fixes",
@@ -462,18 +471,18 @@
         "source": "Python Insider",
         "published": "2026-11-16T00:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Python is for everyone: Join in the PSF year-end fundraiser & membership drive!",
-        "link": "https://pyfound.blogspot.com/2026/11/python-is-for-everyone-join-in-psf-year.html",
-        "summary": "The Python Software Foundation (PSF) is the charitable organization behind Python, dedicated to advancing, supporting, and protecting the Python programming language and the community that sustains it. That mission is more than words to us; it’s the community we show up for every day. Our tiny but mighty team works hard to deliver the projects, services, and programs that allow Python to be the thriving, independent, community-driven language it is today. Some of what the PSF does includes producing PyCon US, hosting the Python Package Index (PyPI), supporting Developers in Residence, maintaining critical community infrastructure, and more.\nPython is for gathering, teaching, learning, playing, researching, exploring, creating, building, working, sustaining. The list goes on and on and on! Support this year’s fundraiser with your donations and memberships to help the PSF, the Python community, and the language stay strong and sustainable. Because Python is for everyone, thanks to you. \n\n \nThere are two direct ways to join through donate.python.org: \n\nDonate directly to the PSF! Your donation is a direct way to support and power the future of the Python programming language and community you love. Every donation makes a difference, and we work hard to make a little go a long way.\nBecome a PSF Supporting Member! When you sign up as a Supporting Member of the PSF, you become a part of the PSF, are eligible to vote in PSF elections, and help us sustain our mission with your…",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTwkJBGMg9hiANPZ2cf1-foNAeGN51kLhbW7ijJs2cM-ccjoeKo5Y0wz370qJZMYHh-arU0f-qmO-4IJCkIcao9aiDROyrNYbiTC3T0WKNqCFLgBAWdOKhe-k4L6fK5xo85uojI5rF3g72QKBRNfVQwS-PFaZTxHkeX9UbJar8Nl4St5W5cQ/s72-w400-h225-c/PSF%20EOY%20fundraising%20campaign(1).png",
-        "source": "Python Software Foundation News",
-        "published": "2026-11-13T13:40:42.303Z",
-        "isNew": false
       }
     ],
     "go": [
+      {
+        "title": "Go Contributions in the LLM Era",
+        "link": "https://go.dev/blog/llm-era",
+        "summary": "The Go Blog\nGo Contributions in the LLM Era\nSometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these systems have continued to improve significantly. Today, large language models (LLMs) with reasoning capabilities and sophisticated agentic harnesses analyze, debug, and generate code at the level of experts in the field. LLMs have become a powerful tool in the hands of responsible and experienced developers.\n(In the following we’ll keep using the acronym LLM liberally to mean LLM-based generative AI systems and agents.)\nBut LLMs can also be a source of tremendous toil. An LLM’s output is limited only by the imagination of its users and the cost of tokens. Open source projects everywhere are facing a growing imbalance between contributors and maintainers, with vast amounts of LLM-generated contributions significantly increasing the workload for maintainers who are tasked with ensuring consistency of architecture and vision, and who are responsible for maintaining the code into the future.\nThe Go project is no exception. Total CLs (Change Lists, Go’s equivalent of pull requests) to the project have more than doubled over the past three months relative to the same time last year, and the rate is accelerating. “Casual” contributions1 have tripled, while their rate of successfully landing has halved to only 30%. LLMs have removed the barrier to entry: now anybody with an interest and an…",
+        "image": null,
+        "source": "The Go Blog",
+        "published": "2026-12-14T00:00:00.000Z",
+        "isNew": false
+      },
       {
         "title": "Go Turns 17",
         "link": "https://go.dev/blog/17years",
@@ -535,15 +544,6 @@
         "image": null,
         "source": "The Go Blog",
         "published": "2026-10-02T00:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Platform-independent SIMD in Go",
-        "link": "https://go.dev/blog/simd-experiment",
-        "summary": "The Go Blog\nPlatform-independent SIMD in Go\nGo 1.26 and 1.27 include experimental APIs for Single Instruction Multiple Data (SIMD) operations. SIMD is a native feature of many modern CPUs that allows software to perform uniform operations across vectors of data very quickly, such as adding 8 pairs of float64 values in a single instruction. It can significantly speed up many computationally-intensive tasks, ranging from cryptography to data processing to AI. In fact, Go’s Green Tea garbage collector even makes use of SIMD to accelerate scanning memory for live objects.\nPrior to these new experimental APIs, the only way to access this functionality from Go was by writing Go assembly. This was only worth it for truly performance-critical compute kernels, which meant plenty of software that could benefit from SIMD simply left a lot of the CPU unused.\nGo 1.26 introduced a SIMD API for amd64, and Go 1.27 added APIs for arm64 (specifically NEON) and wasm. However, a basic challenge for a SIMD API is the enormous variation between platforms, not simply in what operations they support, but even in how vectors are represented. Some platforms provide fixed-size vectors, typically between 128 bits and 512 bits, while on others the vector size isn’t known at build time and must be queried when the program starts. To provide full access to the breadth of these platforms, these APIs live in an architecture-dependent archsimd package.\nBut Go 1.27 goes beyond these architecture-dependent…",
-        "image": null,
-        "source": "The Go Blog",
-        "published": "2026-09-24T00:00:00.000Z",
         "isNew": false
       }
     ],
