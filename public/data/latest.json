@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T22:36:40.995Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T08:42:12.129Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -105,6 +105,15 @@
     ],
     "azure": [
       {
+        "title": "The path from AI spend to AI value runs through your infrastructure",
+        "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+        "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.\nThe post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/06/CLO24-Azure-Fintech-022-scaled.jpg",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-14T17:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
         "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
         "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.\nThe post Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications appeared first on Microsoft Azure Blog.",
@@ -166,22 +175,13 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:15:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent",
-        "link": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
-        "summary": "Today, we are announcing Microsoft IQ, the enterprise context management platform that helps organizations create their own IQ. What sets an organization apart is everything around the model: its own intelligence.\nThe post Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent appeared first on Microsoft Azure Blog.",
-        "image": null,
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-17T18:05:00.000Z",
-        "isNew": false
       }
     ],
     "gcp": [
       {
         "title": "December 14, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_14_2026",
-        "summary": "BigQuery\nFeature\nThe BigQuery\nPipelines & Connections page\nis generally available\n(GA).\nThis unified page permanently replaces the separate Data transfers,\nScheduling, and Scheduled queries pages in the navigation menu to\nprovide a centralized location for managing and monitoring your data\nintegration assets.\nFeature\nYou can now create pipeline property graphs\nto model relational tables and views as graph nodes and edges.\nThis feature is in Preview.\nFeature\nCustom constraints for BigQuery\nroutines, models, row access policies, and data policies are\ngenerally available.\nData policy custom constraints are supported only in the v1 API.\nBigtable\nFeature\nYou can view query plan graphs and runtime statistics for your GoogleSQL for\nBigtable queries in the Bigtable Studio query editor. Query plans help you\nanalyze how Bigtable processes your SQL queries and identify potential\nperformance issues. For more information, see\nView SQL query plans.\nCloud NAT\nFeature\nPreview: Cloud NAT gateways for Private NAT support\ndestination-based NAT rules\nfor IPv4 addresses.\nCloud Service Mesh\nAnnouncement\n1.32.1-asm.0 is now available for in-cluster Cloud Service Mesh.\nFor details on upgrading Cloud Service Mesh, see\nUpgrade Cloud Service Mesh. Cloud Service\nMesh 1.32.1-asm.0 uses Envoy v1.40.3-dev.\nFixed\nPatch 1.32.1-asm.0 contains fixes for the following platform CVEs:\nCVE\nProxy\nControl Plane\nDistroless\nCNI\nSeverity\n\n\n\n\nCVE-2026-143951\nYes\nYes\nNo\nYes\nHigh (8.8)\n\n\nCVE-2026-120749\nYes\nYes\nNo\nYes…",
+        "summary": "API Gateway\nFeature\nPost-quantum key exchange for connections to backends\nAPI Gateway is rolling out hybrid post-quantum key exchange\n(X25519MLKEM768) on TLS 1.3 connections from gateways to backend\nservices. It protects backend traffic against \"store now, decrypt later\"\nattacks, in which an attacker records encrypted traffic now and decrypts it\nlater with a quantum computer.\nNew gateways offer post-quantum key exchange first, followed by existing\ngateways in phases. Backends that don't support post-quantum key exchange\ncontinue to use a classical key exchange. No configuration is required.\nIf a backend, or a device in front of it, can't handle the larger TLS\nhandshake, see\nAPI request to a backend fails with a TLS error.\nFeature\nTLS version and key exchange group in request logs\nAPI Gateway request logs include the TLS version and the key exchange group of\nthe connection to your backend, in the\njsonPayload.backendRequest.tlsVersion and\njsonPayload.backendRequest.tlsGroup fields. You can use these\nfields to see which TLS version and key exchange group your backend negotiates.\nFor more information, see\nRequest logs.\nAccess Context Manager\nFeature\nExtended session length for Workforce Identity Federation is\ngenerally available\n(GA) for supported Google Cloud applications. You can configure sessions that\nlast up to 90 days by using application scopes. For more information, see\nSupported applications.\nAlloyDB for PostgreSQL\nFeature\nIncremental refresh for Hierarchical Navigable…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-14T08:00:00.000Z",
