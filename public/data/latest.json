@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T01:09:49.042Z",
+  "generatedAt": "2026-12-16T05:02:58.335Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -111,7 +111,7 @@
         "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/06/CLO24-Azure-Fintech-022-scaled.jpg",
         "source": "Microsoft Azure Blog",
         "published": "2026-12-14T17:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
@@ -120,7 +120,7 @@
         "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp",
         "source": "Microsoft Azure Blog",
         "published": "2026-12-09T18:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
@@ -185,7 +185,7 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-15T08:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "December 14, 2026",
@@ -212,7 +212,7 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-12T08:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "December 11, 2026",
@@ -259,7 +259,7 @@
         "image": null,
         "source": "Kubernetes Blog",
         "published": "2026-12-15T00:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
@@ -407,7 +407,7 @@
         "image": null,
         "source": "Python Insider",
         "published": "2026-12-15T00:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Stable ABI for Free-Threaded Builds",
