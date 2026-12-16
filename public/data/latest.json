@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-15T13:17:42.252Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T01:09:49.042Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -105,6 +105,24 @@
     ],
     "azure": [
       {
+        "title": "The path from AI spend to AI value runs through your infrastructure",
+        "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+        "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.\nThe post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/06/CLO24-Azure-Fintech-022-scaled.jpg",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-14T17:00:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+        "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+        "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.\nThe post Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-09T18:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
         "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
         "summary": "Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.\nThe post From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026 appeared first on Microsoft Azure Blog.",
@@ -157,31 +175,22 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:15:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent",
-        "link": "https://azure.microsoft.com/en-us/blog/introducing-the-new-microsoft-iq-putting-your-organizations-intelligence-to-work-in-every-agent/",
-        "summary": "Today, we are announcing Microsoft IQ, the enterprise context management platform that helps organizations create their own IQ. What sets an organization apart is everything around the model: its own intelligence.\nThe post Introducing the new Microsoft IQ: Putting your organization’s intelligence to work in every agent appeared first on Microsoft Azure Blog.",
-        "image": null,
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-17T18:05:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Building the next generation of multimodal AI experiences with fal in Microsoft Foundry",
-        "link": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/building-the-next-generation-of-multimodal-ai-experiences-with-fal-in-microsoft-/4570032",
-        "summary": "Microsoft and fal partner to expand video generation in Microsoft Foundry, helping developers bring creative ideas into enterprise applications.\nThe post Building the next generation of multimodal AI experiences with fal in Microsoft Foundry appeared first on Microsoft Azure Blog.",
-        "image": null,
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-06T19:08:44.000Z",
-        "isNew": false
       }
     ],
     "gcp": [
       {
+        "title": "December 15, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_15_2026",
+        "summary": "Apigee API hub\nFeature\nSemantic cache and Model Armor metrics on the AI performance dashboard\nAdded semantic cache and Model Armor metrics to the AI performance dashboard in Insights:\nCache hit rate and Semantic cache effectiveness report how often the semantic cache serves a request instead of the model.\nBlocked by Model Armor, Prompt screening, Response screening, and Filters matched report the prompts and model responses that Model Armor allows or blocks, and the Model Armor filters that match.\nRequests served from the semantic cache don't call the model, so the token, model latency, and model error rate metrics on the dashboard don't include them.\nFor more information, see Insights dashboards.\nChange\nAPI insights renamed to Insights, with a consolidated API performance dashboard\nRenamed API insights in API hub to Insights and reorganized its dashboards:\nRemoved the API error analysis and Latency analysis dashboards. Use the Reliability and Performance sections of the API performance dashboard instead. Links to the removed dashboards open the API performance dashboard.\nRemoved the Average response time (ms) per API chart.\nModified the API performance dashboard to exclude Model Context Protocol (MCP) traffic, which the Tool performance dashboard reports. If your APIs receive MCP traffic, the totals on the API performance dashboard are lower than before this change.\nRemoved the MCP tool name filter and the MCP option of the API style filter from the API performance…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-15T08:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "December 14, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_14_2026",
-        "summary": "API Gateway\nFeature\nPost-quantum key exchange for connections to backends\nAPI Gateway is rolling out hybrid post-quantum key exchange\n(X25519MLKEM768) on TLS 1.3 connections from gateways to backend\nservices. It protects backend traffic against \"store now, decrypt later\"\nattacks, in which an attacker records encrypted traffic now and decrypts it\nlater with a quantum computer.\nNew gateways offer post-quantum key exchange first, followed by existing\ngateways in phases. Backends that don't support post-quantum key exchange\ncontinue to use a classical key exchange. No configuration is required.\nIf a backend, or a device in front of it, can't handle the larger TLS\nhandshake, see\nAPI request to a backend fails with a TLS error.\nFeature\nTLS version and key exchange group in request logs\nAPI Gateway request logs include the TLS version and the key exchange group of\nthe connection to your backend, in the\njsonPayload.backendRequest.tlsVersion and\njsonPayload.backendRequest.tlsGroup fields. You can use these\nfields to see which TLS version and key exchange group your backend negotiates.\nFor more information, see\nRequest logs.\nAccess Context Manager\nFeature\nExtended session length for Workforce Identity Federation is\ngenerally available\n(GA) for supported Google Cloud applications. You can configure sessions that\nlast up to 90 days by using application scopes. For more information, see\nSupported applications.\nAlloyDB for PostgreSQL\nFeature\nIncremental refresh for Hierarchical Navigable…",
+        "summary": "API Gateway\nFeature\nPost-quantum key exchange for connections to backends\nAPI Gateway is rolling out hybrid post-quantum key exchange\n(X25519MLKEM768) on TLS 1.3 connections from gateways to backend\nservices. It protects backend traffic against \"store now, decrypt later\"\nattacks, in which an attacker records encrypted traffic now and decrypts it\nlater with a quantum computer.\nNew gateways offer post-quantum key exchange first, followed by existing\ngateways in phases. Backends that don't support post-quantum key exchange\ncontinue to use a classical key exchange. No configuration is required.\nIf a backend, or a device in front of it, can't handle the larger TLS\nhandshake, see\nAPI request to a backend fails with a TLS error.\nFeature\nTLS version and key exchange group in request logs\nAPI Gateway request logs include the TLS version and the key exchange group of\nthe connection to your backend, in the\njsonPayload.backendRequest.tlsVersion and\njsonPayload.backendRequest.tlsGroup fields. You can use these\nfields to see which TLS version and key exchange group your backend negotiates.\nFor more information, see\nRequest logs.\nAccess Context Manager\nFeature\nExtended session length for Workforce Identity Federation is\ngenerally available\n(GA) for supported Google Cloud applications. You can configure sessions that\nlast up to 90 days by using application scopes. For more information, see\nSupported applications.\nAgent Platform Workbench\nChange\n20261213.00_p0 Release\nChange\nInstalled latest…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-14T08:00:00.000Z",
@@ -190,11 +199,20 @@
       {
         "title": "December 13, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
-        "summary": "Google SecOps\nFeature\nSelf-service migration of custom SOAR API calls to the Chronicle API\nGoogle SecOps now provides enhanced capabilities to perform self-service migration of custom API calls in SOAR custom integrations. Migrating these calls lets your custom code continue operating securely after the legacy SOAR API is decommissioned on March 31, 2027, with granular IAM control over API access.\nFor more information, see Migrate custom API calls to the Chronicle API.",
+        "summary": "Agent Platform Workbench\nChange\n20261213-2230-rc0 Release\nChange\n20261213-2230-rc0 Release\nChange\nInstalled latest packages from upstream dependencies.\nChange\nInstalled latest packages from upstream dependencies.\nChange\nThe base Python kernel now includes bigquery-magics, which provides the %%bigquery notebook cell magic.\nFixed\nFixed the scheduler-jupyter-plugin server extension failing to load when aiohttp 3.10 or later is installed, which caused the Scheduled Jobs page to stay on Loading and the extension's routes to return 404.\nFixed\nFixed the scheduler-jupyter-plugin server extension failing to load when aiohttp 3.10 or later is installed, which caused the Scheduled Jobs page to stay on Loading and the extension's routes to return 404.\nFixed\nFixed the gcs-jupyter-plugin so that notebooks created from the Launcher are created in your local file system when JupyterLab loads without the page in focus, such as in a background tab. Previously, clicking a Notebook tile at the home folder could show a Cloud Storage file system context message and create no notebook.\nFixed\nFixed the gcs-jupyter-plugin so that notebooks created from the Launcher are created in your local file system when JupyterLab loads without the page in focus, such as in a background tab. Previously, clicking a Notebook tile at the home folder could show a Cloud Storage file system context message and create no notebook.\nChange\n20261213-2130-rc0 Release\nChange\nInstalled latest packages from upstream…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-13T08:00:00.000Z",
         "isNew": false
+      },
+      {
+        "title": "December 12, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_12_2026",
+        "summary": "Security Command Center\nChange\nSecurity Command Center enforces an update throttle limit of 1 update every 15 seconds per\nfinding ID to maintain system stability. Requests from finding producers that\nexceed this threshold are throttled. For more information, see\nFinding update throttle\nand Quotas and limits.",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-12T08:00:00.000Z",
+        "isNew": true
       },
       {
         "title": "December 11, 2026",
@@ -231,27 +249,18 @@
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-08T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "December 07, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_07_2026",
-        "summary": "Agent Registry\nFeature\nCustomer-managed encryption keys (CMEK) for standalone skills in Agent Registry\nare\ngenerally available (GA).\nYou can protect skill payloads at rest in the us and eu locations with a\nCloud KMS key that you manage, and enforce CMEK protection by using\nOrganization Policy constraints.\nFor more information, see\nConfigure CMEK for skills and\nCustomer-managed encryption keys (CMEK).\nAnthos Config Management\nFeature\nThe nomos status command now supports a --poll-until flag. This flag polls until RootSync and RepoSync objects reach a target state. Set --poll-until=synced to wait until they report SYNCED with no errors, or --poll-until=current to also wait until all reported managed resources reach Current status. For more information, see Check Config Sync status.\nChange\nUpgraded bundled Kustomize version from v5.4.2 to v5.8.2 to pick up vulnerability fixes. To understand the changes in each release, review the changelogs.\nChange\nAddressed multiple Common Vulnerabilities and Exposures (CVEs) by updating dependencies.\nApigee X\nFeature\nExpanded Model Context Protocol (MCP) tool capacity\nThis change applies to Apigee X in all supported regions (not Apigee\nhybrid).\nMCP tool capacity per organization in Apigee X is now bounded by size\nrather than the previous fixed 1,000-tool limit. Three size limits bound this\ncapacity: OpenAPI specification file size, MCP proxy bundle size, and\ntools/list response size per hostname. Actual capacity varies with\nOpenAPI…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-07T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 06, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_06_2026",
-        "summary": "Google SecOps\nFeature\nLog Types and Parsers in Content Hub\nThis feature is in public preview. You can now browse, search, and inspect supported log types and parsers\n(default, custom, and parser extensions) from the Log Types and Parsers page\nin Content Hub. Filter log types by parser availability and ingestion\nstatus, inspect parsing logic (Grok, JSON, or regular expressions), create\ncustom parsers, or open parser management directly from the catalog.\nFor more information, see\nWhat can I do on the Log Types and Parsers page?\nFixed\nDefault Access Settings \"Select All\" environment selection\nPreviously, selecting Select All for Environments in Default Access\nSettings (Settings > Access Management > Group Mapping) saved a\nplaceholder instead of expanding to the tenant's current environments. Selecting\nSelect All now expands to the administrator's current allowed environments\nwhen saved.\nAdministrators who previously saved Default Access Settings with Select All\n(Current Environments) should open Default Access Settings and click Save\nagain after this release for the fix to take effect. Saving captures a snapshot\nof the administrator's current allowed environments.\nFor more information about configuring Default Access Settings, see\nMap users with third-party identity\nand Map users with Cloud Identity.\nThis fix rolls out in two stages: first-stage regions\nreceive the update on Sunday, December 6, 2026, and second-stage regions receive the update on Sunday, \nDecember 13, 2026.…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-06T08:00:00.000Z",
-        "isNew": false
       }
     ],
     "kubernetes": [
+      {
+        "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+        "link": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+        "summary": "What Happened\nOn December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both.\nThe only authorized avenues for reporting a vulnerability in Kubernetes are via email to the Security Response Committee or through HackerOne. The only authorized avenue for reporting a vulnerability in etcd is via the Security Vulnerability Reporting form on GitHub. The Security Response Committee is the only CVE Numbering Authority (CNA) for both projects.\nThe Problem\nThe fundamental problem with Sorona’s program is lack of consent. To help someone, they have to want your help and participate with you in whatever you are doing. “Helping” someone without their consent is not helpful; it’s causing a problem.\nProject maintainers were not contacted by sorona.xyz prior to inclusion in their program. Furthermore, their terms include provisions that are not standard in the process of a security disclosure:\n“For each Live Submission, you grant Sorona and its partners a worldwide, irrevocable, perpetual, non-exclusive, transferable, sublicensable, royalty-free license to use, reproduce, modify, create derivative works of, display, disclose, distribute, sublicense, and sell the Submission and any derivatives, for any purpose and without attribution or further compensation beyond any bounty actually paid.…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-15T00:00:00.000Z",
+        "isNew": true
+      },
       {
         "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
         "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
@@ -313,15 +322,6 @@
         "image": "https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/kueue-admission-architecture.png",
         "source": "Kubernetes Blog",
         "published": "2026-10-14T18:35:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "The Shift to cgroup v2 in Kubernetes: What You Need to Know",
-        "link": "https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/",
-        "summary": "In Linux, cgroups (control groups) are a kernel feature used for managing system resources.\nKubernetes uses cgroups to allocate resources like CPU and memory to containers,\nensuring that applications run smoothly without interfering with each other.\nWith the release of Kubernetes v1.31, support for v1 cgroup management moved into\nmaintenance mode.\nSupport for v2 cgroup management has been stable since Kubernetes v1.25.\nCompared with cgroup v1, cgroup v2 provides a single unified hierarchy,\na more consistent interface, and a stronger foundation for resource isolation\nand modern resource-management features.\nDeprecation of cgroup v1\nKubernetes has deprecated cgroup v1.\nStarting with Kubernetes v1.35, failCgroupV1 defaults to true, so the kubelet does not start\non a cgroup v1 node by default. Administrators can temporarily set failCgroupV1: false in the\nkubelet configuration file, but removal will\nfollow the Kubernetes deprecation policy.\nFurther removal work is tracked in KEP-5573: Remove cgroup v1 support.\nIf you are still on a release older than v1.35, migrate every Linux node to\ncgroup v2 before upgrading, or plan to set the temporary failCgroupV1: false\noverride. If you are already on v1.35 or later, confirm that every Linux node\nruns cgroup v2 (or that you intentionally keep the override). Under the default\nconfiguration, a remaining cgroup v1 node fails during kubelet startup.\nFor kubeadm-managed clusters, Kubernetes v1.35 also makes this an earlier, stricter check. The…",
-        "image": null,
-        "source": "Kubernetes Blog",
-        "published": "2026-10-06T18:00:00.000Z",
         "isNew": false
       }
     ],
@@ -401,6 +401,15 @@
     ],
     "python": [
       {
+        "title": "Python 3.16.0 alpha 3 is now available",
+        "link": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
+        "summary": "Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None.",
+        "image": null,
+        "source": "Python Insider",
+        "published": "2026-12-15T00:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Stable ABI for Free-Threaded Builds",
         "link": "https://blog.python.org/2026/12/abi3t/",
         "summary": "",
@@ -461,15 +470,6 @@
         "image": null,
         "source": "Python Software Foundation News",
         "published": "2026-11-18T17:46:23.020Z",
-        "isNew": false
-      },
-      {
-        "title": "XTM Transifex sponsors Python’s documentation translations",
-        "link": "https://blog.python.org/2026/11/transifex-sponsors-python-docs/",
-        "summary": "XTM Transifex is supporting Python’s documentation translation teams with a year of free access to its Growth plan.",
-        "image": null,
-        "source": "Python Insider",
-        "published": "2026-11-16T00:00:00.000Z",
         "isNew": false
       }
     ],
