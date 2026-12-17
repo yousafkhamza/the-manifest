@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T17:14:05.539Z",
+  "generatedAt": "2026-12-17T21:12:25.895Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -105,6 +105,15 @@
     ],
     "azure": [
       {
+        "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+        "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+        "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.\nThe post Sovereignty you can verify: How Microsoft and Intel® build trust into every layer appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/microsoft-intel-sovereignty-continuum-video-1024x576.webp",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-16T21:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "The path from AI spend to AI value runs through your infrastructure",
         "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
         "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.\nThe post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog.",
@@ -166,22 +175,22 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:20:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Continuous improvement comes to Microsoft Foundry",
-        "link": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
-        "summary": "Discover how continuous improvement in Microsoft Foundry helps organizations evaluate, optimize, and improve agents over time while keeping teams in control.\nThe post Continuous improvement comes to Microsoft Foundry appeared first on Microsoft Azure Blog.",
-        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp",
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-17T18:15:00.000Z",
-        "isNew": false
       }
     ],
     "gcp": [
       {
+        "title": "December 17, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_17_2026",
+        "summary": "AlloyDB for PostgreSQL\nFeature\nAlloyDB for PostgreSQL supports the Z4D machine series, which uses AMD EPYC\nTurin processors with DDR5 memory and locally attached Titanium SSD. The Z4D\nmachine series offers the z4d-highmem-16-standardlssd machine type with\n16 vCPUs, 126 GB of RAM, and 3,500 GiB of local Titanium SSD\ncache. Use this machine type for storage-intensive workloads, analytical\nworkloads, workloads with large working datasets, and I/O-intensive\ntransactional workloads with working datasets that exceed RAM. The Z4D machine\nseries is available in us-central1, us-east4, and us-east5.\nThis feature is generally available\n(GA).\nFor more information, see\nChoose an AlloyDB machine type.\nApigee Edge for Private Cloud\nAnnouncement\nReleased Apigee Edge for Private Cloud 4.54.00.02.\nFor pre-update readiness checks, the list of updated RPM packages, and the patch\nupdate procedure, see\nInstall 4.54.00.x patch updates.\nFeature\nAdded deployment-to-specification linkage in the Apigee API Hub for Private\nCloud connector (edge-uapim and edge-uapim-connector).\nDeployment-to-specification linkage is generally available in 4.54.00.02.\nSecurity\nFixed multiple security vulnerabilities in Apigee Edge for Private Cloud,\nincluding security hardening across Edge runtime, management, analytics,\nMonetization, New Edge UI, OpenLDAP (including the integrated OIDC identity\nbroker), Apigee mTLS, Nginx, apigee-sosreport, and platform provisioning,\nvalidation, and bootstrap utilities.\nFixed\nResolved…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-17T08:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "December 16, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_16_2026",
-        "summary": "AlloyDB for PostgreSQL\nFeature\nDatabase server compatibility with PostgreSQL version 19 is available in\nPreview. You can\ncreate AlloyDB clusters\nwith PostgreSQL 19 compatibility by using the Google Cloud CLI\n(gcloud beta alloydb) or the AlloyDB API (v1beta). PostgreSQL 19 isn't\navailable in the Google Cloud console during Preview.\nAnti Money Laundering AI\nAnnouncement\nNew minor engine version released for the retail line of business within the v004.009 version line (aml-retail.default.v004.009.202611-000). This version extends support for the major engine version and includes no significant changes compared to the previous minor version.\nApigee hybrid\nAnnouncement\nv1.16.17\nOn December 16, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.16.17.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.16.17.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nChange\nThe runtime continues to use ApigeeValkey (ApigeeRedis remains installed)\nApigee hybrid v1.16.17 makes no further change to the\nValkey migration\nintroduced in v1.16.14. As in v1.16.14, the runtime uses the ApigeeValkey…",
+        "summary": "AlloyDB for PostgreSQL\nFeature\nDatabase server compatibility with PostgreSQL version 19 is available in\nPreview. You can\ncreate AlloyDB clusters\nwith PostgreSQL 19 compatibility by using the Google Cloud CLI\n(gcloud beta alloydb) or the AlloyDB API (v1beta). PostgreSQL 19 isn't\navailable in the Google Cloud console during Preview.\nAnti Money Laundering AI\nAnnouncement\nNew minor engine version released for the retail line of business within the v004.009 version line (aml-retail.default.v004.009.202611-000). This version extends support for the major engine version and includes no significant changes compared to the previous minor version.\nApigee Edge for Public Cloud\nAnnouncement\nOn December 14, 2026, Apigee began releasing single sign-on (SSO) updates for\nApigee Edge for Public Cloud.\nSecurity\nFixed security issues in single sign-on (SSO) for Apigee Edge for Public Cloud.\nYou don't need to take any action, and SSO functionality is unchanged.\nApigee hybrid\nAnnouncement\nv1.16.17\nOn December 16, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.16.17.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.16.17.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-16T08:00:00.000Z",
@@ -239,15 +248,6 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-10T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 09, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
-        "summary": "Apigee hybrid\nAnnouncement\nv1.16.16\nOn December 9, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.16.16.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.16.16.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nChange\nThe runtime continues to use ApigeeValkey (ApigeeRedis remains installed)\nApigee hybrid v1.16.16 makes no further change to the\nValkey migration\nintroduced in v1.16.14. As in v1.16.14, the runtime uses the ApigeeValkey\nresource as its key-value store with\nao.args.valkeyBackend\nset to true by default, and the ApigeeRedis resource and apigee-redis\nchart remain installed and aren't removed in v1.16.16. Keep the apigee-redis\nchart installed and continue to upgrade it with the other charts, because a\nrollback needs it.\nIf you upgrade directly from v1.16.13 (or v1.15.10 or a later 1.15 version) to\nv1.16.16, follow the Valkey cutover steps described for v1.16.14 in\nPrepare to move the runtime to Valkey:\nMake sure that your cluster runs v1.16.13 or a later 1.16 version, or\nv1.15.10 or a later 1.15 version. If it doesn't, the apigee-operator chart\nstops the…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-09T08:00:00.000Z",
         "isNew": false
       }
     ],
@@ -623,6 +623,33 @@
     ],
     "javascript": [
       {
+        "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
+        "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-17T17:29:37.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Node.js 26.15.1 (LTS)",
+        "link": "https://nodejs.org/en/blog/release/v26.15.1",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-17T15:18:49.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+        "link": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-17T00:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
         "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
         "summary": "",
@@ -665,33 +692,6 @@
         "image": null,
         "source": "Node.js Blog",
         "published": "2026-12-09T00:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 24.23.0 (LTS)",
-        "link": "https://nodejs.org/en/blog/release/v24.23.0",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-30T23:08:34.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 26.14.0 (LTS)",
-        "link": "https://nodejs.org/en/blog/release/v26.14.0",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-30T23:08:18.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 27.0.0-alpha.0.2.0 (Alpha)",
-        "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-26T10:30:16.000Z",
         "isNew": false
       }
     ]
