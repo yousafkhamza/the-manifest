@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T11:40:08.374Z",
+  "generatedAt": "2026-12-17T17:14:05.539Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "label": "Node.js",
-      "version": "v26.15.0"
+      "version": "v26.15.1"
     }
   ],
   "topics": {
@@ -549,6 +549,15 @@
     ],
     "rust": [
       {
+        "title": "Announcing rustup 1.29.4",
+        "link": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+        "summary": "The rustup team has published a new point release of rustup, 1.29.4.\nRustup is the recommended tool to install Rust, a\nprogramming language that empowers everyone to build reliable and efficient\nsoftware.\n\nWhat's new in rustup 1.29.4\nThis is a small release which brings the following changes:\nrustls and OpenSSL are updated to make rustup use post-quantum cryptography\nkey exchange algorithms whenever possible.\nSee also Rust, Post-Quantum Cryptography, and You.\nrustup-init's auto-installation of MSVC on Windows now defaults to Visual\nStudio 2026 and supports ARM64 hosts.\n\nHow to update\nIf you have a previous version of rustup installed, getting the new one is as easy as stopping\nany programs which may be using rustup (e.g. closing your IDE) and running:\n$ rustup self update\nRustup will also automatically update itself at the end of a normal toolchain update:\n$ rustup update\nFor this particular release, if you have encountered any issues during\nself-update, you may try to update rustup manually by following the steps below:\nDownload the corresponding rustup-init binary for\nyour platform.\nMake double sure that no other rustup processes are running.\nReplace your existing rustup binary with the downloaded rustup-init\nrenamed to rustup.\n\nAs a reminder, this binary is often located at $HOME/.cargo/bin/rustup, or\n$CARGO_HOME/bin/rustup if you have overridden the $CARGO_HOME environment\nvariable.\nIf you don't have it already, you can get rustup from the appropriate page on our…",
+        "image": null,
+        "source": "Rust Blog",
+        "published": "2026-12-17T00:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "Announcing Rust 1.100.1",
         "link": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
         "summary": "The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering everyone to build reliable and efficient software.\nIf you have a previous version of Rust installed via rustup, getting Rust 1.100.1 is as easy as:\n$ rustup update stable\nIf you don't have it already, you can get rustup from the appropriate page on our website.\nIf you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel (rustup default beta) or the nightly channel (rustup default nightly). Please report any bugs you might come across!\n\nWhat's in 1.100.1\nRust 1.100.1 fixes a regression where some types were not inferred as having Iterator impls.\nWe reverted a change to the unstable const version of Iterator in Rust 1.100.0,\nwhich cannot actually be used by stable code, but accidentally prevented some types\nwith valid Iterator impls from being seen as actually implementing Iterator.\n\nContributors to 1.100.1\nMany people came together to create Rust 1.100.1. We couldn't have done it without all of you. Thanks!",
@@ -609,15 +618,6 @@
         "image": null,
         "source": "Rust Blog",
         "published": "2026-10-20T00:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Announcing Rust 1.99.1",
-        "link": "https://blog.rust-lang.org/2026/10/15/Rust-1.99.1/",
-        "summary": "The Rust team has published a new point release of Rust, 1.99.1. Rust is a programming language that is empowering everyone to build reliable and efficient software.\nIf you have a previous version of Rust installed via rustup, getting Rust 1.99.1 is as easy as:\nrustup update stable\nIf you don't have it already, you can get rustup from the appropriate page on our website.\n\nWhat's in 1.99.1\nRust 1.99.1 fixes the following regressions from prior releases:\nMissing symbol wcslen: Some Rust targets were getting link errors for missing wcslen, and that function is now present in Rust's compiler-builtins library as a fallback.\nThe LLVM loop-idiom-wcslen pass may introduce calls to wcslen as an optimization, and some Rust targets did not have that function readily available in libc or elsewhere. The UEFI targets in particular were broken for any project using std, as some of these calls were introduced in the precompiled standard library, but the issue was also reproducible for similar user code patterns.\nMiscompilation of FFI bool return values on x86_64: Rust functions returning bool through FFI could leave bits 1-7 of the return register unspecified, causing callers to observe raw values other than 0 or 1. This return type is now marked for zero-extension again, as required by the ABI.\nrust-lld failed to load libLLVM on macOS: This linker could fail to run if the compiler was invoked without the rustup proxy, as there was no direct setting for the appropriate library search path.…",
-        "image": null,
-        "source": "Rust Blog",
-        "published": "2026-10-15T00:00:00.000Z",
         "isNew": false
       }
     ],
