@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T21:12:25.895Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T11:17:32.770Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -105,15 +105,6 @@
     ],
     "azure": [
       {
-        "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
-        "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
-        "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.\nThe post Sovereignty you can verify: How Microsoft and Intel® build trust into every layer appeared first on Microsoft Azure Blog.",
-        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/microsoft-intel-sovereignty-continuum-video-1024x576.webp",
-        "source": "Microsoft Azure Blog",
-        "published": "2026-12-16T21:00:00.000Z",
-        "isNew": false
-      },
-      {
         "title": "The path from AI spend to AI value runs through your infrastructure",
         "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
         "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.\nThe post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog.",
@@ -175,13 +166,22 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:20:00.000Z",
         "isNew": false
+      },
+      {
+        "title": "Continuous improvement comes to Microsoft Foundry",
+        "link": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
+        "summary": "Discover how continuous improvement in Microsoft Foundry helps organizations evaluate, optimize, and improve agents over time while keeping teams in control.\nThe post Continuous improvement comes to Microsoft Foundry appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-11-17T18:15:00.000Z",
+        "isNew": true
       }
     ],
     "gcp": [
       {
         "title": "December 17, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_17_2026",
-        "summary": "AlloyDB for PostgreSQL\nFeature\nAlloyDB for PostgreSQL supports the Z4D machine series, which uses AMD EPYC\nTurin processors with DDR5 memory and locally attached Titanium SSD. The Z4D\nmachine series offers the z4d-highmem-16-standardlssd machine type with\n16 vCPUs, 126 GB of RAM, and 3,500 GiB of local Titanium SSD\ncache. Use this machine type for storage-intensive workloads, analytical\nworkloads, workloads with large working datasets, and I/O-intensive\ntransactional workloads with working datasets that exceed RAM. The Z4D machine\nseries is available in us-central1, us-east4, and us-east5.\nThis feature is generally available\n(GA).\nFor more information, see\nChoose an AlloyDB machine type.\nApigee Edge for Private Cloud\nAnnouncement\nReleased Apigee Edge for Private Cloud 4.54.00.02.\nFor pre-update readiness checks, the list of updated RPM packages, and the patch\nupdate procedure, see\nInstall 4.54.00.x patch updates.\nFeature\nAdded deployment-to-specification linkage in the Apigee API Hub for Private\nCloud connector (edge-uapim and edge-uapim-connector).\nDeployment-to-specification linkage is generally available in 4.54.00.02.\nSecurity\nFixed multiple security vulnerabilities in Apigee Edge for Private Cloud,\nincluding security hardening across Edge runtime, management, analytics,\nMonetization, New Edge UI, OpenLDAP (including the integrated OIDC identity\nbroker), Apigee mTLS, Nginx, apigee-sosreport, and platform provisioning,\nvalidation, and bootstrap utilities.\nFixed\nResolved…",
+        "summary": "Agent Assist\nFeature\nAgent Assist offers sentiment analysis version 4 in General Availability (GA). Sentiment analysis v4 uses Gemini 3.5 Flash Lite to provide multimodal audio and text sentiment analysis on live customer conversations with low latency and improved accuracy.\nAlloyDB for PostgreSQL\nFeature\nAlloyDB for PostgreSQL supports the Z4D machine series, which uses AMD EPYC\nTurin processors with DDR5 memory and locally attached Titanium SSD. The Z4D\nmachine series offers the z4d-highmem-16-standardlssd machine type with\n16 vCPUs, 126 GB of RAM, and 3,500 GiB of local Titanium SSD\ncache. Use this machine type for storage-intensive workloads, analytical\nworkloads, workloads with large working datasets, and I/O-intensive\ntransactional workloads with working datasets that exceed RAM. The Z4D machine\nseries is available in us-central1, us-east4, and us-east5.\nThis feature is generally available\n(GA).\nFor more information, see\nChoose an AlloyDB machine type.\nApigee Edge for Private Cloud\nAnnouncement\nReleased Apigee Edge for Private Cloud 4.54.00.02.\nFor pre-update readiness checks, the list of updated RPM packages, and the patch\nupdate procedure, see\nInstall 4.54.00.x patch updates.\nFeature\nAdded deployment-to-specification linkage in the Apigee API Hub for Private\nCloud connector (edge-uapim and edge-uapim-connector).\nDeployment-to-specification linkage is generally available in 4.54.00.02.\nSecurity\nFixed multiple security vulnerabilities in Apigee Edge for Private Cloud,…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-17T08:00:00.000Z",
@@ -253,6 +253,15 @@
     ],
     "kubernetes": [
       {
+        "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+        "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+        "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler\nto treat a group of Pods as one unit:\nplace all of it or none of it, keep it close together on the network,\nand preempt it as a whole rather than Pod by Pod.\nSince Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort has been building\nthese capabilities into kube-scheduler, one release at a time.\nIn Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta.\nThey join gang scheduling and workload-aware preemption, which got there in v1.37,\nso for the first time the entire WAS core is in Beta.\nWorkload controllers get a common language for these features, too:\nthe building blocks they embed in their own APIs graduate alongside the core,\nso gang scheduling or a topology constraint looks the same on a Job, a Deployment,\nor any other workload whose controller adopts them.\nThe Job integration built on them is Beta, and the Deployment integration debuts in Alpha.\nThis release is less about new concepts and more about making the existing ones dependable.\nkube-apiserver and kube-scheduler now enforce the same consistency rules at every level of a workload,\nscheduling failures are reported on the objects you would check first,\npreemption prefers cheaper victims,\nand topology-aware scheduling stays fast in large clusters because it no longer evaluates every possible placement.\nWorkload-aware scheduling in v1.38 at a glance\n\n\n\nArea\nKEP\nStage in v1.38\nFeature gate…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-17T18:30:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Kubernetes v1.38: The Lotus of the Heart",
         "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
         "summary": "Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi\nChoubey\nSimilar to previous releases, the release of Kubernetes v1.38 introduces new\nStable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the\nstrength of our development cycle and the vibrant support from our community.\nThis release consists of 69 enhancements. Of those enhancements, 12 have graduated to Stable, 28\nhave graduated to Beta, and 29 are entering Alpha.\nRelease theme and logo\n2026 dawned under the clear spring skies of ハル (Haru) (v1.36) and wound its way up the Himalayan trails of Garhwal (v1.37). Now, as the year comes to a close, we come down from the peaks to still water, where the Hridaya Kamalam, the Lotus of the Heart, blooms.\nInspired by the South Indian tradition of Kolam1, the geometric art drawn at the doorsteps of homes, the Lotus of the Heart reimagines the Kubernetes logo we all know and love. The Hridaya Kamalam kolam is drawn in a single unbroken line that loops around every dot and closes back where it began, much like our community, which carries each release straight into the next without ever breaking the streak.\nKubernetes v1.38 also arrives on the first day of Margazhi (மார்கழி), the winter month of the Tamil calendar2. For the next thirty days, people across South India will wake before dawn to draw their biggest, most elaborate kolams of the year, with each house greeting the sunrise with a pattern at its…",
@@ -313,15 +322,6 @@
         "image": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/ai_conf_kubecon.jpg",
         "source": "Kubernetes Blog",
         "published": "2026-10-29T05:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Announcing the Workload Conformance Working Group",
-        "link": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/",
-        "summary": "We are excited to announce that the Kubernetes community now has a Workload Conformance Working Group.\nThe working group is writing a shared standard for how workloads behave at runtime on Kubernetes.\nTo get it right, we need input from the people who build those workloads and from the people who run the clusters they're deployed on.\nWhy workloads need a shared standard\nCertified Kubernetes tests the cluster, and Kubernetes AI Conformance tests whether a cluster can run AI and ML workloads.\nNothing comparable exists for the workloads themselves, so cluster operators still check each application by hand before routine maintenance or a Kubernetes upgrade.\nThe problems they find are familiar. A routine node drain is often how you discover that an application can't tolerate disruption.\nAn upgrade can break an application that still depends on a removed API version.\nOthers show up in day-to-day operation: workloads that ask for privileges they don't need, or reserve resources they never use.\nKubernetes already documents much of this, including security and handling disruptions.\nEven so, every cluster operator ends up repeating the same assessment, and application maintainers get the same questions from each environment they support.\nA common specification with repeatable tests would give both groups the same baseline to start from.\nWhat the working group will deliver\nThe charter sets out three deliverables:\nA specification of workload behavior for each Kubernetes minor version.\nA…",
-        "image": null,
-        "source": "Kubernetes Blog",
-        "published": "2026-10-27T04:30:00.000Z",
         "isNew": false
       }
     ],
@@ -475,6 +475,15 @@
     ],
     "go": [
       {
+        "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+        "link": "https://go.dev/blog/go-256ecc-pqc",
+        "summary": "The Go Blog\nGo, 256-bit ECC, and Post-Quantum Cryptography\nOn December 2, 2026, the U.S. National Security Agency issued an advisory\nurging an immediate transition to post-quantum cryptography following recent\ncryptographic discoveries disclosed by frontier AI companies.\nThe Go project has been working on enabling the transition to post-quantum\ncryptography for years, and we are in a good position to protect Go users. We\nrecommend that developers update to Go 1.27.5 and Go 1.26.12 released on\nDecember 8, 2026. We encourage Go users to remain ready to update Go programs to\nthe latest toolchains as they are released over the coming months.\nThe Go Checksum Database\nThe security of the Go software supply chain rests on the Go Checksum\nDatabase. Its transparency log now carries both a legacy Ed25519 signature\nand a new ML-DSA-44 signature.\nFrom Go 1.26.12, Go 1.27.5, and Go 1.28 onwards, cmd/go verifies both\nsignatures on the transparency log when downloading Go modules.\nWe strongly recommend upgrading your local toolchain and CI systems which\nmay fetch go.sum lines for new or updated dependencies, or\ntoolchain updates.\nWhile older toolchains will continue to work, they should not be considered\nsecure indefinitely or against every attacker.\nConfidentiality in TLS\ncrypto/tls has supported and preferred the post-quantum hybrid\nX25519MLKEM768 since Go 1.24. TLS connections with other modern peers, for\nexample browsers, are safe against passive attackers and\nharvest-now-decrypt-later…",
+        "image": null,
+        "source": "The Go Blog",
+        "published": "2026-12-17T00:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Go Contributions in the LLM Era",
         "link": "https://go.dev/blog/llm-era",
         "summary": "The Go Blog\nGo Contributions in the LLM Era\nSometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these systems have continued to improve significantly. Today, large language models (LLMs) with reasoning capabilities and sophisticated agentic harnesses analyze, debug, and generate code at the level of experts in the field. LLMs have become a powerful tool in the hands of responsible and experienced developers.\n(In the following we’ll keep using the acronym LLM liberally to mean LLM-based generative AI systems and agents.)\nBut LLMs can also be a source of tremendous toil. An LLM’s output is limited only by the imagination of its users and the cost of tokens. Open source projects everywhere are facing a growing imbalance between contributors and maintainers, with vast amounts of LLM-generated contributions significantly increasing the workload for maintainers who are tasked with ensuring consistency of architecture and vision, and who are responsible for maintaining the code into the future.\nThe Go project is no exception. Total CLs (Change Lists, Go’s equivalent of pull requests) to the project have more than doubled over the past three months relative to the same time last year, and the rate is accelerating. “Casual” contributions1 have tripled, while their rate of successfully landing has halved to only 30%. LLMs have removed the barrier to entry: now anybody with an interest and an…",
@@ -535,15 +544,6 @@
         "image": null,
         "source": "The Go Blog",
         "published": "2026-10-14T00:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Arch-specific SIMD in Go",
-        "link": "https://go.dev/blog/archsimd",
-        "summary": "The Go Blog\nArch-specific SIMD in Go\nSince Go 1.26, we have supported an experimental amd64 SIMD API. Now in Go 1.27, we support two more architectures: arm64 and wasm.\nThe new APIs can be accessed by setting GOEXPERIMENT=simd when building a program. They are defined in the simd/archsimd package.\narchsimd is the lower-level infrastructure that simd builds on, essentially the intrinsics layer in other languages. For exotic operations that only exist on a specific architecture, users can access them by transitioning from simd to archsimd (via ToArch and <Types>FromArch). For details, please refer to the simd blog post.\nFor readers with prior knowledge of SIMD intrinsics in other languages, you might find that our archsimd API does not directly mirror the underlying hardware instructions:\nWe give our APIs sensible names: e.g., instead of _mm512_slli_epi64, we just call it ShiftAllLeft.\nWe leave some architecture details to compiler optimizations rather than exposing them in the API: e.g., instead of _mm512_maskz_add_ps(m, x, y), we optimize x.Add(y).Masked(m) into the same instruction.\nThese design decisions make our APIs smaller and more accessible, and they also happily make the simd implementation much easier.\nFor readers without prior knowledge of SIMD intrinsics, we hope our low-level API is a natural and pleasant journey for you.\nPlease share your feedback and comments. Anything about usability, performance, etc., is appreciated. The parent issue for this project is…",
-        "image": null,
-        "source": "The Go Blog",
-        "published": "2026-10-02T00:00:00.000Z",
         "isNew": false
       }
     ],
