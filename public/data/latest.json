@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T10:45:47.854Z",
+  "generatedAt": "2026-12-19T15:55:43.468Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -111,7 +111,7 @@
         "image": null,
         "source": "Microsoft Azure Blog",
         "published": "2026-12-18T17:00:25.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
@@ -181,7 +181,7 @@
       {
         "title": "December 18, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_18_2026",
-        "summary": "AI Hypercomputer\nFeature\nPreview: Before you create Flex-start virtual machine (VM) instances, you\ncan view real-time resource availability and estimated wait durations across\nsupported GPU machine types and locations. This information helps you choose a\nmachine configuration and location with shorter wait times. For more\ninformation, see\nFlex-start provisioning model.\nAgent Assist\nFeature\nAgent Assist offers live chat translation in GA, which provides bi-directional translation between agents and customers in real time for chat conversations. Add Live chat translation to public docs and languages table\nAdd Live chat translation to public docs and languages table.\nAdd \"Live chat translation\" to the public Agent Assist _book.yaml.\nAdd a \"Live chat translation\" column to the supported languages table in languages.md.\nRemove the private preview live-translation.md page and its entry in priv/_book.yaml.\nAdd the new public page and image.\nApply the redirect from priv.\nMove the quota table.\nRemove status: limited from the \"Live translation\" section.\nApigee X\nFeature\nOpenAPI 3.1 validation for API proxy and shared flow uploads\nApigee validates OpenAPI 3.1 specifications when you upload an API proxy or\nshared flow bundle. OpenAPI 3.0 and Swagger 2.0 upload validation doesn't\nchange. OpenAPI 3.1 upload validation isn't available for organizations in\nnorthamerica-northeast1 (Montréal).\nDefault blocking behavior: OpenAPI 3.1 validation findings (both ERROR\nand WARNING severities)…",
+        "summary": "AI Hypercomputer\nFeature\nPreview: Before you create Flex-start virtual machine (VM) instances, you\ncan view real-time resource availability and estimated wait durations across\nsupported GPU machine types and locations. This information helps you choose a\nmachine configuration and location with shorter wait times. For more\ninformation, see\nFlex-start provisioning model.\nAgent Assist\nFeature\nAgent Assist offers live chat translation in GA, which provides bi-directional translation between agents and customers in real time for chat conversations. Add Live chat translation to public docs and languages table\nAdd Live chat translation to public docs and languages table.\nAdd \"Live chat translation\" to the public Agent Assist _book.yaml.\nAdd a \"Live chat translation\" column to the supported languages table in languages.md.\nRemove the private preview live-translation.md page and its entry in priv/_book.yaml.\nAdd the new public page and image.\nApply the redirect from priv.\nMove the quota table.\nRemove status: limited from the \"Live translation\" section.\nApigee X\nFeature\nDecisionCallout (AI Decision) policy (Preview)\nThe DecisionCallout policy (listed as AI Decision under AI policies in\nthe Apigee UI) is available in\nPreview on Apigee.\nThe policy evaluates up to 100 structured binary (noul), multiple-choice\n(choice), and ordinal-scale (score) questions against request or response\ntext in a single non-blocking call to the Gemini platform Decisions API. It\nwrites calibrated results,…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-18T08:00:00.000Z",
@@ -259,7 +259,7 @@
         "image": null,
         "source": "Kubernetes Blog",
         "published": "2026-12-18T18:30:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
