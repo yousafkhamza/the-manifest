@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T20:16:28.452Z",
+  "generatedAt": "2026-12-21T23:34:02.276Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -105,6 +105,15 @@
     ],
     "azure": [
       {
+        "title": "Strengthening security through modernization",
+        "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+        "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.\nThe post Strengthening security through modernization appeared first on Microsoft Azure Blog.",
+        "image": null,
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-18T17:00:25.000Z",
+        "isNew": false
+      },
+      {
         "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
         "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
         "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design.\nThe post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
@@ -166,22 +175,13 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:35:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
-        "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
-        "summary": "At Microsoft Ignite, we're sharing what's new across every layer of the platform. New capabilities spanning compute, storage, and networking let you run AI at scale with the control of your own infrastructure, without having to build, secure, and operate all of it yourself.\nThe post Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI appeared first on Microsoft Azure Blog.",
-        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Failure-Prediction-Detection-1.jpg",
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-17T18:35:00.000Z",
-        "isNew": false
       }
     ],
     "gcp": [
       {
         "title": "December 21, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_21_2026",
-        "summary": "AlloyDB for PostgreSQL\nFeature\nOptimized AI functions in AlloyDB for PostgreSQL are generally available\n(GA) with the\nfollowing updates:\nOnline (blocking) training is enabled by default\n(google_ml_integration.proxy_models_enable_online_training configuration\nparameter is on). Initial queries block and wait up to\ngoogle_ml_integration.proxy_models_training_wait_timeout (60 seconds by\ndefault) for proxy model training to finish before running locally.\nConfigurable data sampling strategies are available through the\ngoogle_ml_integration.proxy_models_sampling_strategy configuration\nparameter, which supports the auto, random, stratified, and\nuncertainty values.\nFor more information, see\nAccelerate queries using optimized AI functions\nand\nDatabase flags for optimized AI functions.\nBackup and DR\nFeature\nYou can configure custom backup labels on individual backup rules in a backup\nplan to organize, track, and filter backups by schedule or policy. For more\ninformation, see\nBackup labels.\nKnowledge Catalog\nFeature\nYou can use the Palantir Foundry Ontology connector in Knowledge Catalog to\nimport Ontology metadata, including object types, properties, link types,\ninterface types, shared property types, value types, action types, and\nfunctions, into a Knowledge Catalog entry group on a recurring schedule.\nFor more information, see\nImport metadata from Palantir Foundry Ontology\nand About metadata connectors.\nFeature\nMetadata change history in Knowledge Catalog is available in\nPreview. You…",
+        "summary": "AlloyDB for PostgreSQL\nFeature\nOptimized AI functions in AlloyDB for PostgreSQL are generally available\n(GA) with the\nfollowing updates:\nOnline (blocking) training is enabled by default\n(google_ml_integration.proxy_models_enable_online_training configuration\nparameter is on). Initial queries block and wait up to\ngoogle_ml_integration.proxy_models_training_wait_timeout (60 seconds by\ndefault) for proxy model training to finish before running locally.\nConfigurable data sampling strategies are available through the\ngoogle_ml_integration.proxy_models_sampling_strategy configuration\nparameter, which supports the auto, random, stratified, and\nuncertainty values.\nFor more information, see\nAccelerate queries using optimized AI functions\nand\nDatabase flags for optimized AI functions.\nBackup and DR\nFeature\nYou can configure custom backup labels on individual backup rules in a backup\nplan to organize, track, and filter backups by schedule or policy. For more\ninformation, see\nBackup labels.\nGemini Enterprise Agent Platform\nFeature\nAnthropic's Claude Opus 5.6\nClaude Opus 5.6\n(claude-opus-5-6) is available in\nGeneral Availability (GA)\nin Model Garden, including support for\nfast mode\n(\"speed\": \"fast\").\nFeature\nAnthropic's Claude Sonnet 5.6\nClaude Sonnet 5.6\n(claude-sonnet-5-6) is available in Model Garden.\nKnowledge Catalog\nFeature\nYou can use the Palantir Foundry Ontology connector in Knowledge Catalog to\nimport Ontology metadata, including object types, properties, link types,\ninterface…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-21T08:00:00.000Z",
