@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T12:57:46.311Z",
+  "generatedAt": "2026-12-21T20:16:28.452Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -105,15 +105,6 @@
     ],
     "azure": [
       {
-        "title": "Strengthening security through modernization",
-        "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
-        "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.\nThe post Strengthening security through modernization appeared first on Microsoft Azure Blog.",
-        "image": null,
-        "source": "Microsoft Azure Blog",
-        "published": "2026-12-18T17:00:25.000Z",
-        "isNew": false
-      },
-      {
         "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
         "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
         "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design.\nThe post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
@@ -175,9 +166,36 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:35:00.000Z",
         "isNew": false
+      },
+      {
+        "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
+        "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
+        "summary": "At Microsoft Ignite, we're sharing what's new across every layer of the platform. New capabilities spanning compute, storage, and networking let you run AI at scale with the control of your own infrastructure, without having to build, secure, and operate all of it yourself.\nThe post Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Failure-Prediction-Detection-1.jpg",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-11-17T18:35:00.000Z",
+        "isNew": false
       }
     ],
     "gcp": [
+      {
+        "title": "December 21, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_21_2026",
+        "summary": "AlloyDB for PostgreSQL\nFeature\nOptimized AI functions in AlloyDB for PostgreSQL are generally available\n(GA) with the\nfollowing updates:\nOnline (blocking) training is enabled by default\n(google_ml_integration.proxy_models_enable_online_training configuration\nparameter is on). Initial queries block and wait up to\ngoogle_ml_integration.proxy_models_training_wait_timeout (60 seconds by\ndefault) for proxy model training to finish before running locally.\nConfigurable data sampling strategies are available through the\ngoogle_ml_integration.proxy_models_sampling_strategy configuration\nparameter, which supports the auto, random, stratified, and\nuncertainty values.\nFor more information, see\nAccelerate queries using optimized AI functions\nand\nDatabase flags for optimized AI functions.\nBackup and DR\nFeature\nYou can configure custom backup labels on individual backup rules in a backup\nplan to organize, track, and filter backups by schedule or policy. For more\ninformation, see\nBackup labels.\nKnowledge Catalog\nFeature\nYou can use the Palantir Foundry Ontology connector in Knowledge Catalog to\nimport Ontology metadata, including object types, properties, link types,\ninterface types, shared property types, value types, action types, and\nfunctions, into a Knowledge Catalog entry group on a recurring schedule.\nFor more information, see\nImport metadata from Palantir Foundry Ontology\nand About metadata connectors.\nFeature\nMetadata change history in Knowledge Catalog is available in\nPreview. You…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-21T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 19, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_19_2026",
+        "summary": "Dataproc Metastore\nSecurity\nGoogle Cloud addressed\nCVE-2026-85269, an\nunauthenticated remote code execution vulnerability in Dataproc Metastore\nversions 2.3.6 and 3.1.2. Unsafe Kryo deserialization in the\nget_partitions_by_expr Thrift RPC caused the vulnerability.\nGoogle Cloud patched this vulnerability on November 26, 2026, for the managed\nDataproc Metastore service. You don't need to take any action for managed\ninstances. Google Cloud has deprecated and removed the public\ngcr.io/cloud-metastore-public/hive-metastore/* container images. Don't use\nthese images.",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-19T08:00:00.000Z",
+        "isNew": false
+      },
       {
         "title": "December 18, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_18_2026",
@@ -231,27 +249,18 @@
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-13T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "December 12, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_12_2026",
-        "summary": "Security Command Center\nChange\nSecurity Command Center enforces an update throttle limit of 1 update every 15 seconds per\nfinding ID to maintain system stability. Requests from finding producers that\nexceed this threshold are throttled. For more information, see\nFinding update throttle\nand Quotas and limits.",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-12T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 11, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
-        "summary": "Apigee API hub\nFeature\nSpecification generation in API hub (Preview)\nAPI hub now supports specification generation under the Specification boost add-on, letting you automatically generate OpenAPI 3.x specifications from live Apigee X runtime traffic with no proxy or backend code changes. It infers paths, methods, parameters, and JSON schemas into daily snapshots (without storing raw payload data) that you can review, diff, and associate with your API hub catalog to close documentation gaps and prepare existing APIs for MCP and agentic integrations.\nThis feature is in Public Preview for Apigee X environments. For more information, see Specification boost add-on and Manage add-ons.\nFeature\nAgent registration with A2A agent cards, and AWS Bedrock AgentCore and Azure AI Foundry agent plugins (Preview)\nAPI hub now catalogs AI agents alongside your APIs and MCP tools. You can register an agent by uploading its A2A agent card, or discover agents automatically from AWS Bedrock AgentCore and Azure AI Foundry. This provides a single catalog of your AI agents across Google Cloud, AWS, and Azure.\nWhat's new\nAgent registration from A2A agent cards: Upload an A2A agent card (A2A protocol v0.3 or v1.0) to a version with the A2A API style, and API hub parses each skill in the card into a searchable skill, with its tags, examples, and input and output modes. You can upload the card from the Google Cloud console, the API hub API, or the API hub MCP server.\nAutomated agent discovery: Two new…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-11T08:00:00.000Z",
-        "isNew": false
       }
     ],
     "kubernetes": [
+      {
+        "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+        "link": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+        "summary": "Kubernetes has always been rather strict when it comes to backwards compatibility.\nYou can read about it in the version skew policy\nor in the deprecation policy.\nOn the one hand, this strong guarantee ensures that our users can always rely on\nkubectl's behavior to be consistent across versions. At the same time, this puts\na lot of pressure on the kubectl maintainers to ensure that this statement remains\ntrue. Unfortunately, sometimes this means not being able to introduce breaking\nchanges, even when they would protect users from unintentional deletions.\nkuberc solves this by letting each user opt into safer behavior, without breaking\nanyone else's scripts. That's why, on behalf of Kubernetes SIG CLI, I'm excited\nto announce that kubectl user preferences (kuberc) are graduating to stable\nin the 1.38 release.\nThe functionality of kuberc can be divided into three main categories:\nAliases let you create shorter alternatives to built-in kubectl commands,\noptionally with preset flags and arguments.\nDefaults let you set default values for kubectl flags.\nCredential plugin policy controls which credential plugins kubectl may execute.\nHow it works\nA full description of this functionality is available in our official documentation,\nbut this blog post should give you a quick introduction into the land of customizing\nkubectl.\nkuberc is a configuration file like any other one you may be familiar with.\nBy default, it is located in ~/.kube/kuberc and is loaded by kubectl during\nevery…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-21T18:30:00.000Z",
+        "isNew": false
+      },
       {
         "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
         "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
@@ -313,15 +322,6 @@
         "image": null,
         "source": "Kubernetes Blog",
         "published": "2026-11-23T16:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Scheduling the removal of the kube-proxy IPVS backend",
-        "link": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/",
-        "summary": "The ipvs backend for kube-proxy was an experiment in providing a\nservice proxy implementation with better performance than the\niptables backend. While it succeeded in that goal, the kernel IPVS\nAPI has turned out to be a bad match for the Kubernetes Services API,\nand the ipvs backend was never able to implement all of the edge\ncases of Kubernetes Service functionality correctly.\nIn Kubernetes 1.29, the project introduced the nftables backend for\nkube-proxy, which became GA in 1.33. Part of the plan behind adding\nthe nftables backend was the idea that it would eventually replace\nboth the iptables and ipvs backends. Because the ipvs backend in\nparticular is complex, not 100% feature complete, and architecturally\nquite different from the other two backends (and thus more work to\nmaintain), Kubernetes SIG Network decided to officially deprecate it\nas of Kubernetes 1.35. Although it currently remains available in\nkube-proxy (with a warning about its deprecation), we (Kubernetes SIG\nNetwork) now plan to remove it in Kubernetes 1.40. All ipvs users\nshould therefore be planning to migrate to either the nftables or\niptables backends.\nWhy was the ipvs backend written?\nThe ipvs backend was originally designed to fix two different kinds\nof performance problems in the iptables backend:\nFirst, iptables had problems with data plane latency (the speed\nat which clients could establish new connections to services),\nbecause kube-proxy would write a separate iptables rule to match\neach service…",
-        "image": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/ipvs-vs-nftables.svg",
-        "source": "Kubernetes Blog",
-        "published": "2026-11-16T18:35:00.000Z",
         "isNew": false
       }
     ],
