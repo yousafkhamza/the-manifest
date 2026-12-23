@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T21:57:04.861Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T12:17:57.909Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -105,6 +105,15 @@
     ],
     "azure": [
       {
+        "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+        "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+        "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.\nThe post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/10/Azure-DataPlatform-Dark-1-scaled.jpg",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-21T14:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Strengthening security through modernization",
         "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
         "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.\nThe post Strengthening security through modernization appeared first on Microsoft Azure Blog.",
@@ -166,22 +175,13 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:35:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
-        "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
-        "summary": "At Microsoft Ignite 2026, we’ll showcase what’s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered system. By tuning the entire stack, and introducing new capabilities across isolated execution, networking, context management, and inference efficiency, we’re fundamentally improving agent speed, security, and unit economics.\nThe post Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations appeared first on Microsoft Azure Blog.",
-        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-2_CTA-block.jpg",
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-17T18:35:00.000Z",
-        "isNew": false
       }
     ],
     "gcp": [
       {
         "title": "December 22, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_22_2026",
-        "summary": "AlloyDB for PostgreSQL\nFeature\nOptimized AI functions in AlloyDB for PostgreSQL are generally available\n(GA) with the\nfollowing updates:\nOnline (blocking) training is enabled by default\n(google_ml_integration.proxy_models_enable_online_training configuration\nparameter is on). Initial and concurrent ai.if() queries block and\nwait up to google_ml_integration.proxy_models_training_wait_timeout (60\nseconds by default) for proxy model training to finish before running\nlocally.\nConfigurable data sampling strategies are available through the\ngoogle_ml_integration.proxy_models_sampling_strategy configuration\nparameter, which supports the auto, random, stratified, and\nuncertainty values.\nFor more information, see\nAccelerate queries using optimized AI functions\nand\nDatabase flags for optimized AI functions.\nResource Manager\nFeature\nOrganizations and standalone projects that are older than 90 days must have\nEssential Contacts configured for at least the Security and\nTechnical notification categories. You can meet this requirement by\nassigning contacts to the Security and Technical categories (along with\nany optional categories) or by assigning a contact to the All category. If a\nresource and its parent hierarchy don't have contacts configured for the\nrequired categories, the Google Cloud console prompts administrators to add them.\nFor more information, see\nRequired categories and contact inheritance.\nSAP on Google Cloud\nAnnouncement\nPost-quantum cryptography (PQC) support for data in…",
+        "summary": "AlloyDB for PostgreSQL\nFeature\nOptimized AI functions in AlloyDB for PostgreSQL are generally available\n(GA) with the\nfollowing updates:\nOnline (blocking) training is enabled by default\n(google_ml_integration.proxy_models_enable_online_training configuration\nparameter is on). Initial and concurrent ai.if() queries block and\nwait up to google_ml_integration.proxy_models_training_wait_timeout (60\nseconds by default) for proxy model training to finish before running\nlocally.\nConfigurable data sampling strategies are available through the\ngoogle_ml_integration.proxy_models_sampling_strategy configuration\nparameter, which supports the auto, random, stratified, and\nuncertainty values.\nFor more information, see\nAccelerate queries using optimized AI functions\nand\nDatabase flags for optimized AI functions.\nGoogle Kubernetes Engine\nChange\nIn GKE version 1.38 or later, when you create a cluster without specifying\nIP-endpoint-related flags, GKE enables the DNS-based control plane endpoint\n(--enable-dns-access) and disables IP-based access (--no-enable-ip-access)\nby default. In the Google Cloud console, Access using DNS is selected and\nIP-based access is disabled by default for new clusters across all GKE\nversions. Existing clusters aren't affected.\nConnections to the DNS-based endpoint require the container.clusters.connect\nIAM permission, and cluster endpoints return a *.gke.goog hostname instead of\nan IPv4 address. If you use Terraform, upgrade the terraform-provider-google\nplugin to…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-22T08:00:00.000Z",
@@ -253,6 +253,15 @@
     ],
     "kubernetes": [
       {
+        "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+        "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+        "summary": "A seccomp profile restricts which system\ncalls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile\nfrom an OCI registry, the same way it pulls its container images. With the\nalpha SecurityProfileOCI\nfeature gate\nenabled, you set the type of the\nseccompProfile\nto OCI and point oci.ref at a profile that you published to a registry. The\ncontainer runtime merges the pulled profile with a base profile on the node, so\na profile from a registry can make a workload stricter, but never looser.\nThe feature needs support in the container runtime. CRI-O\nsupports it starting with v1.38, and containerd\nsupport is in progress (see\ncontainer runtime support).\nWhy pull seccomp profiles from a registry?\nA Localhost seccomp profile has to exist as a file on every node that might\nrun the Pod. Getting it there means baking it into the node image, copying it\nwith a privileged DaemonSet, or running the\nSecurity Profiles Operator\nto sync it. In each case, the profile lives apart from the workload that needs\nit. It ships on a different schedule than the application, and on a node that\nmisses the file, the container cannot start.\nRegistries already solve this problem for images. A profile in a registry sits\nnext to the application images, gets versioned, can be signed and mirrored with\nthe same tools, and is pulled with the same credentials. Because the reference\nis pinned by digest, the Pod spec names exactly one profile, and that profile\nchanges only when you change the…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-22T18:30:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
         "link": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
         "summary": "Kubernetes has always been rather strict when it comes to backwards compatibility.\nYou can read about it in the version skew policy\nor in the deprecation policy.\nOn the one hand, this strong guarantee ensures that our users can always rely on\nkubectl's behavior to be consistent across versions. At the same time, this puts\na lot of pressure on the kubectl maintainers to ensure that this statement remains\ntrue. Unfortunately, sometimes this means not being able to introduce breaking\nchanges, even when they would protect users from unintentional deletions.\nkuberc solves this by letting each user opt into safer behavior, without breaking\nanyone else's scripts. That's why, on behalf of Kubernetes SIG CLI, I'm excited\nto announce that kubectl user preferences (kuberc) are graduating to stable\nin the 1.38 release.\nThe functionality of kuberc can be divided into three main categories:\nAliases let you create shorter alternatives to built-in kubectl commands,\noptionally with preset flags and arguments.\nDefaults let you set default values for kubectl flags.\nCredential plugin policy controls which credential plugins kubectl may execute.\nHow it works\nA full description of this functionality is available in our official documentation,\nbut this blog post should give you a quick introduction into the land of customizing\nkubectl.\nkuberc is a configuration file like any other one you may be familiar with.\nBy default, it is located in ~/.kube/kuberc and is loaded by kubectl during\nevery…",
@@ -313,15 +322,6 @@
         "image": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/psi-utilization-vs-pressure.svg",
         "source": "Kubernetes Blog",
         "published": "2026-12-01T18:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Kubernetes v1.38 Sneak Peek",
-        "link": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
-        "summary": "As we get closer to the release date for Kubernetes v1.38, the project develops and matures,\nfeatures may be deprecated, removed, or replaced with better ones for the project's overall health.\nThis blog post outlines some of the planned changes for the Kubernetes v1.38 release that the\nrelease team feels you should be aware of for the continued maintenance of your Kubernetes\nenvironment and keeping up to date with the latest changes. The information listed below is based\non the current status of the v1.38 release and may change before the actual release date.\nDeprecations and removals for Kubernetes v1.38\nkubectl: WebSocket opt-out environment variables removed\nkubectl has used WebSockets instead of SPDY by default for kubectl exec, attach and cp since\nv1.30, and for kubectl port-forward since v1.31. The KUBECTL_REMOTE_COMMAND_WEBSOCKETS and\nKUBECTL_PORT_FORWARD_WEBSOCKETS environment variables let you turn that behavior off. These\nvariables are going to be removed in v1.38. kubectl will then always try WebSockets first and fall\nback to SPDY when it needs to (the same as the current default behavior). If your scripts or CI\nenvironments set either of these environment variables, you can remove them since they will no\nlonger have any effect.\nTo learn more, refer to\nKEP-4006: Transition from SPDY to WebSockets.\nkubectl: name dropped from kuberc credential plugin allowlist entries\nThe kuberc file keeps kubectl user preferences separate from cluster credentials in the\nkubeconfig,…",
-        "image": null,
-        "source": "Kubernetes Blog",
-        "published": "2026-11-23T16:00:00.000Z",
         "isNew": false
       }
     ],

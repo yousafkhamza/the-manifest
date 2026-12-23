@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T23:26:02.128Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T12:17:57.909Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "label": "Node.js",
-      "version": "v26.15.0"
+      "version": "v26.15.1"
     }
   ],
   "topics": {
@@ -105,6 +105,42 @@
     ],
     "azure": [
       {
+        "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+        "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+        "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.\nThe post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/10/Azure-DataPlatform-Dark-1-scaled.jpg",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-21T14:00:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "Strengthening security through modernization",
+        "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+        "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.\nThe post Strengthening security through modernization appeared first on Microsoft Azure Blog.",
+        "image": null,
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-18T17:00:25.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+        "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+        "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design.\nThe post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/08/CLO20b_Madeleine_office_002-scaled.jpg",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-17T17:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+        "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+        "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.\nThe post Sovereignty you can verify: How Microsoft and Intel® build trust into every layer appeared first on Microsoft Azure Blog.",
+        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/microsoft-intel-sovereignty-continuum-video-1024x576.webp",
+        "source": "Microsoft Azure Blog",
+        "published": "2026-12-16T21:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "The path from AI spend to AI value runs through your infrastructure",
         "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
         "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.\nThe post The path from AI spend to AI value runs through your infrastructure appeared first on Microsoft Azure Blog.",
@@ -139,49 +175,58 @@
         "source": "Microsoft Azure Blog",
         "published": "2026-11-17T18:35:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
-        "link": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
-        "summary": "At Microsoft Ignite 2026, we’ll showcase what’s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered system. By tuning the entire stack, and introducing new capabilities across isolated execution, networking, context management, and inference efficiency, we’re fundamentally improving agent speed, security, and unit economics.\nThe post Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations appeared first on Microsoft Azure Blog.",
-        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-2_CTA-block.jpg",
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-17T18:35:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI",
-        "link": "https://azure.microsoft.com/en-us/blog/microsoft-ignite-2026-whats-new-in-azure-the-platform-purpose-built-for-ai/",
-        "summary": "At Microsoft Ignite, we're sharing what's new across every layer of the platform. New capabilities spanning compute, storage, and networking let you run AI at scale with the control of your own infrastructure, without having to build, secure, and operate all of it yourself.\nThe post Microsoft Ignite 2026: What’s new in Azure, the platform purpose-built for AI appeared first on Microsoft Azure Blog.",
-        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Failure-Prediction-Detection-1.jpg",
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-17T18:35:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era",
-        "link": "https://azure.microsoft.com/en-us/blog/azure-cobalt-200-vms-now-available-proven-on-real-workloads-and-built-for-the-agentic-era/",
-        "summary": "Azure Cobalt 200 VMs bring improved performance and efficiency to cloud-native applications, databases, developer tools, and agentic AI workloads.\nThe post Azure Cobalt 200 VMs now available, proven on real workloads and built for the agentic era appeared first on Microsoft Azure Blog.",
-        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Azure-Cobalt-200-image-03-1024x576.jpg",
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-17T18:20:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Continuous improvement comes to Microsoft Foundry",
-        "link": "https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/",
-        "summary": "Discover how continuous improvement in Microsoft Foundry helps organizations evaluate, optimize, and improve agents over time while keeping teams in control.\nThe post Continuous improvement comes to Microsoft Foundry appeared first on Microsoft Azure Blog.",
-        "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/11/Continuous_improvement_visual_simplified-1024x696.webp",
-        "source": "Microsoft Azure Blog",
-        "published": "2026-11-17T18:15:00.000Z",
-        "isNew": false
       }
     ],
     "gcp": [
       {
+        "title": "December 22, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_22_2026",
+        "summary": "AlloyDB for PostgreSQL\nFeature\nOptimized AI functions in AlloyDB for PostgreSQL are generally available\n(GA) with the\nfollowing updates:\nOnline (blocking) training is enabled by default\n(google_ml_integration.proxy_models_enable_online_training configuration\nparameter is on). Initial and concurrent ai.if() queries block and\nwait up to google_ml_integration.proxy_models_training_wait_timeout (60\nseconds by default) for proxy model training to finish before running\nlocally.\nConfigurable data sampling strategies are available through the\ngoogle_ml_integration.proxy_models_sampling_strategy configuration\nparameter, which supports the auto, random, stratified, and\nuncertainty values.\nFor more information, see\nAccelerate queries using optimized AI functions\nand\nDatabase flags for optimized AI functions.\nGoogle Kubernetes Engine\nChange\nIn GKE version 1.38 or later, when you create a cluster without specifying\nIP-endpoint-related flags, GKE enables the DNS-based control plane endpoint\n(--enable-dns-access) and disables IP-based access (--no-enable-ip-access)\nby default. In the Google Cloud console, Access using DNS is selected and\nIP-based access is disabled by default for new clusters across all GKE\nversions. Existing clusters aren't affected.\nConnections to the DNS-based endpoint require the container.clusters.connect\nIAM permission, and cluster endpoints return a *.gke.goog hostname instead of\nan IPv4 address. If you use Terraform, upgrade the terraform-provider-google\nplugin to…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-22T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 21, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_21_2026",
+        "summary": "App Engine flexible environment Node.js\nSecurity\nThe following runtime language contains important security updates:\nNode.js 26: 26.15.1\nTake immediate action by rebuilding and redeploying your applications to pick up\nthe patched Node.js runtime.\nFor more information, see security bulletin\nGCP-2026-101.\nApp Engine standard environment Node.js\nSecurity\nThe following runtime language contains important security updates:\nNode.js 26: 26.15.1\nApplications receive the patched runtime automatically with no action required.\nTo refresh warm instances immediately, redeploy your application.\nFor more information, see security bulletin\nGCP-2026-101.\nBackup and DR\nFeature\nYou can configure custom backup labels on individual backup rules in a backup\nplan to organize, track, and filter backups by schedule or policy. For more\ninformation, see\nBackup labels.\nBuildpacks\nSecurity\nThe following runtime language contains important security updates:\nNode.js 26: 26.15.1\nTake immediate action by rebuilding and redeploying your applications to pick up\nthe patched Node.js runtime.\nFor more information, see security bulletin\nGCP-2026-101.\nCloud Run\nSecurity\nThe following runtime language contains important security updates:\nNode.js 26: 26.15.1\nWorkloads with automatic base image updates enabled receive the patched runtime\nautomatically with no action required. To refresh warm instances immediately,\nredeploy your workload.\nFor custom containers, Cloud Run jobs and worker pools, and deployments without…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-21T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 19, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_19_2026",
+        "summary": "Dataproc Metastore\nSecurity\nGoogle Cloud addressed\nCVE-2026-85269, an\nunauthenticated remote code execution vulnerability in Dataproc Metastore\nversions 2.3.6 and 3.1.2. Unsafe Kryo deserialization in the\nget_partitions_by_expr Thrift RPC caused the vulnerability.\nGoogle Cloud patched this vulnerability on November 26, 2026, for the managed\nDataproc Metastore service. You don't need to take any action for managed\ninstances. Google Cloud has deprecated and removed the public\ngcr.io/cloud-metastore-public/hive-metastore/* container images. Don't use\nthese images.",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-19T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 18, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_18_2026",
+        "summary": "AI Hypercomputer\nFeature\nPreview: Before you create Flex-start virtual machine (VM) instances, you\ncan view real-time resource availability and estimated wait durations across\nsupported GPU machine types and locations. This information helps you choose a\nmachine configuration and location with shorter wait times. For more\ninformation, see\nFlex-start provisioning model.\nAgent Assist\nFeature\nAgent Assist offers live chat translation in GA, which provides bi-directional translation between agents and customers in real time for chat conversations. Add Live chat translation to public docs and languages table\nAdd Live chat translation to public docs and languages table.\nAdd \"Live chat translation\" to the public Agent Assist _book.yaml.\nAdd a \"Live chat translation\" column to the supported languages table in languages.md.\nRemove the private preview live-translation.md page and its entry in priv/_book.yaml.\nAdd the new public page and image.\nApply the redirect from priv.\nMove the quota table.\nRemove status: limited from the \"Live translation\" section.\nApigee X\nFeature\nDecisionCallout (AI Decision) policy (Preview)\nThe DecisionCallout policy (listed as AI Decision under AI policies in\nthe Apigee UI) is available in\nPreview on Apigee.\nThe policy evaluates up to 100 structured binary (noul), multiple-choice\n(choice), and ordinal-scale (score) questions against request or response\ntext in a single non-blocking call to the Gemini platform Decisions API. It\nwrites calibrated results,…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-18T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 17, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_17_2026",
+        "summary": "Agent Assist\nFeature\nAgent Assist offers sentiment analysis version 4 in General Availability (GA). Sentiment analysis v4 uses Gemini 3.5 Flash Lite to provide multimodal audio and text sentiment analysis on live customer conversations with low latency and improved accuracy.\nAlloyDB for PostgreSQL\nFeature\nAlloyDB for PostgreSQL supports the Z4D machine series, which uses AMD EPYC\nTurin processors with DDR5 memory and locally attached Titanium SSD. The Z4D\nmachine series offers the z4d-highmem-16-standardlssd machine type with\n16 vCPUs, 126 GB of RAM, and 3,500 GiB of local Titanium SSD\ncache. Use this machine type for storage-intensive workloads, analytical\nworkloads, workloads with large working datasets, and I/O-intensive\ntransactional workloads with working datasets that exceed RAM. The Z4D machine\nseries is available in us-central1, us-east4, and us-east5.\nThis feature is generally available\n(GA).\nFor more information, see\nChoose an AlloyDB machine type.\nApigee Edge for Private Cloud\nAnnouncement\nReleased Apigee Edge for Private Cloud 4.54.00.02.\nFor pre-update readiness checks, the list of updated RPM packages, and the patch\nupdate procedure, see\nInstall 4.54.00.x patch updates.\nFeature\nAdded deployment-to-specification linkage in the Apigee API Hub for Private\nCloud connector (edge-uapim and edge-uapim-connector).\nDeployment-to-specification linkage is generally available in 4.54.00.02.\nSecurity\nFixed multiple security vulnerabilities in Apigee Edge for Private Cloud,…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-17T08:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "December 16, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_16_2026",
-        "summary": "AlloyDB for PostgreSQL\nFeature\nDatabase server compatibility with PostgreSQL version 19 is available in\nPreview. You can\ncreate AlloyDB clusters\nwith PostgreSQL 19 compatibility by using the Google Cloud CLI\n(gcloud beta alloydb) or the AlloyDB API (v1beta). PostgreSQL 19 isn't\navailable in the Google Cloud console during Preview.\nAnti Money Laundering AI\nAnnouncement\nNew minor engine version released for the retail line of business within the v004.009 version line (aml-retail.default.v004.009.202611-000). This version extends support for the major engine version and includes no significant changes compared to the previous minor version.\nApigee hybrid\nFeature\nModel Context Protocol (MCP) tool arguments are sent to the location their OpenAPI parameter declares\nApigee hybrid now sends MCP tool arguments declared in: header to your backend\nas request headers and sends in: cookie arguments in the Cookie header.\nPreviously, Apigee hybrid appended both to the query string.\nin: query and in: path parameters are unchanged, and every parameter still\nappears in the tool's inputSchema, so MCP clients supply arguments exactly as\nbefore. If a backend reads one of these values from the query string, declare\nthe parameter in: query or read it from its declared location.\nWhen a tool call supplies at least one cookie argument, Apigee hybrid replaces\nthe Cookie header with only the declared cookie parameters and omits any\nothers. Declare any cookie your backend relies on as an in: cookie…",
+        "summary": "AlloyDB for PostgreSQL\nFeature\nDatabase server compatibility with PostgreSQL version 19 is available in\nPreview. You can\ncreate AlloyDB clusters\nwith PostgreSQL 19 compatibility by using the Google Cloud CLI\n(gcloud beta alloydb) or the AlloyDB API (v1beta). PostgreSQL 19 isn't\navailable in the Google Cloud console during Preview.\nAnti Money Laundering AI\nAnnouncement\nNew minor engine version released for the retail line of business within the v004.009 version line (aml-retail.default.v004.009.202611-000). This version extends support for the major engine version and includes no significant changes compared to the previous minor version.\nApigee Edge for Public Cloud\nAnnouncement\nOn December 14, 2026, Apigee began releasing single sign-on (SSO) updates for\nApigee Edge for Public Cloud.\nSecurity\nFixed security issues in single sign-on (SSO) for Apigee Edge for Public Cloud.\nYou don't need to take any action, and SSO functionality is unchanged.\nApigee hybrid\nAnnouncement\nv1.16.17\nOn December 16, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.16.17.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.16.17.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-16T08:00:00.000Z",
@@ -190,7 +235,7 @@
       {
         "title": "December 15, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_15_2026",
-        "summary": "Access Approval\nFeature\nCluster Director is generally available\n(GA).\nApigee API hub\nFeature\nSemantic cache and Model Armor metrics on the AI performance dashboard\nAdded semantic cache and Model Armor metrics to the AI performance dashboard in Insights:\nCache hit rate and Semantic cache effectiveness report how often the semantic cache serves a request instead of the model.\nBlocked by Model Armor, Prompt screening, Response screening, and Filters matched report the prompts and model responses that Model Armor allows or blocks, and the Model Armor filters that match.\nRequests served from the semantic cache don't call the model, so the token, model latency, and model error rate metrics on the dashboard don't include them.\nFor more information, see Insights dashboards.\nChange\nAPI insights renamed to Insights, with a consolidated API performance dashboard\nRenamed API insights in API hub to Insights and reorganized its dashboards:\nRemoved the API error analysis and Latency analysis dashboards. Use the Reliability and Performance sections of the API performance dashboard instead. Links to the removed dashboards open the API performance dashboard.\nRemoved the Average response time (ms) per API chart.\nModified the API performance dashboard to exclude Model Context Protocol (MCP) traffic, which the Tool performance dashboard reports. If your APIs receive MCP traffic, the totals on the API performance dashboard are lower than before this change.\nRemoved the MCP tool name filter and…",
+        "summary": "Access Approval\nFeature\nCluster Director is generally available\n(GA).\nAccess Transparency\nFeature\nCluster Director is generally available\n(GA).\nApigee API hub\nFeature\nSemantic cache and Model Armor metrics on the AI performance dashboard\nAdded semantic cache and Model Armor metrics to the AI performance dashboard in Insights:\nCache hit rate and Semantic cache effectiveness report how often the semantic cache serves a request instead of the model.\nBlocked by Model Armor, Prompt screening, Response screening, and Filters matched report the prompts and model responses that Model Armor allows or blocks, and the Model Armor filters that match.\nRequests served from the semantic cache don't call the model, so the token, model latency, and model error rate metrics on the dashboard don't include them.\nFor more information, see Insights dashboards.\nChange\nAPI insights renamed to Insights, with a consolidated API performance dashboard\nRenamed API insights in API hub to Insights and reorganized its dashboards:\nRemoved the API error analysis and Latency analysis dashboards. Use the Reliability and Performance sections of the API performance dashboard instead. Links to the removed dashboards open the API performance dashboard.\nRemoved the Average response time (ms) per API chart.\nModified the API performance dashboard to exclude Model Context Protocol (MCP) traffic, which the Tool performance dashboard reports. If your APIs receive MCP traffic, the totals on the API performance dashboard…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-15T08:00:00.000Z",
@@ -204,54 +249,45 @@
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-14T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "December 13, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_13_2026",
-        "summary": "Agent Platform Workbench\nChange\n20261213-2230-rc0 Release\nChange\n20261213-2230-rc0 Release\nChange\nInstalled latest packages from upstream dependencies.\nChange\nInstalled latest packages from upstream dependencies.\nChange\nThe base Python kernel now includes bigquery-magics, which provides the %%bigquery notebook cell magic.\nFixed\nFixed the scheduler-jupyter-plugin server extension failing to load when aiohttp 3.10 or later is installed, which caused the Scheduled Jobs page to stay on Loading and the extension's routes to return 404.\nFixed\nFixed the scheduler-jupyter-plugin server extension failing to load when aiohttp 3.10 or later is installed, which caused the Scheduled Jobs page to stay on Loading and the extension's routes to return 404.\nFixed\nFixed the gcs-jupyter-plugin so that notebooks created from the Launcher are created in your local file system when JupyterLab loads without the page in focus, such as in a background tab. Previously, clicking a Notebook tile at the home folder could show a Cloud Storage file system context message and create no notebook.\nFixed\nFixed the gcs-jupyter-plugin so that notebooks created from the Launcher are created in your local file system when JupyterLab loads without the page in focus, such as in a background tab. Previously, clicking a Notebook tile at the home folder could show a Cloud Storage file system context message and create no notebook.\nChange\n20261213-2130-rc0 Release\nChange\nInstalled latest packages from upstream…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-13T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 12, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_12_2026",
-        "summary": "Security Command Center\nChange\nSecurity Command Center enforces an update throttle limit of 1 update every 15 seconds per\nfinding ID to maintain system stability. Requests from finding producers that\nexceed this threshold are throttled. For more information, see\nFinding update throttle\nand Quotas and limits.",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-12T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 11, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_11_2026",
-        "summary": "Apigee API hub\nFeature\nSpecification generation in API hub (Preview)\nAPI hub now supports specification generation under the Specification boost add-on, letting you automatically generate OpenAPI 3.x specifications from live Apigee X runtime traffic with no proxy or backend code changes. It infers paths, methods, parameters, and JSON schemas into daily snapshots (without storing raw payload data) that you can review, diff, and associate with your API hub catalog to close documentation gaps and prepare existing APIs for MCP and agentic integrations.\nThis feature is in Public Preview for Apigee X environments. For more information, see Specification boost add-on and Manage add-ons.\nFeature\nAgent registration with A2A agent cards, and AWS Bedrock AgentCore and Azure AI Foundry agent plugins (Preview)\nAPI hub now catalogs AI agents alongside your APIs and MCP tools. You can register an agent by uploading its A2A agent card, or discover agents automatically from AWS Bedrock AgentCore and Azure AI Foundry. This provides a single catalog of your AI agents across Google Cloud, AWS, and Azure.\nWhat's new\nAgent registration from A2A agent cards: Upload an A2A agent card (A2A protocol v0.3 or v1.0) to a version with the A2A API style, and API hub parses each skill in the card into a searchable skill, with its tags, examples, and input and output modes. You can upload the card from the Google Cloud console, the API hub API, or the API hub MCP server.\nAutomated agent discovery: Two new…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-11T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 10, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_10_2026",
-        "summary": "AlloyDB for PostgreSQL\nFeature\nYou can estimate the peak memory required to build a Scalable Nearest Neighbors\n(ScaNN) index in AlloyDB for PostgreSQL by running the\ngoogle_vector.estimate_scann_min_build_mem() user-defined function (UDF). The\nUDF returns a suggested minimum setting in kilobytes (kB) for the\nmaintenance_work_mem parameter to help prevent out-of-memory (OOM) errors and\nindex build failures caused by insufficient memory. This feature is available\nfor PostgreSQL 17 and later with the google_vector and alloydb_scann\nextensions installed in your database.\nFor more information, see\nEstimate ScaNN index build memory.\nFeature\nDeferred ScaNN vector index creation on empty tables or tables with\ninsufficient rows is\ngenerally available (GA)\nand enabled by default. The scann.enable_index_with_insufficient_data flag\ndefaults to on.\nFor more information, see\nCreate a deferred index.\nFeature\nStable recall in AlloyDB is available in\nPreview for\nPostgreSQL 17 and later. The feature supports Scalable Nearest Neighbors\n(ScaNN) AUTO mode vector indexes and MANUAL mode indexes that use the SQ8\nor FLAT quantizer. Stable recall uses embedded machine learning models to stop\nscans early at the target recall threshold without manual tuning.\nFor more information, see\nMaintain stable vector search\nrecall.\nApigee Edge for Public Cloud\nAnnouncement\nOn December 10, 2026, Apigee began releasing Edge UI updates for Apigee Edge for\nPublic Cloud.\nFixed\nBug ID\nComponent\nDescription…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-10T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 09, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_09_2026",
-        "summary": "Apigee hybrid\nAnnouncement\nv1.16.16\nOn December 9, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.16.16.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.16.16.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nChange\nThe runtime continues to use ApigeeValkey (ApigeeRedis remains installed)\nApigee hybrid v1.16.16 makes no further change to the\nValkey migration\nintroduced in v1.16.14. As in v1.16.14, the runtime uses the ApigeeValkey\nresource as its key-value store with\nao.args.valkeyBackend\nset to true by default, and the ApigeeRedis resource and apigee-redis\nchart remain installed and aren't removed in v1.16.16. Keep the apigee-redis\nchart installed and continue to upgrade it with the other charts, because a\nrollback needs it.\nIf you upgrade directly from v1.16.13 (or v1.15.10 or a later 1.15 version) to\nv1.16.16, follow the Valkey cutover steps described for v1.16.14 in\nPrepare to move the runtime to Valkey:\nMake sure that your cluster runs v1.16.13 or a later 1.16 version, or\nv1.15.10 or a later 1.15 version. If it doesn't, the apigee-operator chart\nstops the…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-09T08:00:00.000Z",
-        "isNew": false
       }
     ],
     "kubernetes": [
+      {
+        "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+        "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+        "summary": "A seccomp profile restricts which system\ncalls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile\nfrom an OCI registry, the same way it pulls its container images. With the\nalpha SecurityProfileOCI\nfeature gate\nenabled, you set the type of the\nseccompProfile\nto OCI and point oci.ref at a profile that you published to a registry. The\ncontainer runtime merges the pulled profile with a base profile on the node, so\na profile from a registry can make a workload stricter, but never looser.\nThe feature needs support in the container runtime. CRI-O\nsupports it starting with v1.38, and containerd\nsupport is in progress (see\ncontainer runtime support).\nWhy pull seccomp profiles from a registry?\nA Localhost seccomp profile has to exist as a file on every node that might\nrun the Pod. Getting it there means baking it into the node image, copying it\nwith a privileged DaemonSet, or running the\nSecurity Profiles Operator\nto sync it. In each case, the profile lives apart from the workload that needs\nit. It ships on a different schedule than the application, and on a node that\nmisses the file, the container cannot start.\nRegistries already solve this problem for images. A profile in a registry sits\nnext to the application images, gets versioned, can be signed and mirrored with\nthe same tools, and is pulled with the same credentials. Because the reference\nis pinned by digest, the Pod spec names exactly one profile, and that profile\nchanges only when you change the…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-22T18:30:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+        "link": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+        "summary": "Kubernetes has always been rather strict when it comes to backwards compatibility.\nYou can read about it in the version skew policy\nor in the deprecation policy.\nOn the one hand, this strong guarantee ensures that our users can always rely on\nkubectl's behavior to be consistent across versions. At the same time, this puts\na lot of pressure on the kubectl maintainers to ensure that this statement remains\ntrue. Unfortunately, sometimes this means not being able to introduce breaking\nchanges, even when they would protect users from unintentional deletions.\nkuberc solves this by letting each user opt into safer behavior, without breaking\nanyone else's scripts. That's why, on behalf of Kubernetes SIG CLI, I'm excited\nto announce that kubectl user preferences (kuberc) are graduating to stable\nin the 1.38 release.\nThe functionality of kuberc can be divided into three main categories:\nAliases let you create shorter alternatives to built-in kubectl commands,\noptionally with preset flags and arguments.\nDefaults let you set default values for kubectl flags.\nCredential plugin policy controls which credential plugins kubectl may execute.\nHow it works\nA full description of this functionality is available in our official documentation,\nbut this blog post should give you a quick introduction into the land of customizing\nkubectl.\nkuberc is a configuration file like any other one you may be familiar with.\nBy default, it is located in ~/.kube/kuberc and is loaded by kubectl during\nevery…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-21T18:30:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+        "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+        "summary": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap, secret, downwardAPI\nand projected volumes were promoted to beta.\nThis feature is enabled by default via the AtomicWriteVolumeUserFields feature gate.\nThe problem\nMany popular software requires strict file ownerships, such as MongoDB replica set\nkey files and SSHD host keys. The existing implementation\ncreates files owned by root and therefore not satisfying such ownership requirements.\nA known workaround involves running initContainers as root to perform chown.\nHowever, this workaround is not feasible in clusters that enforce Pods to meet the restricted Pod Security Standard.\nRequiring that Pods meet the restricted standard means that all of their containers, even init containers and sidecars,\nmust run as non-root and drop all capabilities, therefore rendering the workaround impossible.\nEven in less hardened clusters, this init containers workaround still adds unnecessary friction and maintenance overhead.\nHow it works\nWhen defaultUser is specified at the volume level, it sets the owner UID for all its data files at creation time.\nAt the item level, the user field controls owner UID of an individual file and takes precedence over defaultUser.\nThe following example demonstrates how the file owner UIDs are determined by the new user fields.\napiVersion: v1\nkind: Pod\nmetadata:\n name: volume-user-fields-example\nspec:\n containers:\n - name: test\n image: busybox:1.28\n command: ['sh', '-c',…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-18T18:30:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+        "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+        "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler\nto treat a group of Pods as one unit:\nplace all of it or none of it, keep it close together on the network,\nand preempt it as a whole rather than Pod by Pod.\nSince Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort has been building\nthese capabilities into kube-scheduler, one release at a time.\nIn Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta.\nThey join gang scheduling and workload-aware preemption, which got there in v1.37,\nso for the first time the entire WAS core is in Beta.\nWorkload controllers get a common language for these features, too:\nthe building blocks they embed in their own APIs graduate alongside the core,\nso gang scheduling or a topology constraint looks the same on a Job, a Deployment,\nor any other workload whose controller adopts them.\nThe Job integration built on them is Beta, and the Deployment integration debuts in Alpha.\nThis release is less about new concepts and more about making the existing ones dependable.\nkube-apiserver and kube-scheduler now enforce the same consistency rules at every level of a workload,\nscheduling failures are reported on the objects you would check first,\npreemption prefers cheaper victims,\nand topology-aware scheduling stays fast in large clusters because it no longer evaluates every possible placement.\nWorkload-aware scheduling in v1.38 at a glance\n\n\n\nArea\nKEP\nStage in v1.38\nFeature gate…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-17T18:30:00.000Z",
+        "isNew": false
+      },
       {
         "title": "Kubernetes v1.38: The Lotus of the Heart",
         "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
@@ -286,42 +322,6 @@
         "image": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/psi-utilization-vs-pressure.svg",
         "source": "Kubernetes Blog",
         "published": "2026-12-01T18:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Kubernetes v1.38 Sneak Peek",
-        "link": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
-        "summary": "As we get closer to the release date for Kubernetes v1.38, the project develops and matures,\nfeatures may be deprecated, removed, or replaced with better ones for the project's overall health.\nThis blog post outlines some of the planned changes for the Kubernetes v1.38 release that the\nrelease team feels you should be aware of for the continued maintenance of your Kubernetes\nenvironment and keeping up to date with the latest changes. The information listed below is based\non the current status of the v1.38 release and may change before the actual release date.\nDeprecations and removals for Kubernetes v1.38\nkubectl: WebSocket opt-out environment variables removed\nkubectl has used WebSockets instead of SPDY by default for kubectl exec, attach and cp since\nv1.30, and for kubectl port-forward since v1.31. The KUBECTL_REMOTE_COMMAND_WEBSOCKETS and\nKUBECTL_PORT_FORWARD_WEBSOCKETS environment variables let you turn that behavior off. These\nvariables are going to be removed in v1.38. kubectl will then always try WebSockets first and fall\nback to SPDY when it needs to (the same as the current default behavior). If your scripts or CI\nenvironments set either of these environment variables, you can remove them since they will no\nlonger have any effect.\nTo learn more, refer to\nKEP-4006: Transition from SPDY to WebSockets.\nkubectl: name dropped from kuberc credential plugin allowlist entries\nThe kuberc file keeps kubectl user preferences separate from cluster credentials in the\nkubeconfig,…",
-        "image": null,
-        "source": "Kubernetes Blog",
-        "published": "2026-11-23T16:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Scheduling the removal of the kube-proxy IPVS backend",
-        "link": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/",
-        "summary": "The ipvs backend for kube-proxy was an experiment in providing a\nservice proxy implementation with better performance than the\niptables backend. While it succeeded in that goal, the kernel IPVS\nAPI has turned out to be a bad match for the Kubernetes Services API,\nand the ipvs backend was never able to implement all of the edge\ncases of Kubernetes Service functionality correctly.\nIn Kubernetes 1.29, the project introduced the nftables backend for\nkube-proxy, which became GA in 1.33. Part of the plan behind adding\nthe nftables backend was the idea that it would eventually replace\nboth the iptables and ipvs backends. Because the ipvs backend in\nparticular is complex, not 100% feature complete, and architecturally\nquite different from the other two backends (and thus more work to\nmaintain), Kubernetes SIG Network decided to officially deprecate it\nas of Kubernetes 1.35. Although it currently remains available in\nkube-proxy (with a warning about its deprecation), we (Kubernetes SIG\nNetwork) now plan to remove it in Kubernetes 1.40. All ipvs users\nshould therefore be planning to migrate to either the nftables or\niptables backends.\nWhy was the ipvs backend written?\nThe ipvs backend was originally designed to fix two different kinds\nof performance problems in the iptables backend:\nFirst, iptables had problems with data plane latency (the speed\nat which clients could establish new connections to services),\nbecause kube-proxy would write a separate iptables rule to match\neach service…",
-        "image": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/ipvs-vs-nftables.svg",
-        "source": "Kubernetes Blog",
-        "published": "2026-11-16T18:35:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "From Working Group to SIG Architecture: spotlight on AI Conformance",
-        "link": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/",
-        "summary": "In this SIG Architecture spotlight we talked with Janet Kuo (Google)\nand Yuan Tang (TensorScale AI) about the journey of AI Conformance in\nKubernetes, from the initial Working\nGroup to the\nintegration SIG Architecture\nas a subproject.\nIntroductions\nFrederico Muñoz and Kirti Goyal (FK): Hi Janet, Yuan, and thank you for the opportunity to learn a\nbit more about AI Conformance. Can you tell us a bit about yourselves and how you got involved in\nKubernetes?\nJanet Kuo: I'm a Senior Staff Software Engineer at Google and have been a Kubernetes maintainer\nsince 2015, joining the community just as we were racing toward the 1.0 launch. I started my journey\nwriting the core workload controllers that standardized how applications are orchestrated on\nKubernetes. Today, I lead SIG Apps as a Co-chair & TL, and also lead the\nAI Conformance program.\nMy current focus is to ensure Kubernetes remains the best platform for the next generation of\nworkloads, such as AI.\nYuan Tang: I'm a co-founder of TensorScale AI where we build AI infrastructure for world models. Prior to that, I was a Senior Principal Software Engineer at Red Hat, where I led the development of Red Hat AI platform and upstream open source strategy. I became involved in Kubernetes early\non by fostering collaborations between the Kubernetes community and projects I was leading,\nincluding Kubeflow, Argo, and KServe. I later helped found and lead WG Serving and the AI Conformance program, advancing\ninnovation and strengthening…",
-        "image": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/ai_conf_kubecon.jpg",
-        "source": "Kubernetes Blog",
-        "published": "2026-10-29T05:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Announcing the Workload Conformance Working Group",
-        "link": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/",
-        "summary": "We are excited to announce that the Kubernetes community now has a Workload Conformance Working Group.\nThe working group is writing a shared standard for how workloads behave at runtime on Kubernetes.\nTo get it right, we need input from the people who build those workloads and from the people who run the clusters they're deployed on.\nWhy workloads need a shared standard\nCertified Kubernetes tests the cluster, and Kubernetes AI Conformance tests whether a cluster can run AI and ML workloads.\nNothing comparable exists for the workloads themselves, so cluster operators still check each application by hand before routine maintenance or a Kubernetes upgrade.\nThe problems they find are familiar. A routine node drain is often how you discover that an application can't tolerate disruption.\nAn upgrade can break an application that still depends on a removed API version.\nOthers show up in day-to-day operation: workloads that ask for privileges they don't need, or reserve resources they never use.\nKubernetes already documents much of this, including security and handling disruptions.\nEven so, every cluster operator ends up repeating the same assessment, and application maintainers get the same questions from each environment they support.\nA common specification with repeatable tests would give both groups the same baseline to start from.\nWhat the working group will deliver\nThe charter sets out three deliverables:\nA specification of workload behavior for each Kubernetes minor version.\nA…",
-        "image": null,
-        "source": "Kubernetes Blog",
-        "published": "2026-10-27T04:30:00.000Z",
         "isNew": false
       }
     ],
@@ -475,6 +475,15 @@
     ],
     "go": [
       {
+        "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+        "link": "https://go.dev/blog/go-256ecc-pqc",
+        "summary": "The Go Blog\nGo, 256-bit ECC, and Post-Quantum Cryptography\nOn December 2, 2026, the U.S. National Security Agency issued an advisory\nurging an immediate transition to post-quantum cryptography following recent\ncryptographic discoveries disclosed by frontier AI companies.\nThe Go project has been working on enabling the transition to post-quantum\ncryptography for years, and we are in a good position to protect Go users. We\nrecommend that developers update to Go 1.27.5 and Go 1.26.12 released on\nDecember 8, 2026. We encourage Go users to remain ready to update Go programs to\nthe latest toolchains as they are released over the coming months.\nThe Go Checksum Database\nThe security of the Go software supply chain rests on the Go Checksum\nDatabase. Its transparency log now carries both a legacy Ed25519 signature\nand a new ML-DSA-44 signature.\nFrom Go 1.26.12, Go 1.27.5, and Go 1.28 onwards, cmd/go verifies both\nsignatures on the transparency log when downloading Go modules.\nWe strongly recommend upgrading your local toolchain and CI systems which\nmay fetch go.sum lines for new or updated dependencies, or\ntoolchain updates.\nWhile older toolchains will continue to work, they should not be considered\nsecure indefinitely or against every attacker.\nConfidentiality in TLS\ncrypto/tls has supported and preferred the post-quantum hybrid\nX25519MLKEM768 since Go 1.24. TLS connections with other modern peers, for\nexample browsers, are safe against passive attackers and\nharvest-now-decrypt-later…",
+        "image": null,
+        "source": "The Go Blog",
+        "published": "2026-12-17T00:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "Go Contributions in the LLM Era",
         "link": "https://go.dev/blog/llm-era",
         "summary": "The Go Blog\nGo Contributions in the LLM Era\nSometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these systems have continued to improve significantly. Today, large language models (LLMs) with reasoning capabilities and sophisticated agentic harnesses analyze, debug, and generate code at the level of experts in the field. LLMs have become a powerful tool in the hands of responsible and experienced developers.\n(In the following we’ll keep using the acronym LLM liberally to mean LLM-based generative AI systems and agents.)\nBut LLMs can also be a source of tremendous toil. An LLM’s output is limited only by the imagination of its users and the cost of tokens. Open source projects everywhere are facing a growing imbalance between contributors and maintainers, with vast amounts of LLM-generated contributions significantly increasing the workload for maintainers who are tasked with ensuring consistency of architecture and vision, and who are responsible for maintaining the code into the future.\nThe Go project is no exception. Total CLs (Change Lists, Go’s equivalent of pull requests) to the project have more than doubled over the past three months relative to the same time last year, and the rate is accelerating. “Casual” contributions1 have tripled, while their rate of successfully landing has halved to only 30%. LLMs have removed the barrier to entry: now anybody with an interest and an…",
@@ -536,18 +545,27 @@
         "source": "The Go Blog",
         "published": "2026-10-14T00:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Arch-specific SIMD in Go",
-        "link": "https://go.dev/blog/archsimd",
-        "summary": "The Go Blog\nArch-specific SIMD in Go\nSince Go 1.26, we have supported an experimental amd64 SIMD API. Now in Go 1.27, we support two more architectures: arm64 and wasm.\nThe new APIs can be accessed by setting GOEXPERIMENT=simd when building a program. They are defined in the simd/archsimd package.\narchsimd is the lower-level infrastructure that simd builds on, essentially the intrinsics layer in other languages. For exotic operations that only exist on a specific architecture, users can access them by transitioning from simd to archsimd (via ToArch and <Types>FromArch). For details, please refer to the simd blog post.\nFor readers with prior knowledge of SIMD intrinsics in other languages, you might find that our archsimd API does not directly mirror the underlying hardware instructions:\nWe give our APIs sensible names: e.g., instead of _mm512_slli_epi64, we just call it ShiftAllLeft.\nWe leave some architecture details to compiler optimizations rather than exposing them in the API: e.g., instead of _mm512_maskz_add_ps(m, x, y), we optimize x.Add(y).Masked(m) into the same instruction.\nThese design decisions make our APIs smaller and more accessible, and they also happily make the simd implementation much easier.\nFor readers without prior knowledge of SIMD intrinsics, we hope our low-level API is a natural and pleasant journey for you.\nPlease share your feedback and comments. Anything about usability, performance, etc., is appreciated. The parent issue for this project is…",
-        "image": null,
-        "source": "The Go Blog",
-        "published": "2026-10-02T00:00:00.000Z",
-        "isNew": false
       }
     ],
     "rust": [
+      {
+        "title": "crates.io: API changes for crate versions",
+        "link": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
+        "summary": "TL;DR\nOn 2027-02-01, GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default.\nOn the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default.\nAPI clients that ignore meta.next_page will silently miss versions after this change.\nIf you need the list of versions of a crate, consider using the sparse index instead, which has no rate limits.\ncargo does not use these endpoints and is unaffected.\n\nWhat is changing?\nGET /api/v1/crates/{name} currently returns everything we know about a crate, unless the include query parameter asks for something more specific. After the change, the default response will be the same as for ?include=downloads today:\nThe versions, keywords and categories fields will be null, both at the top level and inside the crate object. Our OpenAPI description already declares these fields as nullable. All other fields of the crate object, like max_version and default_version, stay the same.\n?include=keywords, ?include=categories and ?include=default_version will keep working.\n?include=versions and ?include=full will return a \"400 Bad Request\" error that points to the /versions endpoint.\nGET /api/v1/crates/{name}/versions currently returns all versions at once, unless the per_page query parameter is used. After the change, requests without per_page will return only the first 10 versions. The maximum stays at 100 versions per page.\n\nWhy change it?\nTraffic and server load on…",
+        "image": null,
+        "source": "Rust Blog",
+        "published": "2026-12-18T00:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Announcing rustup 1.29.4",
+        "link": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+        "summary": "The rustup team has published a new point release of rustup, 1.29.4.\nRustup is the recommended tool to install Rust, a\nprogramming language that empowers everyone to build reliable and efficient\nsoftware.\n\nWhat's new in rustup 1.29.4\nThis is a small release which brings the following changes:\nrustls and OpenSSL are updated to make rustup use post-quantum cryptography\nkey exchange algorithms whenever possible.\nSee also Rust, Post-Quantum Cryptography, and You.\nrustup-init's auto-installation of MSVC on Windows now defaults to Visual\nStudio 2026 and supports ARM64 hosts.\n\nHow to update\nIf you have a previous version of rustup installed, getting the new one is as easy as stopping\nany programs which may be using rustup (e.g. closing your IDE) and running:\n$ rustup self update\nRustup will also automatically update itself at the end of a normal toolchain update:\n$ rustup update\nFor this particular release, if you have encountered any issues during\nself-update, you may try to update rustup manually by following the steps below:\nDownload the corresponding rustup-init binary for\nyour platform.\nMake double sure that no other rustup processes are running.\nReplace your existing rustup binary with the downloaded rustup-init\nrenamed to rustup.\n\nAs a reminder, this binary is often located at $HOME/.cargo/bin/rustup, or\n$CARGO_HOME/bin/rustup if you have overridden the $CARGO_HOME environment\nvariable.\nIf you don't have it already, you can get rustup from the appropriate page on our…",
+        "image": null,
+        "source": "Rust Blog",
+        "published": "2026-12-17T00:00:00.000Z",
+        "isNew": false
+      },
       {
         "title": "Announcing Rust 1.100.1",
         "link": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
@@ -601,27 +619,36 @@
         "source": "Rust Blog",
         "published": "2026-10-26T00:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "Announcing rustup 1.29.2",
-        "link": "https://blog.rust-lang.org/2026/10/20/Rustup-1.29.2/",
-        "summary": "The rustup team is happy to announce the release of rustup version 1.29.2.\nRustup is the recommended tool to install Rust, a\nprogramming language that empowers everyone to build reliable and efficient\nsoftware.\n\nWhat's new in rustup 1.29.2\nThis is a small release which only updates the rustls-webpki and\nwebpki-root-certs dependencies to address the problematic eMudhra\nintermediate certificates issue described in CVE-2026-111943.\nSee also RUSTSEC-2026-0382.\nFurther details are available in the changelog!\n\nHow to update\nIf you have a previous version of rustup installed, getting the new one is as easy as stopping\nany programs which may be using rustup (e.g. closing your IDE) and running:\n$ rustup self update\nRustup will also automatically update itself at the end of a normal toolchain update:\n$ rustup update\nIf you don't have it already, you can get rustup from the appropriate page on our website.\nRustup's documentation is also available in the rustup book.\n\nCaveats\nRustup releases can come with problems not caused by rustup itself but just due to having a new release.\nIn particular, anti-malware scanners might block rustup or stop it from creating or copying\nfiles, especially when installing rust-docs which contains many small files.\nIssues like this should be automatically resolved in a few weeks when the anti-malware scanners are updated\nto be aware of the new rustup release.\n\nThanks\nThanks again to all the contributors who made this rustup release possible!",
-        "image": null,
-        "source": "Rust Blog",
-        "published": "2026-10-20T00:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Announcing Rust 1.99.1",
-        "link": "https://blog.rust-lang.org/2026/10/15/Rust-1.99.1/",
-        "summary": "The Rust team has published a new point release of Rust, 1.99.1. Rust is a programming language that is empowering everyone to build reliable and efficient software.\nIf you have a previous version of Rust installed via rustup, getting Rust 1.99.1 is as easy as:\nrustup update stable\nIf you don't have it already, you can get rustup from the appropriate page on our website.\n\nWhat's in 1.99.1\nRust 1.99.1 fixes the following regressions from prior releases:\nMissing symbol wcslen: Some Rust targets were getting link errors for missing wcslen, and that function is now present in Rust's compiler-builtins library as a fallback.\nThe LLVM loop-idiom-wcslen pass may introduce calls to wcslen as an optimization, and some Rust targets did not have that function readily available in libc or elsewhere. The UEFI targets in particular were broken for any project using std, as some of these calls were introduced in the precompiled standard library, but the issue was also reproducible for similar user code patterns.\nMiscompilation of FFI bool return values on x86_64: Rust functions returning bool through FFI could leave bits 1-7 of the return register unspecified, causing callers to observe raw values other than 0 or 1. This return type is now marked for zero-extension again, as required by the ABI.\nrust-lld failed to load libLLVM on macOS: This linker could fail to run if the compiler was invoked without the rustup proxy, as there was no direct setting for the appropriate library search path.…",
-        "image": null,
-        "source": "Rust Blog",
-        "published": "2026-10-15T00:00:00.000Z",
-        "isNew": false
       }
     ],
     "javascript": [
+      {
+        "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
+        "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-17T17:29:37.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Node.js 26.15.1 (LTS)",
+        "link": "https://nodejs.org/en/blog/release/v26.15.1",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-17T15:18:49.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+        "link": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-17T00:00:00.000Z",
+        "isNew": false
+      },
       {
         "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
         "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
@@ -665,33 +692,6 @@
         "image": null,
         "source": "Node.js Blog",
         "published": "2026-12-09T00:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 24.23.0 (LTS)",
-        "link": "https://nodejs.org/en/blog/release/v24.23.0",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-30T23:08:34.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 26.14.0 (LTS)",
-        "link": "https://nodejs.org/en/blog/release/v26.14.0",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-30T23:08:18.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 27.0.0-alpha.0.2.0 (Alpha)",
-        "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.2.0",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-11-26T10:30:16.000Z",
         "isNew": false
       }
     ]
