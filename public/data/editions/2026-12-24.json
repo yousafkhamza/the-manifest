@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24T12:26:30.367Z",
+  "generatedAt": "2026-12-24T17:47:12.222Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "label": "Rust",
-      "version": "1.100.1"
+      "version": "1.101.0"
     },
     {
       "label": "Node.js",
@@ -259,7 +259,7 @@
         "image": null,
         "source": "Kubernetes Blog",
         "published": "2026-12-23T18:30:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
@@ -549,6 +549,15 @@
     ],
     "rust": [
       {
+        "title": "Announcing Rust 1.101.0",
+        "link": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+        "summary": "The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software.\nIf you have a previous version of Rust installed via rustup, you can get 1.101.0 with:\n$ rustup update stable\nIf you don't have it already, you can get rustup from the appropriate page on our website, and check out the detailed release notes for 1.101.0.\nIf you'd like to help us out by testing future releases, you might consider updating locally to use the beta channel (rustup default beta) or the nightly channel (rustup default nightly). Please report any bugs you might come across!\n\nWhat's in 1.101.0 stable\n\nConfigurable default compilation profiles in Cargo\nRust 1.101 adds the build.profile setting to choose the default profile for\nmost build commands, and install.profile for cargo install.\nWe are exploring ways to make the dev profile faster\nto build, such as generating less debuginfo by default. If you rely on a\ndebugger, you can set build.profile to \"debug\" in .cargo/config.toml to\nkeep full debugger support as we evolve the dev profile in future releases.\n\nPer-function configurable optimizations\nRust 1.101.0 stabilizes per-function controls on optimization strategy.\nThis attribute currently comes in three forms: #[optimize(size)], #[optimize(speed)] and #[optimize(none)].\nIn their current implementation, these attributes only affect optimized builds, and have no effect\nif optimizations are disabled (i.e. on -C…",
+        "image": null,
+        "source": "Rust Blog",
+        "published": "2026-12-24T00:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "crates.io: API changes for crate versions",
         "link": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
         "summary": "TL;DR\nOn 2027-02-01, GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default.\nOn the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 versions per page by default.\nAPI clients that ignore meta.next_page will silently miss versions after this change.\nIf you need the list of versions of a crate, consider using the sparse index instead, which has no rate limits.\ncargo does not use these endpoints and is unaffected.\n\nWhat is changing?\nGET /api/v1/crates/{name} currently returns everything we know about a crate, unless the include query parameter asks for something more specific. After the change, the default response will be the same as for ?include=downloads today:\nThe versions, keywords and categories fields will be null, both at the top level and inside the crate object. Our OpenAPI description already declares these fields as nullable. All other fields of the crate object, like max_version and default_version, stay the same.\n?include=keywords, ?include=categories and ?include=default_version will keep working.\n?include=versions and ?include=full will return a \"400 Bad Request\" error that points to the /versions endpoint.\nGET /api/v1/crates/{name}/versions currently returns all versions at once, unless the per_page query parameter is used. After the change, requests without per_page will return only the first 10 versions. The maximum stays at 100 versions per page.\n\nWhy change it?\nTraffic and server load on…",
@@ -609,15 +618,6 @@
         "image": null,
         "source": "Rust Blog",
         "published": "2026-11-03T00:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "How to fund Rust contributors",
-        "link": "https://blog.rust-lang.org/2026/10/26/how-to-fund-rust-contributors/",
-        "summary": "TLDR:\nTo fund general maintenance, donate to the Rust Foundation Maintainers Fund or sponsor the RustNL Maintainers Team\nTo fund specific features and improvements, sponsor fundable Rust Project Goals\nTo fund individual contributors, donate to their GitHub Sponsors accounts\nThere is always so much to do in the Rust Project! New features to implement, bugs to fix, performance optimizations to make, issues to triage… It takes a lot of work to keep our high bar of quality while also shipping new features and improvements. And the workload keeps increasing with the continuous growth of Rust adoption.\nAs is unfortunately common in open source projects, a large fraction of that work is currently done by volunteers. That causes various issues, such as people burning out or complex features taking many years to ship.\nUnsurprisingly, one of the best ways to help improve that is to get more people who work on Rust funded! This year, several funding initiatives started ramping up, and we already experience many positive effects. They helped us improve the maintenance status of critical Rust projects and make significant progress on several long-awaited features, such as allocators, the never type, the next trait solver or the Polonius borrow checker. However, only a fraction of people working on Rust are currently funded for their work.\nWe know that there are Rust users, both individuals and companies, who would like to help improve Rust by funding it, but it might not always be…",
-        "image": null,
-        "source": "Rust Blog",
-        "published": "2026-10-26T00:00:00.000Z",
         "isNew": false
       }
     ],
