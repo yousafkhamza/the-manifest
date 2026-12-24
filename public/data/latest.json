@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T21:56:03.651Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T12:26:30.367Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -181,7 +181,7 @@
       {
         "title": "December 23, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_23_2026",
-        "summary": "Cloud Data Fusion\nFeature\nCloud Data Fusion version 6.11.2 is generally available\n(GA) and fixes\ncritical security vulnerabilities. For upgrade instructions, see\nManage version upgrades for instances and pipelines\nand Available upgrades.\nWarning: Before upgrading to Cloud Data Fusion 6.11.2, stop all running\npipelines, suspend schedules, and disable upstream triggers. Pipelines left\nrunning during the upgrade can remain stuck in the RUNNING state and leave\nManaged Service for Apache Spark clusters running.\nThis release includes the following features:\nRole-based access control (RBAC) is enabled\nby default in all editions.\nNamespace service accounts (NSA)\nare supported in all editions.\nThe Wrangler JEXL allowlist\nis supported in all editions.\nBreaking\nCloud Data Fusion 6.11.2 includes the following breaking changes:\nRole-based access control (RBAC) is mandatory and can't be disabled on Basic,\nDeveloper, and Enterprise instances in Cloud Data Fusion 6.11.2 and later, so\ngrant users the required roles before you upgrade (see\nGrant predefined Cloud Data Fusion roles to users).\nAuthorization error responses link to\nRBAC roles and permissions.\nAn approved Java class allowlist applies to Java Expression Language (JEXL)\nexpressions in Wrangler.\nWrangler Studio and newly created pipelines enforce the allowlist immediately\nafter an instance upgrade, while existing deployed pipelines aren't affected\nuntil you upgrade them individually. You can add custom classes, methods, and…",
+        "summary": "Apigee hybrid\nAnnouncement\nv1.17.9\nOn December 23, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.17.9.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.17.9.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nFeature\nPost-quantum key exchange for outbound TLS 1.3 connections\nMessage Processor outbound TLS 1.3 connections to targets and syslog servers\nuse Conscrypt to offer post-quantum key exchange (X25519MLKEM768) by default,\nand automatically fall back to classical TLS when a target rejects or doesn't\nrespond to it (issue 579031711):\nTo disable outbound post-quantum key exchange for a Message Processor, set\nconf_http_HTTPClient.outbound.tls.pqc.enabled to false under\nruntime.cwcAppend in your overrides.yaml file, then upgrade the\napigee-env chart. The conf_http_HTTPClient.tls.pqc.fallback.ttl.seconds\nproperty (default 3600, also set under runtime.cwcAppend) controls how\nlong a target that fell back remains on classical TLS. For an example of\nruntime.cwcAppend and upgrading the apigee-env chart, see\nConfigure target timeout limit.\nTo opt out a single target endpoint,…",
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-23T08:00:00.000Z",
@@ -253,6 +253,15 @@
     ],
     "kubernetes": [
       {
+        "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+        "link": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+        "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their\nown process ID (PID) limits. This builds on the node-level PID limiting that\nhas been available since Kubernetes 1.14, filling a gap that cluster operators\nand application developers have felt as workloads have grown more diverse.\nThe problem: one limit fits all\nKubernetes nodes have a finite number of process IDs to share among all Pods\nand system daemons. Since Kubernetes 1.14, cluster administrators can set a\nper-pod PID budget through the kubelet's podPidsLimit configuration, capping\nhow many PIDs any single Pod can consume on a node. This protects the node from\nrunaway processes and fork bombs.\nThe node-level cap works well as a safety ceiling, but it has a limitation: it\napplies equally to every Pod on the node. Modern clusters often host a mix of\nworkloads with very different PID requirements:\nRestricted workloads such as AI agent sandboxes or single-purpose\nmicroservices that run untrusted code and should be tightly contained.\nInfrastructure Pods such as monitoring agents, log collectors, and service\nmesh proxies that legitimately need more headroom.\nRaising the node's podPidsLimit to accommodate infrastructure Pods also\nrelaxes the limit for untrusted workloads. Lowering it to contain untrusted\nPods may starve legitimate infrastructure Pods. Without per-pod granularity,\nthe administrator must choose between safety and functionality.\nThe solution: spec.resources.limits.pids\nKubernetes…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-23T18:30:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
         "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
         "summary": "A seccomp profile restricts which system\ncalls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile\nfrom an OCI registry, the same way it pulls its container images. With the\nalpha SecurityProfileOCI\nfeature gate\nenabled, you set the type of the\nseccompProfile\nto OCI and point oci.ref at a profile that you published to a registry. The\ncontainer runtime merges the pulled profile with a base profile on the node, so\na profile from a registry can make a workload stricter, but never looser.\nThe feature needs support in the container runtime. CRI-O\nsupports it starting with v1.38, and containerd\nsupport is in progress (see\ncontainer runtime support).\nWhy pull seccomp profiles from a registry?\nA Localhost seccomp profile has to exist as a file on every node that might\nrun the Pod. Getting it there means baking it into the node image, copying it\nwith a privileged DaemonSet, or running the\nSecurity Profiles Operator\nto sync it. In each case, the profile lives apart from the workload that needs\nit. It ships on a different schedule than the application, and on a node that\nmisses the file, the container cannot start.\nRegistries already solve this problem for images. A profile in a registry sits\nnext to the application images, gets versioned, can be signed and mirrored with\nthe same tools, and is pulled with the same credentials. Because the reference\nis pinned by digest, the Pod spec names exactly one profile, and that profile\nchanges only when you change the…",
@@ -313,15 +322,6 @@
         "image": null,
         "source": "Kubernetes Blog",
         "published": "2026-12-08T18:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
-        "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
-        "summary": "I work on latency-sensitive AI inference services, where understanding why\nrequests slow down matters. CPU utilization is one of the first things I check\nwhen investigating performance issues. But it doesn't tell me whether workloads\nare waiting for CPU time.\nThat distinction made me interested in Linux Pressure Stall Information (PSI).\nA node can be fully utilized with two tasks running on two CPUs, or with six\ntasks competing for those same CPUs. CPU utilization looks similar in both\ncases, but the amount of waiting can be very different.\nPSI measures that waiting. Kubernetes exposes PSI through the kubelet, and the\nmetrics are\nstable from Kubernetes v1.36.\nI wanted to see the difference for myself, so I ran the same workload in two\nconfigurations on a Kubernetes node restricted to two CPUs. In both runs,\nkubectl top showed the node using 2001m of CPU, meaning both CPUs were fully\nbusy. But CPU pressure was 0.33% in the first run and 99.63% in the second.\nWhat CPU pressure means\nCPU PSI measures how much of the time at least one task was ready to run but\nwaiting for CPU. This is reported as some. An avg10 of 25% means that, over\nroughly the last 10 seconds, at least one task was waiting about a quarter of\nthe time.\nThe kernel reports some as averages over the last 10, 60, and 300 seconds\n(avg10, avg60, avg300). I use avg10, because it reacts quickly when the\nworkload changes. PSI also reports full, the share of time when all tasks\nwere waiting at once; I don't use it here.…",
-        "image": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/psi-utilization-vs-pressure.svg",
-        "source": "Kubernetes Blog",
-        "published": "2026-12-01T18:00:00.000Z",
         "isNew": false
       }
     ],
