@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T12:49:39.740Z",
+  "generatedAt": "2026-12-30T18:29:35.189Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -185,7 +185,7 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-29T08:00:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "December 28, 2026",
@@ -259,7 +259,7 @@
         "image": null,
         "source": "Kubernetes Blog",
         "published": "2026-12-29T18:30:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
