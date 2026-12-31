@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T18:50:11.007Z",
+  "generatedAt": "2026-12-31T22:39:48.926Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -179,6 +179,15 @@
     ],
     "gcp": [
       {
+        "title": "December 31, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_31_2026",
+        "summary": "Apigee hybrid\nAnnouncement\nv1.15.15\nOn December 31, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.15.15.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.15.15.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nBreaking\nThe apigee-redis chart and ApigeeRedis CRD are removed\nApigee hybrid v1.15.15 removes the apigee-redis Helm chart as the third step\nof the\nValkey migration.\nThe apigee-operator chart no longer includes the ApigeeRedis custom\nresource definition (apigeeredis.apigee.cloud.google.com), its RBAC rules, or\nits admission webhooks, and it removes apigee-redis from\napigee-pull-push.sh.\nThe Apigee operator also removes the ApigeeRedis controller and no longer\nmanages ApigeeRedis resources; the runtime uses the ApigeeValkey resource\nnamed by the valkeyRef field of ApigeeOrganization.\nBefore you upgrade apigee-operator to v1.15.15, complete the following steps\nwhile your cluster is still on the installed version:\nMake sure that your cluster runs v1.15.11 or a later 1.15 version, with the\napigee-valkey chart installed. If your cluster runs an earlier release,…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-31T08:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "December 30, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_30_2026",
         "summary": "Apigee hybrid\nAnnouncement\nv1.17.10\nOn December 30, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.17.10.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.17.10.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nBreaking\nThe apigee-redis chart and ApigeeRedis CRD are removed\nApigee hybrid v1.17.10 removes the apigee-redis Helm chart as the third step\nof the\nValkey migration.\nThe apigee-operator chart also removes the ApigeeRedis custom resource\ndefinition (apigeeredis.apigee.cloud.google.com), its RBAC rules, and its\nadmission webhooks, disables the ApigeeRedis controller, and removes\napigee-redis from\napigee-pull-push.sh.\nBefore you upgrade apigee-operator to v1.17.10, complete the following steps\nwhile your cluster is still on the installed version:\nMake sure that your cluster runs v1.17.4 or a later 1.17 version, or\nv1.16.14 or a later 1.16 version, with the apigee-valkey chart installed.\nIf your cluster runs an earlier release, upgrade to a Valkey cutover release\nfirst and follow\nPrepare to move the runtime to Valkey.\nConfirm that the ApigeeValkey resource named…",
@@ -239,15 +248,6 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-22T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 21, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_21_2026",
-        "summary": "App Engine flexible environment Node.js\nSecurity\nThe following runtime language contains important security updates:\nNode.js 26: 26.15.1\nTake immediate action by rebuilding and redeploying your applications to pick up\nthe patched Node.js runtime.\nFor more information, see security bulletin\nGCP-2026-101.\nApp Engine standard environment Node.js\nSecurity\nThe following runtime language contains important security updates:\nNode.js 26: 26.15.1\nApplications receive the patched runtime automatically with no action required.\nTo refresh warm instances immediately, redeploy your application.\nFor more information, see security bulletin\nGCP-2026-101.\nBackup and DR\nFeature\nYou can configure custom backup labels on individual backup rules in a backup\nplan to organize, track, and filter backups by schedule or policy. For more\ninformation, see\nBackup labels.\nBuildpacks\nSecurity\nThe following runtime language contains important security updates:\nNode.js 26: 26.15.1\nTake immediate action by rebuilding and redeploying your applications to pick up\nthe patched Node.js runtime.\nFor more information, see security bulletin\nGCP-2026-101.\nCloud Run\nSecurity\nThe following runtime language contains important security updates:\nNode.js 26: 26.15.1\nWorkloads with automatic base image updates enabled receive the patched runtime\nautomatically with no action required. To refresh warm instances immediately,\nredeploy your workload.\nFor custom containers, Cloud Run jobs and worker pools, and deployments without…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-21T08:00:00.000Z",
         "isNew": false
       }
     ],
