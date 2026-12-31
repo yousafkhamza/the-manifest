@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T22:46:15.030Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T13:05:16.128Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -179,6 +179,15 @@
     ],
     "gcp": [
       {
+        "title": "December 30, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_30_2026",
+        "summary": "Apigee hybrid\nAnnouncement\nv1.17.10\nOn December 30, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.17.10.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.17.10.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nBreaking\nThe apigee-redis chart and ApigeeRedis CRD are removed\nApigee hybrid v1.17.10 removes the apigee-redis Helm chart as the third step\nof the\nValkey migration.\nThe apigee-operator chart also removes the ApigeeRedis custom resource\ndefinition (apigeeredis.apigee.cloud.google.com), its RBAC rules, and its\nadmission webhooks, disables the ApigeeRedis controller, and removes\napigee-redis from\napigee-pull-push.sh.\nBefore you upgrade apigee-operator to v1.17.10, complete the following steps\nwhile your cluster is still on the installed version:\nMake sure that your cluster runs v1.17.4 or a later 1.17 version, or\nv1.16.14 or a later 1.16 version, with the apigee-valkey chart installed.\nIf your cluster runs an earlier release, upgrade to a Valkey cutover release\nfirst and follow\nPrepare to move the runtime to Valkey.\nConfirm that the ApigeeValkey resource named…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-30T08:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "December 29, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_29_2026",
         "summary": "Firestore in Datastore mode\nFeature\nRequests tags are available for Datastore. These tags let you attach\ncustom tags to database requests. You can then use these tags to analyze\nrequests in the usage insights dashboard. This feature is in\nPreview.\nFor more information, see\nPass requests tags.\nFirestore with MongoDB compatibility\nFeature\nRequests tags are available for Firestore with MongoDB compatibility.\nThese tags let you attach custom tags to database requests. You can then use\nthese tags to analyze requests in the usage insights dashboard. This feature is\nin Preview.\nFor more information, see\nPass requests tags.\nSAP on Google Cloud\nAnnouncement\nBigQuery Connector for SAP version 2.16\nVersion 2.16 of the BigQuery Connector for SAP is generally available (GA).\nThis version introduces the following updates:\nMandatory SSL validation for Type G HTTP RFC destinations for BigQuery,\nPub/Sub, and Cloud Storage. Before you update, verify that SSL is active and\nan SSL certificate is selected in transaction SM59.\nAutomatic encoding of spaces and special characters in path and query\nparameters for API requests. Before you update, remove manual\nCL_HTTP_UTILITY=>ESCAPE_URL calls from custom ABAP code that calls\nconnector client classes directly.\nFor more information, see\nWhat's new with BigQuery Connector for SAP.",
@@ -239,15 +248,6 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-21T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 19, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_19_2026",
-        "summary": "Dataproc Metastore\nSecurity\nGoogle Cloud addressed\nCVE-2026-85269, an\nunauthenticated remote code execution vulnerability in Dataproc Metastore\nversions 2.3.6 and 3.1.2. Unsafe Kryo deserialization in the\nget_partitions_by_expr Thrift RPC caused the vulnerability.\nGoogle Cloud patched this vulnerability on November 26, 2026, for the managed\nDataproc Metastore service. You don't need to take any action for managed\ninstances. Google Cloud has deprecated and removed the public\ngcr.io/cloud-metastore-public/hive-metastore/* container images. Don't use\nthese images.",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-19T08:00:00.000Z",
         "isNew": false
       }
     ],
@@ -623,6 +623,15 @@
     ],
     "javascript": [
       {
+        "title": "Node.js 27.0.0-alpha.0.6.0 (Alpha)",
+        "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-30T14:00:15.000Z",
+        "isNew": true
+      },
+      {
         "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
         "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
         "summary": "",
@@ -683,15 +692,6 @@
         "image": null,
         "source": "Node.js Blog",
         "published": "2026-12-09T08:57:26.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 22.24.0 (LTS)",
-        "link": "https://nodejs.org/en/blog/release/v22.24.0",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-12-09T08:57:22.000Z",
         "isNew": false
       }
     ]
