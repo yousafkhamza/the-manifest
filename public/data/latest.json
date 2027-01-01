@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T13:38:56.590Z",
+  "generatedAt": "2027-01-01T18:53:12.041Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -259,7 +259,7 @@
         "image": null,
         "source": "Kubernetes Blog",
         "published": "2026-12-31T18:30:00.000Z",
-        "isNew": true
+        "isNew": false
       },
       {
         "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
