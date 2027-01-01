@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "generatedAt": "2026-12-31T22:39:48.926Z",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T13:38:56.590Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -253,6 +253,15 @@
     ],
     "kubernetes": [
       {
+        "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+        "link": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+        "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is\nvisible through the command's output. There are also signs that the Node is\ncordoned and that Pods are being evicted, but there is no clear signal showing\nwhen the command completes or whether a drain is in fact ongoing. Other components\nwould benefit from knowing whether a Node is currently being drained and whether\nits drain criteria have been met.\nKubernetes v1.38 adds an alpha capability that lets kubectl drain publish that\ncontext through two well-known Node lifecycle conditions:\nDrainInProgress and Drained. This is the next step in\nSpecialized Lifecycle Management,\na broader effort to give cluster administrators and ecosystem components better\ntools to manage the Node's lifecycle.\nA shared signal for Node lifecycle\nKubernetes already exposes several signals about a Node. The Ready condition\nreports whether the Node is healthy and ready to accept Pods. The\nunschedulable field and taints influence scheduling and eviction. Pod state\nshows what is running or terminating.\nThose signals are useful, but they do not directly say that an administrator is\ndraining a Node or that the drain criteria selected by that administrator have\nbeen met. A shared lifecycle signal gives dashboards, maintenance controllers,\nand other automation a way to observe that context without reconstructing it\nfrom several resources.\nNode lifecycle conditions also include conditions for planned maintenance,\nactive…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-31T18:30:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
         "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
         "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd. Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall. Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole object, allocating up to 150× more bytes than the original object size. As a result, even a small update to Pod status can require kube-apiserver to allocate megabytes of data. In large clusters, this easily pushes Go's garbage collector against a contention ceiling and overloads the control plane during traffic bursts.\nKubernetes v1.38 begins a community-wide push across SIG API Machinery and SIG Scalability to measure and cut allocations on every request path. Since last release, contributors reduced overall per-request bytes allocated by 30%, with update and patch allocations down 40% and watch allocations down 73%. Write throughput scaled in direct proportion without changing etcd, lifting the healthy write ceiling of Pod objects 2.7× from 1,800 QPS to 4,800 QPS while cutting API server CPU at 1,000 QPS by 54%. Those write-path gains also unlocked the next resource-size scalability milestones, enabling Kubernetes to push 5,000-node scale tests to 4.5 GB of total Pod resources in…",
@@ -313,15 +322,6 @@
         "image": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/k8s-v1.38.svg",
         "source": "Kubernetes Blog",
         "published": "2026-12-16T00:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
-        "link": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
-        "summary": "What Happened\nOn December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both.\nThe only authorized avenues for reporting a vulnerability in Kubernetes are via email to the Security Response Committee or through HackerOne. The only authorized avenue for reporting a vulnerability in etcd is via the Security Vulnerability Reporting form on GitHub. The Security Response Committee is the only CVE Numbering Authority (CNA) for both projects.\nThe Problem\nThe fundamental problem with Sorona’s program is lack of consent. To help someone, they have to want your help and participate with you in whatever you are doing. “Helping” someone without their consent is not helpful; it’s causing a problem.\nProject maintainers were not contacted by sorona.xyz prior to inclusion in their program. Furthermore, their terms include provisions that are not standard in the process of a security disclosure:\n“For each Live Submission, you grant Sorona and its partners a worldwide, irrevocable, perpetual, non-exclusive, transferable, sublicensable, royalty-free license to use, reproduce, modify, create derivative works of, display, disclose, distribute, sublicense, and sell the Submission and any derivatives, for any purpose and without attribution or further compensation beyond any bounty actually paid.…",
-        "image": null,
-        "source": "Kubernetes Blog",
-        "published": "2026-12-15T00:00:00.000Z",
         "isNew": false
       }
     ],
