@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01T22:45:06.348Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T12:12:36.772Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -179,6 +179,15 @@
     ],
     "gcp": [
       {
+        "title": "January 01, 2027",
+        "link": "https://docs.cloud.google.com/release-notes#January_01_2027",
+        "summary": "Cloud SQL for MySQL\nAnnouncement\nAll Cloud SQL for MySQL 8.0 instances are now enrolled in Cloud SQL extended\nsupport.\nImportant: Extended support is a paid service and is in addition to the\ncurrent cost of your instance. Starting on January 1, 2027, all Cloud SQL for\nMySQL 8.0 instances enrolled in extended support are charged. To opt out of\nextended support charges,\nupgrade your instance to a\nmajor version in regular support. For more information about extended support\nbenefits and pricing, see\nExtended support for Cloud SQL.",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2027-01-01T08:00:00.000Z",
+        "isNew": true
+      },
+      {
         "title": "December 31, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_31_2026",
         "summary": "Apigee hybrid\nAnnouncement\nv1.15.15\nOn December 31, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.15.15.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.15.15.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nBreaking\nThe apigee-redis chart and ApigeeRedis CRD are removed\nApigee hybrid v1.15.15 removes the apigee-redis Helm chart as the third step\nof the\nValkey migration.\nThe apigee-operator chart no longer includes the ApigeeRedis custom\nresource definition (apigeeredis.apigee.cloud.google.com), its RBAC rules, or\nits admission webhooks, and it removes apigee-redis from\napigee-pull-push.sh.\nThe Apigee operator also removes the ApigeeRedis controller and no longer\nmanages ApigeeRedis resources; the runtime uses the ApigeeValkey resource\nnamed by the valkeyRef field of ApigeeOrganization.\nBefore you upgrade apigee-operator to v1.15.15, complete the following steps\nwhile your cluster is still on the installed version:\nMake sure that your cluster runs v1.15.11 or a later 1.15 version, with the\napigee-valkey chart installed. If your cluster runs an earlier release,…",
@@ -239,15 +248,6 @@
         "image": null,
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-23T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 22, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_22_2026",
-        "summary": "AlloyDB for PostgreSQL\nFeature\nOptimized AI functions in AlloyDB for PostgreSQL are generally available\n(GA) with the\nfollowing updates:\nOnline (blocking) training is enabled by default\n(google_ml_integration.proxy_models_enable_online_training configuration\nparameter is on). Initial and concurrent ai.if() queries block and\nwait up to google_ml_integration.proxy_models_training_wait_timeout (60\nseconds by default) for proxy model training to finish before running\nlocally.\nConfigurable data sampling strategies are available through the\ngoogle_ml_integration.proxy_models_sampling_strategy configuration\nparameter, which supports the auto, random, stratified, and\nuncertainty values.\nFor more information, see\nAccelerate queries using optimized AI functions\nand\nDatabase flags for optimized AI functions.\nApigee Edge for Public Cloud\nAnnouncement\nReleased the Edge Microgateway 3.3.13-sec.2 Docker container image update.\nThis update rebuilds only the Docker image\n(gcr.io/apigee-microgateway/edgemicro:3.3.13-sec.2 and latest) using the\nunchanged edgemicro@3.3.13 npm package. Standalone npm installations on\nedgemicro@3.3.13 don't need to upgrade. For container upgrade instructions,\nsee Using Docker for Edge Microgateway.\nSecurity\nFixed a security vulnerability in the Edge Microgateway 3.3.13-sec.2 Docker\nimage by patching Debian OS packages\n(CVE-2026-150246).\nCloud Asset Inventory\nFeature\nThe following Discovery Engine resource type is available in Cloud Asset\nInventory:…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-22T08:00:00.000Z",
         "isNew": false
       }
     ],

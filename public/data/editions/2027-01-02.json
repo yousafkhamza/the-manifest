@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T20:53:07.834Z",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T12:12:36.772Z",
   "totalArticles": 72,
   "ticker": [
     {
@@ -179,6 +179,60 @@
     ],
     "gcp": [
       {
+        "title": "January 01, 2027",
+        "link": "https://docs.cloud.google.com/release-notes#January_01_2027",
+        "summary": "Cloud SQL for MySQL\nAnnouncement\nAll Cloud SQL for MySQL 8.0 instances are now enrolled in Cloud SQL extended\nsupport.\nImportant: Extended support is a paid service and is in addition to the\ncurrent cost of your instance. Starting on January 1, 2027, all Cloud SQL for\nMySQL 8.0 instances enrolled in extended support are charged. To opt out of\nextended support charges,\nupgrade your instance to a\nmajor version in regular support. For more information about extended support\nbenefits and pricing, see\nExtended support for Cloud SQL.",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2027-01-01T08:00:00.000Z",
+        "isNew": true
+      },
+      {
+        "title": "December 31, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_31_2026",
+        "summary": "Apigee hybrid\nAnnouncement\nv1.15.15\nOn December 31, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.15.15.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.15.15.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nBreaking\nThe apigee-redis chart and ApigeeRedis CRD are removed\nApigee hybrid v1.15.15 removes the apigee-redis Helm chart as the third step\nof the\nValkey migration.\nThe apigee-operator chart no longer includes the ApigeeRedis custom\nresource definition (apigeeredis.apigee.cloud.google.com), its RBAC rules, or\nits admission webhooks, and it removes apigee-redis from\napigee-pull-push.sh.\nThe Apigee operator also removes the ApigeeRedis controller and no longer\nmanages ApigeeRedis resources; the runtime uses the ApigeeValkey resource\nnamed by the valkeyRef field of ApigeeOrganization.\nBefore you upgrade apigee-operator to v1.15.15, complete the following steps\nwhile your cluster is still on the installed version:\nMake sure that your cluster runs v1.15.11 or a later 1.15 version, with the\napigee-valkey chart installed. If your cluster runs an earlier release,…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-31T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 30, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_30_2026",
+        "summary": "Apigee hybrid\nAnnouncement\nv1.17.10\nOn December 30, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.17.10.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.17.10.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nBreaking\nThe apigee-redis chart and ApigeeRedis CRD are removed\nApigee hybrid v1.17.10 removes the apigee-redis Helm chart as the third step\nof the\nValkey migration.\nThe apigee-operator chart also removes the ApigeeRedis custom resource\ndefinition (apigeeredis.apigee.cloud.google.com), its RBAC rules, and its\nadmission webhooks, disables the ApigeeRedis controller, and removes\napigee-redis from\napigee-pull-push.sh.\nBefore you upgrade apigee-operator to v1.17.10, complete the following steps\nwhile your cluster is still on the installed version:\nMake sure that your cluster runs v1.17.4 or a later 1.17 version, or\nv1.16.14 or a later 1.16 version, with the apigee-valkey chart installed.\nIf your cluster runs an earlier release, upgrade to a Valkey cutover release\nfirst and follow\nPrepare to move the runtime to Valkey.\nConfirm that the ApigeeValkey resource named…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-30T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 29, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_29_2026",
+        "summary": "Firestore in Datastore mode\nFeature\nRequests tags are available for Datastore. These tags let you attach\ncustom tags to database requests. You can then use these tags to analyze\nrequests in the usage insights dashboard. This feature is in\nPreview.\nFor more information, see\nPass requests tags.\nFirestore with MongoDB compatibility\nFeature\nRequests tags are available for Firestore with MongoDB compatibility.\nThese tags let you attach custom tags to database requests. You can then use\nthese tags to analyze requests in the usage insights dashboard. This feature is\nin Preview.\nFor more information, see\nPass requests tags.\nSAP on Google Cloud\nAnnouncement\nBigQuery Connector for SAP version 2.16\nVersion 2.16 of the BigQuery Connector for SAP is generally available (GA).\nThis version introduces the following updates:\nMandatory SSL validation for Type G HTTP RFC destinations for BigQuery,\nPub/Sub, and Cloud Storage. Before you update, verify that SSL is active and\nan SSL certificate is selected in transaction SM59.\nAutomatic encoding of spaces and special characters in path and query\nparameters for API requests. Before you update, remove manual\nCL_HTTP_UTILITY=>ESCAPE_URL calls from custom ABAP code that calls\nconnector client classes directly.\nFor more information, see\nWhat's new with BigQuery Connector for SAP.",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-29T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 28, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_28_2026",
+        "summary": "Apigee hybrid\nAnnouncement\nv1.16.18\nOn December 28, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.16.18.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.16.18.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information about container image support in\nApigee hybrid releases, see\nApigee release process.\nChange\nThe runtime continues to use ApigeeValkey (ApigeeRedis remains installed)\nApigee hybrid v1.16.18 makes no further change to the\nValkey migration\nintroduced in v1.16.14. As in v1.16.14, the runtime uses the ApigeeValkey\nresource as its key-value store with\nao.args.valkeyBackend\nset to true by default, and the ApigeeRedis resource and apigee-redis\nchart remain installed and aren't removed in v1.16.18. Keep the apigee-redis\nchart installed and continue to upgrade it with the other charts, because a\nrollback needs it.\nIf you upgrade directly from v1.16.13 (or v1.15.10 or a later 1.15 version) to\nv1.16.18, follow the Valkey cutover steps described for v1.16.14 in\nPrepare to move the runtime to Valkey:\nMake sure that your cluster runs v1.16.13 or a later 1.16 version, or\nv1.15.10 or a later 1.15 version. If it doesn't, the apigee-operator chart\nstops the…",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-28T08:00:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "December 26, 2026",
+        "link": "https://docs.cloud.google.com/release-notes#December_26_2026",
+        "summary": "Gemini Enterprise Agent Platform\nFeature\nThe x-goog-request-id HTTP response header is\ngenerally available\nin Gemini Enterprise Agent Platform for Gemini API generateContent backend\nresponses and streamGenerateContent backend errors before the first chunk.\nThis header returns the same opaque identifier as responseId for\ntroubleshooting with Cloud Customer Care. On streamGenerateContent,\nsuccessful responses and mid-stream errors omit the header, and streamed\nresponse chunks received before any error include responseId instead.\nFor more information, see Identify requests for\nsupport.",
+        "image": null,
+        "source": "Google Cloud Platform (GCP) - Release notes",
+        "published": "2026-12-26T08:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "December 24, 2026",
         "link": "https://docs.cloud.google.com/release-notes#December_24_2026",
         "summary": "Managed Service for Apache Spark\nAnnouncement\nNew Managed Service for Apache Spark (formerly Dataproc on Compute Engine) subminor cluster image versions:\n2.3.43-debian12, 2.3.43-ml-ubuntu22, 2.3.43-rocky9, 2.3.43-ubuntu22, 2.3.43-ubuntu22-arm\n3.0.9-debian13, 3.0.9-ml-ubuntu24, 3.0.9-rocky9, 3.0.9-ubuntu24\n4.0.4-debian13, 4.0.4-ml-ubuntu24, 4.0.4-rocky9, 4.0.4-ubuntu24\nKey updates in these image versions include:\nCluster image version 2.3.43 isn't default (same as 2.3.42); default\n2.3 image aliases continue to resolve to 2.3.39.\nBreaking\nManaged Service for Apache Spark (formerly Dataproc on Compute Engine)\ncluster image versions 3.0.9 and 4.0.4 are the default 3.0 and 4.0\nimage versions; default image aliases (such as 3.0-debian13 and\n4.0-debian13) resolve to 3.0.9 and 4.0.4 (advancing from 3.0.7 and\n4.0.2). Because 3.0.8 and 4.0.3 weren't default, clusters created using\n3.0 and 4.0 default aliases also receive the breaking changes and\nfixes introduced in 3.0.8 and 4.0.3 (including Docker-on-YARN defaults,\nZooKeeper AdminServer defaults, and the 4.0 google-cloud-spark-connect\n2.4.2 upgrade; see the\nDecember 16, 2026 release notes).\nCluster image versions 2.3.43, 3.0.9, and 4.0.4 also pin Conda and Pixi\nnodejs to the 22.x release line to address\nCVE-2026-143945 while\npreserving ML package compatibility:\nOn standard 4.0.4 OS images (debian13, rocky9, and ubuntu24),\ndowngraded nodejs from 26.13.1 to 22.24.0 (with npm 10.9.9, down\nfrom 11.20.0).\nOn standard 2.3.43 OS images,…",
@@ -195,63 +249,27 @@
         "source": "Google Cloud Platform (GCP) - Release notes",
         "published": "2026-12-23T08:00:00.000Z",
         "isNew": false
-      },
-      {
-        "title": "December 22, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_22_2026",
-        "summary": "AlloyDB for PostgreSQL\nFeature\nOptimized AI functions in AlloyDB for PostgreSQL are generally available\n(GA) with the\nfollowing updates:\nOnline (blocking) training is enabled by default\n(google_ml_integration.proxy_models_enable_online_training configuration\nparameter is on). Initial and concurrent ai.if() queries block and\nwait up to google_ml_integration.proxy_models_training_wait_timeout (60\nseconds by default) for proxy model training to finish before running\nlocally.\nConfigurable data sampling strategies are available through the\ngoogle_ml_integration.proxy_models_sampling_strategy configuration\nparameter, which supports the auto, random, stratified, and\nuncertainty values.\nFor more information, see\nAccelerate queries using optimized AI functions\nand\nDatabase flags for optimized AI functions.\nApigee Edge for Public Cloud\nAnnouncement\nReleased the Edge Microgateway 3.3.13-sec.2 Docker container image update.\nThis update rebuilds only the Docker image\n(gcr.io/apigee-microgateway/edgemicro:3.3.13-sec.2 and latest) using the\nunchanged edgemicro@3.3.13 npm package. Standalone npm installations on\nedgemicro@3.3.13 don't need to upgrade. For container upgrade instructions,\nsee Using Docker for Edge Microgateway.\nSecurity\nFixed a security vulnerability in the Edge Microgateway 3.3.13-sec.2 Docker\nimage by patching Debian OS packages\n(CVE-2026-150246).\nCloud Asset Inventory\nFeature\nThe following Discovery Engine resource type is available in Cloud Asset\nInventory:…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-22T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 21, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_21_2026",
-        "summary": "App Engine flexible environment Node.js\nSecurity\nThe following runtime language contains important security updates:\nNode.js 26: 26.15.1\nTake immediate action by rebuilding and redeploying your applications to pick up\nthe patched Node.js runtime.\nFor more information, see security bulletin\nGCP-2026-101.\nApp Engine standard environment Node.js\nSecurity\nThe following runtime language contains important security updates:\nNode.js 26: 26.15.1\nApplications receive the patched runtime automatically with no action required.\nTo refresh warm instances immediately, redeploy your application.\nFor more information, see security bulletin\nGCP-2026-101.\nBackup and DR\nFeature\nYou can configure custom backup labels on individual backup rules in a backup\nplan to organize, track, and filter backups by schedule or policy. For more\ninformation, see\nBackup labels.\nBuildpacks\nSecurity\nThe following runtime language contains important security updates:\nNode.js 26: 26.15.1\nTake immediate action by rebuilding and redeploying your applications to pick up\nthe patched Node.js runtime.\nFor more information, see security bulletin\nGCP-2026-101.\nCloud Run\nSecurity\nThe following runtime language contains important security updates:\nNode.js 26: 26.15.1\nWorkloads with automatic base image updates enabled receive the patched runtime\nautomatically with no action required. To refresh warm instances immediately,\nredeploy your workload.\nFor custom containers, Cloud Run jobs and worker pools, and deployments without…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-21T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 19, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_19_2026",
-        "summary": "Dataproc Metastore\nSecurity\nGoogle Cloud addressed\nCVE-2026-85269, an\nunauthenticated remote code execution vulnerability in Dataproc Metastore\nversions 2.3.6 and 3.1.2. Unsafe Kryo deserialization in the\nget_partitions_by_expr Thrift RPC caused the vulnerability.\nGoogle Cloud patched this vulnerability on November 26, 2026, for the managed\nDataproc Metastore service. You don't need to take any action for managed\ninstances. Google Cloud has deprecated and removed the public\ngcr.io/cloud-metastore-public/hive-metastore/* container images. Don't use\nthese images.",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-19T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 18, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_18_2026",
-        "summary": "AI Hypercomputer\nFeature\nPreview: Before you create Flex-start virtual machine (VM) instances, you\ncan view real-time resource availability and estimated wait durations across\nsupported GPU machine types and locations. This information helps you choose a\nmachine configuration and location with shorter wait times. For more\ninformation, see\nFlex-start provisioning model.\nAgent Assist\nFeature\nAgent Assist offers live chat translation in GA, which provides bi-directional translation between agents and customers in real time for chat conversations. Add Live chat translation to public docs and languages table\nAdd Live chat translation to public docs and languages table.\nAdd \"Live chat translation\" to the public Agent Assist _book.yaml.\nAdd a \"Live chat translation\" column to the supported languages table in languages.md.\nRemove the private preview live-translation.md page and its entry in priv/_book.yaml.\nAdd the new public page and image.\nApply the redirect from priv.\nMove the quota table.\nRemove status: limited from the \"Live translation\" section.\nApigee X\nFeature\nDecisionCallout (AI Decision) policy (Preview)\nThe DecisionCallout policy (listed as AI Decision under AI policies in\nthe Apigee UI) is available in\nPreview on Apigee.\nThe policy evaluates up to 100 structured binary (noul), multiple-choice\n(choice), and ordinal-scale (score) questions against request or response\ntext in a single non-blocking call to the Gemini platform Decisions API. It\nwrites calibrated results,…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-18T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 17, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_17_2026",
-        "summary": "Agent Assist\nFeature\nAgent Assist offers sentiment analysis version 4 in General Availability (GA). Sentiment analysis v4 uses Gemini 3.5 Flash Lite to provide multimodal audio and text sentiment analysis on live customer conversations with low latency and improved accuracy.\nAlloyDB for PostgreSQL\nFeature\nAlloyDB for PostgreSQL supports the Z4D machine series, which uses AMD EPYC\nTurin processors with DDR5 memory and locally attached Titanium SSD. The Z4D\nmachine series offers the z4d-highmem-16-standardlssd machine type with\n16 vCPUs, 126 GB of RAM, and 3,500 GiB of local Titanium SSD\ncache. Use this machine type for storage-intensive workloads, analytical\nworkloads, workloads with large working datasets, and I/O-intensive\ntransactional workloads with working datasets that exceed RAM. The Z4D machine\nseries is available in us-central1, us-east4, and us-east5.\nThis feature is generally available\n(GA).\nFor more information, see\nChoose an AlloyDB machine type.\nApigee Edge for Private Cloud\nAnnouncement\nReleased Apigee Edge for Private Cloud 4.54.00.02.\nFor pre-update readiness checks, the list of updated RPM packages, and the patch\nupdate procedure, see\nInstall 4.54.00.x patch updates.\nFeature\nAdded deployment-to-specification linkage in the Apigee API Hub for Private\nCloud connector (edge-uapim and edge-uapim-connector).\nDeployment-to-specification linkage is generally available in 4.54.00.02.\nSecurity\nFixed multiple security vulnerabilities in Apigee Edge for Private Cloud,…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-17T08:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "December 16, 2026",
-        "link": "https://docs.cloud.google.com/release-notes#December_16_2026",
-        "summary": "AlloyDB for PostgreSQL\nFeature\nDatabase server compatibility with PostgreSQL version 19 is available in\nPreview. You can\ncreate AlloyDB clusters\nwith PostgreSQL 19 compatibility by using the Google Cloud CLI\n(gcloud beta alloydb) or the AlloyDB API (v1beta). PostgreSQL 19 isn't\navailable in the Google Cloud console during Preview.\nAnti Money Laundering AI\nAnnouncement\nNew minor engine version released for the retail line of business within the v004.009 version line (aml-retail.default.v004.009.202611-000). This version extends support for the major engine version and includes no significant changes compared to the previous minor version.\nApigee Edge for Public Cloud\nAnnouncement\nOn December 14, 2026, Apigee began releasing single sign-on (SSO) updates for\nApigee Edge for Public Cloud.\nSecurity\nFixed security issues in single sign-on (SSO) for Apigee Edge for Public Cloud.\nYou don't need to take any action, and SSO functionality is unchanged.\nApigee hybrid\nAnnouncement\nv1.16.17\nOn December 16, 2026, we released an updated version of the Apigee hybrid\nsoftware, v1.16.17.\nFor information about upgrading, see\nUpgrading Apigee hybrid to v1.16.17.\nFor information about new installations, see\nThe big picture.\nNote: This is a patch release. The container images used in patch releases are\nintegrated with the Apigee hybrid Helm charts. Upgrading to a patch by using\nthe Helm chart automatically updates the images. You don't typically need to\nmake manual image changes. For information…",
-        "image": null,
-        "source": "Google Cloud Platform (GCP) - Release notes",
-        "published": "2026-12-16T08:00:00.000Z",
-        "isNew": false
       }
     ],
     "kubernetes": [
+      {
+        "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+        "link": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+        "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is\nvisible through the command's output. There are also signs that the Node is\ncordoned and that Pods are being evicted, but there is no clear signal showing\nwhen the command completes or whether a drain is in fact ongoing. Other components\nwould benefit from knowing whether a Node is currently being drained and whether\nits drain criteria have been met.\nKubernetes v1.38 adds an alpha capability that lets kubectl drain publish that\ncontext through two well-known Node lifecycle conditions:\nDrainInProgress and Drained. This is the next step in\nSpecialized Lifecycle Management,\na broader effort to give cluster administrators and ecosystem components better\ntools to manage the Node's lifecycle.\nA shared signal for Node lifecycle\nKubernetes already exposes several signals about a Node. The Ready condition\nreports whether the Node is healthy and ready to accept Pods. The\nunschedulable field and taints influence scheduling and eviction. Pod state\nshows what is running or terminating.\nThose signals are useful, but they do not directly say that an administrator is\ndraining a Node or that the drain criteria selected by that administrator have\nbeen met. A shared lifecycle signal gives dashboards, maintenance controllers,\nand other automation a way to observe that context without reconstructing it\nfrom several resources.\nNode lifecycle conditions also include conditions for planned maintenance,\nactive…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-31T18:30:00.000Z",
+        "isNew": false
+      },
+      {
+        "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+        "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+        "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd. Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall. Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole object, allocating up to 150× more bytes than the original object size. As a result, even a small update to Pod status can require kube-apiserver to allocate megabytes of data. In large clusters, this easily pushes Go's garbage collector against a contention ceiling and overloads the control plane during traffic bursts.\nKubernetes v1.38 begins a community-wide push across SIG API Machinery and SIG Scalability to measure and cut allocations on every request path. Since last release, contributors reduced overall per-request bytes allocated by 30%, with update and patch allocations down 40% and watch allocations down 73%. Write throughput scaled in direct proportion without changing etcd, lifting the healthy write ceiling of Pod objects 2.7× from 1,800 QPS to 4,800 QPS while cutting API server CPU at 1,000 QPS by 54%. Those write-path gains also unlocked the next resource-size scalability milestones, enabling Kubernetes to push 5,000-node scale tests to 4.5 GB of total Pod resources in…",
+        "image": null,
+        "source": "Kubernetes Blog",
+        "published": "2026-12-29T18:30:00.000Z",
+        "isNew": false
+      },
       {
         "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
         "link": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
@@ -304,24 +322,6 @@
         "image": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/k8s-v1.38.svg",
         "source": "Kubernetes Blog",
         "published": "2026-12-16T00:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
-        "link": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
-        "summary": "What Happened\nOn December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both.\nThe only authorized avenues for reporting a vulnerability in Kubernetes are via email to the Security Response Committee or through HackerOne. The only authorized avenue for reporting a vulnerability in etcd is via the Security Vulnerability Reporting form on GitHub. The Security Response Committee is the only CVE Numbering Authority (CNA) for both projects.\nThe Problem\nThe fundamental problem with Sorona’s program is lack of consent. To help someone, they have to want your help and participate with you in whatever you are doing. “Helping” someone without their consent is not helpful; it’s causing a problem.\nProject maintainers were not contacted by sorona.xyz prior to inclusion in their program. Furthermore, their terms include provisions that are not standard in the process of a security disclosure:\n“For each Live Submission, you grant Sorona and its partners a worldwide, irrevocable, perpetual, non-exclusive, transferable, sublicensable, royalty-free license to use, reproduce, modify, create derivative works of, display, disclose, distribute, sublicense, and sell the Submission and any derivatives, for any purpose and without attribution or further compensation beyond any bounty actually paid.…",
-        "image": null,
-        "source": "Kubernetes Blog",
-        "published": "2026-12-15T00:00:00.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
-        "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
-        "summary": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand.\nKueue decides when those workloads can start,\nand an autoscaler such as Karpenter adds the nodes they need.\nUntil now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask Karpenter for capacity and wait until it was ready.\nKueue v0.21 adds a CapacityBuffer admission check, an alpha feature that closes this gap.\nKueue now asks the autoscaler for capacity through the\nCapacityBuffer API,\nwhich Karpenter supports, and admits a workload only after Karpenter reports that it has room for it.\nQuota is not capacity\nKueue admits a workload when its ClusterQueue has enough quota for it.\nQuota is a budget: it says how much CPU, GPUs, or other resources a team may use, not how many nodes exist right now.\nOn a cluster that scales with demand, the nodes for that quota may not exist yet.\nFor example, a team can have quota for 16 GPUs while the cluster has no GPU nodes at all, because they are only added when needed.\nWhen Kueue admits such a workload, the job starts and creates its Pods, but there is nowhere to run them yet.\nThe Pods stay Pending until the new nodes are ready, and while they wait, the workload holds quota that other workloads in the queue could have used.\nFor a distributed training job, whose workers only make progress together, it is worse: the workers that start first sit idle on expensive accelerators until the nodes for the other workers are…",
-        "image": null,
-        "source": "Kubernetes Blog",
-        "published": "2026-12-08T18:00:00.000Z",
         "isNew": false
       }
     ],
@@ -401,6 +401,15 @@
     ],
     "python": [
       {
+        "title": "Modernising speed.python.org",
+        "link": "https://blog.python.org/2026/12/spe-refresh/",
+        "summary": "What happened to the benchmark results on the Python Speed Center homepage?",
+        "image": null,
+        "source": "Python Insider",
+        "published": "2026-12-27T00:00:00.000Z",
+        "isNew": false
+      },
+      {
         "title": "The 2026 Python Developer Survey Results are here!",
         "link": "https://pyfound.blogspot.com/2026/12/the-2026-python-developer-survey.html",
         "summary": "We are excited to share the results of the ninth official annual Python Developers Survey. This survey is done yearly as a collaborative effort between the Python Software Foundation (PSF) and JetBrains. Responses were collected January and April of 2026. More than 15,000+ Python developers and enthusiasts from across 180+ countries participated in the survey to reveal the current state of the language and the ecosystem around it. \n\nCheck out the survey results!\nThe survey aims to map the Python landscape and covers the following topics:\n\nGeneral Python usage\nPurpose for using Python\nPython versions\nFrameworks and Libraries\nCloud Platforms\nData science\nDevelopment tools\nPython packaging\nDemographics\n\nWe encourage you to check out the methodology and the raw data for this year's Python Developers Survey, as well as those from past years (2024, 2023, 2022, 2021, 2020, 2019, 2018, and 2017). As a reminder, we intentionally launched the survey in January of 2026 (later than years prior) so that data collection and results can be completed and shared within the same calendar year. This means that there was no 2025 survey or data. \nWe would love to hear about what you learn by digging into the numbers! Share your results and comments with us on social media by mentioning JetBrains (LinkedIn, X) and the PSF (Bluesky, Mastodon, LinkedIn, X) using the #PythonSurvey hashtag. Based on the feedback we received last year, we made adjustments to the 2026 survey, so we welcome suggestions…",
@@ -461,15 +470,6 @@
         "image": null,
         "source": "Python Software Foundation News",
         "published": "2026-11-30T20:03:07.029Z",
-        "isNew": false
-      },
-      {
-        "title": "Reopening the PSF Grants Program with Twice-Yearly Funding Rounds",
-        "link": "https://pyfound.blogspot.com/2026/11/reopening-psf-grants-program-with-twice.html",
-        "summary": "The Python Software Foundation (PSF) is excited to announce that the PSF Grants Program is reopening with a restructured schedule of two funding rounds per year. After the pause in 2025, and the special funding round held in 2026, the PSF is reopening the PSF Grants Program on an ongoing but restructured basis, with the budget reviewed annually. This approach aims to balance the sustainability of the program with our commitment to support the Python community through grants. \nThe PSF is also happy to announce the upcoming funding round with a budget capped at $125,000 USD with a similar scope as the special funding round. We will be accepting applications from December 14 - January 4, for Conferences and Workshops that are scheduled between May 1, 2027, and September 30, 2027. Details on the restructured program are below. More information about the upcoming round will be published next week. \n\nMoving forward with twice-yearly funding rounds\nThe 2026 PSF Grants Program Funding Round was a success! The PSF is proud to have awarded 44 grants totaling approximately $60,000. The round also gave the Grants Work Group (GWG) and PSF staff the opportunity to explore the round-based process, in contrast to our old process of rolling applications, review, and awards. We received many questions and much feedback during the Grants Program Office Hour sessions and via email before and during the round. The most frequent question we received was “when will the next round of funding…",
-        "image": null,
-        "source": "Python Software Foundation News",
-        "published": "2026-11-24T14:48:29.530Z",
         "isNew": false
       }
     ],
@@ -623,6 +623,15 @@
     ],
     "javascript": [
       {
+        "title": "Node.js 27.0.0-alpha.0.6.0 (Alpha)",
+        "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0",
+        "summary": "",
+        "image": null,
+        "source": "Node.js Blog",
+        "published": "2026-12-30T14:00:15.000Z",
+        "isNew": false
+      },
+      {
         "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
         "link": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
         "summary": "",
@@ -683,15 +692,6 @@
         "image": null,
         "source": "Node.js Blog",
         "published": "2026-12-09T08:57:26.000Z",
-        "isNew": false
-      },
-      {
-        "title": "Node.js 22.24.0 (LTS)",
-        "link": "https://nodejs.org/en/blog/release/v22.24.0",
-        "summary": "",
-        "image": null,
-        "source": "Node.js Blog",
-        "published": "2026-12-09T08:57:22.000Z",
         "isNew": false
       }
     ]
